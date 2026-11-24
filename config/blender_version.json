@@ -1,0 +1,10 @@
+{
+  "blender_version": "4.2.4",
+  "blender_series": "4.2",
+  "flavor": "linux-x64",
+  "download_url": "https://download.blender.org/release/Blender4.2/blender-4.2.4-linux-x64.tar.xz",
+  "tarball_name": "blender-4.2.4-linux-x64.tar.xz",
+  "extracted_dir": "blender-4.2.4-linux-x64",
+  "binary_path_relative": "blender-4.2.4-linux-x64/blender",
+  "notes": "Blender 4.2 LTS Linux x86_64 official release. Verified for headless cloud execution on Google Colab / Ubuntu."
+}

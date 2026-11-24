@@ -1,0 +1,39 @@
+{
+  "scene_id": "C02_S004",
+  "chapter_id": "C02",
+  "start_frame": 1,
+  "end_frame_exclusive": 301,
+  "fps": 30,
+  "resolution": [1920, 1080],
+  "engine": "CYCLES",
+  "cycles_device": "CUDA",
+  "samples": 64,
+  "visual_goal": "植物細胞壁のセルロース繊維が微生物（ルーメン細菌・原生動物）によって酵素分解される様子をマクロ・ミクロ視点で理解させる",
+  "visual_type": "3d_animation",
+  "narration_line_ids": ["N020", "N021"],
+  "claim_ids": ["CLM-020"],
+  "assets": ["AST-PLANT-FIBER-01", "AST-MICROBE-CLUSTER-01"],
+  "camera": {
+    "camera_type": "macro_tracking",
+    "lens_mm": 65.0,
+    "dof_enabled": true,
+    "target": "FiberMesh"
+  },
+  "lighting": {
+    "style": "microscopic",
+    "key_light_intensity": 1200.0,
+    "fill_light_intensity": 500.0,
+    "rim_light_intensity": 900.0
+  },
+  "action": {
+    "action_type": "fiber_decomposition",
+    "parameters": {
+      "fiber_count": 12,
+      "microbe_count": 80,
+      "decomposition_stage_frames": [0, 60, 150, 240, 300]
+    }
+  },
+  "seed": 42,
+  "version": "1.0.0",
+  "qc_status": "draft"
+}

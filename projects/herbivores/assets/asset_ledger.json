@@ -1,0 +1,32 @@
+{
+  "project": "herbivores",
+  "version": "1.0.0",
+  "assets": [
+    {
+      "asset_id": "AST-PLANT-FIBER-01",
+      "name": "Plant Cellulose Fiber Procedural Geometry",
+      "asset_type": "3d_model",
+      "source_url": "internal://procedural/plant_fiber",
+      "author": "Antigravity Procedural System",
+      "license": "CC0-1.0",
+      "commercial_allowed": true,
+      "attribution_required": false,
+      "verified_date": "2026-11-25",
+      "storage_path": "src/blender/anatomy.py",
+      "sha256": "procedural-fiber-v1-hash"
+    },
+    {
+      "asset_id": "AST-MICROBE-CLUSTER-01",
+      "name": "Rumen Bacteria & Protozoa Procedural Particle Set",
+      "asset_type": "3d_model",
+      "source_url": "internal://procedural/rumen_microbes",
+      "author": "Antigravity Procedural System",
+      "license": "CC0-1.0",
+      "commercial_allowed": true,
+      "attribution_required": false,
+      "verified_date": "2026-11-25",
+      "storage_path": "src/blender/particles.py",
+      "sha256": "procedural-microbe-v1-hash"
+    }
+  ]
+}
