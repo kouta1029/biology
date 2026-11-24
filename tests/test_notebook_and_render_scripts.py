@@ -44,3 +44,14 @@ def test_gpu_detect_aborts_without_gpu(monkeypatch):
     with pytest.raises(RuntimeError) as exc_info:
         setup_cycles_gpu(device_type="CUDA", scene=fake_scene)
     assert "No compatible CUDA GPU devices found" in str(exc_info.value)
+
+
+def test_fiber_scene_script_syntax():
+    """Verify fiber_scene.py syntax and AST validity."""
+    import ast
+    script_path = Path("src/blender/fiber_scene.py")
+    assert script_path.exists()
+    content = script_path.read_text(encoding="utf-8")
+    parsed = ast.parse(content)
+    assert parsed is not None
+
