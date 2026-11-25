@@ -33,7 +33,8 @@ def create_version_comparison_matrix(
     draw = ImageDraw.Draw(canvas)
 
     # Main Title
-    draw.text((20, 15), "Plant Fiber Decomposition - Multi-Version Progression Matrix (v1 -> v2 -> v3)", fill=(230, 240, 250))
+    ver_chain = " -> ".join(versions)
+    draw.text((20, 15), f"Plant Fiber Decomposition - Multi-Version Progression Matrix ({ver_chain}) [Schematic CG]", fill=(230, 240, 250))
 
     # Column Headers (Stage Titles)
     for col_idx, stage_title in enumerate(stage_titles):

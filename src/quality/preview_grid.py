@@ -13,6 +13,7 @@ def create_qc_grid(
     output_grid_path: str | Path,
     thumb_width: int = 640,
     thumb_height: int = 360,
+    title: str = "C02_S004 Plant Fiber & Microbe Decomposition [Schematic CG / 模式図] - Stage Review",
 ) -> Path:
     """Create a 2x2 labeled comparison image for visual quality inspection."""
     output_path = Path(output_grid_path)
@@ -25,7 +26,6 @@ def create_qc_grid(
     draw = ImageDraw.Draw(canvas)
 
     # Title header
-    title = "C02_S004 Plant Fiber & Microbe Decomposition - Stage Review (F1, F90, F180, F300)"
     draw.text((20, 15), title, fill=(230, 240, 245))
 
     positions = [

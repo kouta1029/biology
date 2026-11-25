@@ -47,13 +47,16 @@ def test_gpu_detect_aborts_without_gpu(monkeypatch):
 
 
 def test_fiber_scene_script_syntax():
-    """Verify fiber_scene.py syntax and AST validity."""
+    """Verify fiber_scene.py syntax, AST validity, and v4.0 camera-variant CLI support."""
     import ast
     script_path = Path("src/blender/fiber_scene.py")
     assert script_path.exists()
     content = script_path.read_text(encoding="utf-8")
     parsed = ast.parse(content)
     assert parsed is not None
+    assert "--camera-variant" in content
+    assert "_create_capsule" in content
+    assert "setup_camera" in content
 
 
 def test_qc_grid_generation(tmp_path):
