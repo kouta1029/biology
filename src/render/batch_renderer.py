@@ -3,6 +3,7 @@
 Supports seamless resumption across Colab runtime reconnects:
 - Scans target Google Drive directory for verified existing frames.
 - Renders only missing/corrupted frames.
+- Enforces --python-use-system-env, --python-exit-code 1, and PYTHONPATH injection.
 - Atomically commits each rendered frame and updates manifest.
 - Automatically encodes MP4 with FFmpeg and performs decode verification on completion.
 """
@@ -18,13 +19,18 @@ from typing import Dict, Any, Optional
 from src.quality.schema import SceneSpec
 from src.render.job_manager import JobManager, calculate_job_id
 from src.editor.composer import compose_sequence_to_mp4, verify_video_decode
+from src.render.blender_runner import (
+    run_blender_script,
+    resolve_blender_binary,
+    get_project_root,
+)
 
 
 def run_batch_render(
     scene_spec_path: str | Path,
     script_path: str | Path,
     job_dir: str | Path,
-    blender_bin: str = "blender",
+    blender_bin: Optional[str | Path] = None,
     device: str = "CUDA",
     commit_hash: str = "HEAD",
     max_frames: Optional[int] = None,
@@ -41,6 +47,8 @@ def run_batch_render(
 
     target_job_dir = Path(job_dir)
     target_job_dir.mkdir(parents=True, exist_ok=True)
+
+    resolved_bin = resolve_blender_binary(blender_bin)
 
     job_id = calculate_job_id(
         scene_id=scene_spec.scene_id,
@@ -68,6 +76,7 @@ def run_batch_render(
     print("==================================================")
     print(f"[JOB ID] {job_id}")
     print(f"[SCENE] {scene_spec.scene_id} ({scene_spec.visual_goal})")
+    print(f"[BLENDER] {resolved_bin}")
     print(f"[PROGRESS] {completed_count}/{total_frames} frames already completed.")
     print(f"[REMAINING] {len(missing_frames)} frames to render.")
     print("==================================================")
@@ -83,12 +92,7 @@ def run_batch_render(
         tmp_frame_path = tmp_dir / f"tmp_f_{frame_num:04d}.png"
         print(f"[{idx}/{len(missing_frames)}] Rendering Frame {frame_num}...")
 
-        cmd = [
-            blender_bin,
-            "-b",
-            "--python-exit-code", "1",
-            "--python", str(script_path),
-            "--",
+        script_args = [
             "--frame", str(frame_num),
             "--output", str(tmp_frame_path),
             "--samples", str(scene_spec.samples),
@@ -97,10 +101,13 @@ def run_batch_render(
             "--device", device,
         ]
 
-        proc = subprocess.run(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
-        if proc.returncode != 0:
-            print(f"[RENDER ERROR] Frame {frame_num} failed (code {proc.returncode}):\n{proc.stderr}", file=sys.stderr)
-            raise RuntimeError(f"Rendering failed on frame {frame_num}")
+        # Use unified runner: checks returncode, logs errors, and verifies output existence
+        run_blender_script(
+            script_path=script_path,
+            script_args=script_args,
+            blender_bin=resolved_bin,
+            expected_output=tmp_frame_path,
+        )
 
         # Atomic commit to target Drive directory
         committed = manager.commit_frame(frame_num, tmp_frame_path)
@@ -139,7 +146,7 @@ def parse_args():
     parser.add_argument("--spec", required=True, help="Path to SceneSpec JSON")
     parser.add_argument("--script", required=True, help="Path to Blender scene generator script")
     parser.add_argument("--job-dir", required=True, help="Target storage directory on Drive")
-    parser.add_argument("--blender-bin", default="blender", help="Blender executable path")
+    parser.add_argument("--blender-bin", default=None, help="Blender executable path (optional)")
     parser.add_argument("--device", default="CUDA", choices=["CUDA", "OPTIX"])
     parser.add_argument("--commit-hash", default="HEAD")
     parser.add_argument("--max-frames", type=int, default=None)
