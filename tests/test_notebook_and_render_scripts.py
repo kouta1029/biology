@@ -55,3 +55,26 @@ def test_fiber_scene_script_syntax():
     parsed = ast.parse(content)
     assert parsed is not None
 
+
+def test_qc_grid_generation(tmp_path):
+    """Verify 2x2 comparison grid assembly."""
+    from PIL import Image
+    from src.quality.preview_grid import create_qc_grid
+
+    frame_tuples = []
+    labels = ["0.0s Pristine", "3.0s Adhesion", "6.0s Cleavage", "10.0s VFA Release"]
+    for i, f_num in enumerate([1, 90, 180, 300]):
+        p = tmp_path / f"frame_{f_num:04d}.png"
+        img = Image.new("RGB", (320, 180), color=(i * 40, 120, 160))
+        img.save(p)
+        frame_tuples.append((f_num, labels[i], str(p)))
+
+    out_grid = tmp_path / "qc_grid.png"
+    result_path = create_qc_grid(frame_tuples, out_grid, thumb_width=320, thumb_height=180)
+    assert result_path.exists()
+    assert result_path.stat().st_size > 1000
+    with Image.open(result_path) as g_img:
+        assert g_img.size[0] > 600
+        assert g_img.size[1] > 360
+
+
