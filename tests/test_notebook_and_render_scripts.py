@@ -73,7 +73,13 @@ def test_qc_grid_generation(tmp_path):
         frame_tuples.append((f_num, labels[i], str(p)))
 
     out_grid = tmp_path / "qc_grid.png"
-    result_path = create_qc_grid(frame_tuples, out_grid, thumb_width=320, thumb_height=180)
+    result_path = create_qc_grid(
+        frame_tuples,
+        out_grid,
+        thumb_width=320,
+        thumb_height=180,
+        title="Custom Test Title",
+    )
     assert result_path.exists()
     assert result_path.stat().st_size > 1000
     with Image.open(result_path) as g_img:
