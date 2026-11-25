@@ -78,3 +78,28 @@ def test_qc_grid_generation(tmp_path):
         assert g_img.size[1] > 360
 
 
+def test_version_comparison_matrix_generation(tmp_path):
+    """Verify v1 vs v2 vs v3 comparison matrix generator."""
+    from PIL import Image
+    from src.quality.version_comparator import create_version_comparison_matrix
+
+    ver_data = {}
+    for ver in ["v1", "v2", "v3"]:
+        ver_data[ver] = []
+        for f in [1, 90, 180, 300]:
+            p = tmp_path / f"{ver}_f{f}.png"
+            img = Image.new("RGB", (200, 112), color=(50, 100, 150))
+            img.save(p)
+            ver_data[ver].append(p)
+
+    out_mat = tmp_path / "matrix.png"
+    stages = ["F1 (0.0s)", "F90 (3.0s)", "F180 (6.0s)", "F300 (10.0s)"]
+    mat_path = create_version_comparison_matrix(ver_data, stages, out_mat, thumb_w=200, thumb_h=112)
+    assert mat_path.exists()
+    assert mat_path.stat().st_size > 1000
+    with Image.open(mat_path) as m_img:
+        assert m_img.size[0] > 800
+        assert m_img.size[1] > 300
+
+
+
