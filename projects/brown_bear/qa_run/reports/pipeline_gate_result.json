@@ -23,16 +23,16 @@
       "kind": "SUBAGENT",
       "gate": "Gate 0",
       "title": "独立Gate 0監査（企画・感情曲線・削除テスト）",
-      "status": "FAIL",
-      "note": "missing: reports/gate0_planning_audit.md"
+      "status": "PASS",
+      "note": "reports/gate0_planning_audit.md"
     },
     {
       "id": "CHK-04",
       "kind": "SUBAGENT",
       "gate": "Gate 1",
       "title": "独立Gate 1監査（数値・因果・知識台帳・伏線・反例）",
-      "status": "FAIL",
-      "note": "missing: reports/gate1_script_audit.md"
+      "status": "PASS",
+      "note": "reports/gate1_script_audit.md"
     },
     {
       "id": "CHK-05",
