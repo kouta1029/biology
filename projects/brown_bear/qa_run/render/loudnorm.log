@@ -6,8 +6,8 @@ Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'C:\Users\akasofukouta\Documents\生態�
     compatible_brands: isomiso2avc1mp41
     encoder         : Lavf61.7.100
     comment         : Made with Remotion 4.0.548
-  Duration: 00:10:07.94, start: 0.000000, bitrate: 6634 kb/s
-  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuvj420p(pc, bt470bg/unknown/unknown, progressive), 1920x1080 [SAR 1:1 DAR 16:9], 6308 kb/s, 30 fps, 30 tbr, 90k tbn (default)
+  Duration: 00:10:07.94, start: 0.000000, bitrate: 7043 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuvj420p(pc, bt470bg/unknown/unknown, progressive), 1920x1080 [SAR 1:1 DAR 16:9], 6716 kb/s, 30 fps, 30 tbr, 90k tbn (default)
     Metadata:
       handler_name    : VideoHandler
     Side data:
@@ -29,7 +29,7 @@ Output #0, null, to 'pipe:':
     Metadata:
       encoder         : Lavc63.1.102 pcm_s16le
       handler_name    : SoundHandler
-[Parsed_loudnorm_0 @ 0000018f66c60580] 
+[Parsed_loudnorm_0 @ 000001bbaf056800] 
 {
 	"input_i" : "-23.60",
 	"input_tp" : "-4.51",
@@ -42,8 +42,8 @@ Output #0, null, to 'pipe:':
 	"normalization_type" : "dynamic",
 	"target_offset" : "0.54"
 }
-[out#0/null @ 0000018f64db3880] video:0KiB audio:455952KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
-size=N/A time=00:10:08.00 bitrate=N/A speed=39.6x elapsed=0:00:15.36    
+[out#0/null @ 000001bbad3c3140] video:0KiB audio:455952KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+size=N/A time=00:10:08.00 bitrate=N/A speed=40.4x elapsed=0:00:15.05    
 
 # pass2
 loudnorm=I=-14.5:TP=-2.0:LRA=11:measured_I=-23.60:measured_TP=-4.51:measured_LRA=4.10:measured_thresh=-33.72:offset=0.54:linear=true:print_format=json
@@ -54,8 +54,8 @@ Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'C:\Users\akasofukouta\Documents\生態�
     compatible_brands: isomiso2avc1mp41
     encoder         : Lavf61.7.100
     comment         : Made with Remotion 4.0.548
-  Duration: 00:10:07.94, start: 0.000000, bitrate: 6634 kb/s
-  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuvj420p(pc, bt470bg/unknown/unknown, progressive), 1920x1080 [SAR 1:1 DAR 16:9], 6308 kb/s, 30 fps, 30 tbr, 90k tbn (default)
+  Duration: 00:10:07.94, start: 0.000000, bitrate: 7043 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuvj420p(pc, bt470bg/unknown/unknown, progressive), 1920x1080 [SAR 1:1 DAR 16:9], 6716 kb/s, 30 fps, 30 tbr, 90k tbn (default)
     Metadata:
       handler_name    : VideoHandler
     Side data:
@@ -74,7 +74,7 @@ Output #0, mp4, to 'C:\Users\akasofukouta\Documents\生態アーカイブ\.claud
     compatible_brands: isomiso2avc1mp41
     comment         : Made with Remotion 4.0.548
     encoder         : Lavf63.1.102
-  Stream #0:0(und): Video: h264 (High) (avc1 / 0x31637661), yuvj420p(pc, bt470bg/unknown/unknown, progressive), 1920x1080 [SAR 1:1 DAR 16:9], q=2-31, 6308 kb/s, 30 fps, 30 tbr, 90k tbn (default)
+  Stream #0:0(und): Video: h264 (High) (avc1 / 0x31637661), yuvj420p(pc, bt470bg/unknown/unknown, progressive), 1920x1080 [SAR 1:1 DAR 16:9], q=2-31, 6716 kb/s, 30 fps, 30 tbr, 90k tbn (default)
     Metadata:
       handler_name    : VideoHandler
     Side data:
@@ -83,7 +83,7 @@ Output #0, mp4, to 'C:\Users\akasofukouta\Documents\生態アーカイブ\.claud
     Metadata:
       encoder         : Lavc63.1.102 aac
       handler_name    : SoundHandler
-[Parsed_loudnorm_0 @ 0000026f2a095500] 
+[Parsed_loudnorm_0 @ 0000013e8019fa80] 
 {
 	"input_i" : "-23.60",
 	"input_tp" : "-4.51",
@@ -96,7 +96,7 @@ Output #0, mp4, to 'C:\Users\akasofukouta\Documents\生態アーカイブ\.claud
 	"normalization_type" : "dynamic",
 	"target_offset" : "0.18"
 }
-[mp4 @ 0000026f2c075880] Starting second pass: moving the moov atom to the beginning of the file
-[out#0/mp4 @ 0000026f2a029980] video:468156KiB audio:14342KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.135364%
-frame=18238 fps=618 q=-1.0 Lsize=  483151KiB time=00:10:08.00 bitrate=6509.8kbits/s speed=20.6x elapsed=0:00:29.53    
-[aac @ 0000026f2c2fa500] Qavg: 1380.892
+[mp4 @ 0000013effde9e80] Starting second pass: moving the moov atom to the beginning of the file
+[out#0/mp4 @ 0000013efe09c200] video:498463KiB audio:14342KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.127290%
+frame=18238 fps=604 q=-1.0 Lsize=  513457KiB time=00:10:08.00 bitrate=6918.2kbits/s speed=20.1x elapsed=0:00:30.20    
+[aac @ 0000013effce9b80] Qavg: 1380.892

@@ -5,8 +5,8 @@
     compatible_brands: isomiso2avc1mp41
     encoder         : Lavf63.1.102
     comment         : Made with Remotion 4.0.548
-  Duration: 00:10:08.00, start: 0.000000, bitrate: 6509 kb/s
-  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuvj420p(pc, bt470bg/unknown/unknown, progressive), 1920x1080 [SAR 1:1 DAR 16:9], 6308 kb/s, 30 fps, 30 tbr, 90k tbn (default)
+  Duration: 00:10:08.00, start: 0.000000, bitrate: 6918 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuvj420p(pc, bt470bg/unknown/unknown, progressive), 1920x1080 [SAR 1:1 DAR 16:9], 6716 kb/s, 30 fps, 30 tbr, 90k tbn (default)
     Metadata:
       handler_name    : VideoHandler
     Side data:
@@ -30,8 +30,5 @@ Output #0, null, to 'pipe:':
       handler_name    : VideoHandler
     Side data:
       ICC Profile: (456 bytes)
-[Parsed_blackdetect_0 @ 0000021c75e0ef00] black_start:81.666667 black_end:82.433333 black_duration:0.766667
-[Parsed_blackdetect_0 @ 0000021c75e0ef00] black_start:350.433333 black_end:351.033333 black_duration:0.6
-[Parsed_blackdetect_0 @ 0000021c75e0ef00] black_start:527.833333 black_end:528.6 black_duration:0.766667
-[out#0/null @ 0000021c75d44e00] video:7552KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
-frame=18238 fps=771 q=-0.0 Lsize=N/A time=00:10:07.93 bitrate=N/A speed=25.7x elapsed=0:00:23.64    
+[out#0/null @ 000001711e042d80] video:7552KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame=18238 fps=786 q=-0.0 Lsize=N/A time=00:10:07.93 bitrate=N/A speed=26.2x elapsed=0:00:23.19    
