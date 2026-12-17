@@ -1,11 +1,15 @@
-# 動画設計ルール・制作ガイドライン
+# 動画設計ルール・制作ガイドライン（旧方針 v1）
+
+> **【旧方針 v1・ドキュメンタリー型専用】このファイルは新作には使いません。**
+> 対象は旧方針で作った回（herbivores / venom / deepsea / parasite / camouflage / convergent / immortal / otter）の修正・再編集だけです。
+> 新作の方針は [`docs/policy/channel-policy-v2.md`](../policy/channel-policy-v2.md)、どの回にどの方針が効くかは [`docs/policy/README.md`](../policy/README.md) を見てください。
 
 - プロジェクト: 生態アーカイブ (Ecological Archive)
 - 最終更新: 2026-12-05
 - 参照正本:
-  - [`AGENTS.md`](../AGENTS.md)（行動規範・システム運用指針）
-  - [`design.md`](../design.md)（v1.0 クラウド専用 AI 3Dアニメーション制作システム設計書）
-  - [`docs/studio-architecture.md`](./studio-architecture.md)（v2.0 品質第一・生態×地形アニメーション制作スタジオ設計書）
+  - [`AGENTS.md`](../../AGENTS.md)（行動規範・システム運用指針）
+  - [`design.md`](../../design.md)（v1.0 クラウド専用 AI 3Dアニメーション制作システム設計書）
+  - [`docs/studio-architecture.md`](../studio-architecture.md)（v2.0 品質第一・生態×地形アニメーション制作スタジオ設計書）
 
 ---
 
