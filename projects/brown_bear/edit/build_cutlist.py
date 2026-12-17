@@ -7,7 +7,9 @@ in点は目安。edit/contact/ のコマ画像で目視確認し、必要なら 
 """
 import json, os, sys
 BASE = os.path.join(os.path.dirname(__file__), "..")
-TL = json.load(open(f"{BASE}/timeline/timeline_v0_2.json"))
+_TLP = sys.argv[1] if len(sys.argv) > 1 else (f"{BASE}/timeline/timeline_final.json" if os.path.exists(f"{BASE}/timeline/timeline_final.json") else f"{BASE}/timeline/timeline_v0_2.json")
+TL = json.load(open(_TLP))
+OUT = f"{BASE}/edit/cutlist_final.json" if "final" in _TLP else f"{BASE}/edit/cutlist_v0_2.json"
 LED = {a["id"]: a for a in json.load(open(f"{BASE}/assets/asset_ledger.json"))}
 DUR = dict(l.split("\t") for l in open(f"{BASE}/edit/clip_durations.tsv").read().split("\n") if l)
 FPS = 30
@@ -118,7 +120,7 @@ for ln in TL["lines"]:
         c["credit"] = LED[c["clip"]]["source"] + " / " + LED[c["clip"]]["license"]
     out.append({"id": bid, "start_sec": ln["start_sec"], "end_sec": ln["end_sec"], "component": comp, "cuts": cuts})
 
-json.dump({"version": "v0_2", "fps": FPS, "total_sec": TL["total_sec"], "blocks": out},
-          open(f"{BASE}/edit/cutlist_v0_2.json", "w"), ensure_ascii=False, indent=1)
+json.dump({"version": os.path.basename(_TLP), "fps": FPS, "total_sec": TL["total_sec"], "blocks": out},
+          open(OUT, "w"), ensure_ascii=False, indent=1)
 n = sum(len(b["cuts"]) for b in out)
 print("blocks", len(out), "cuts", n, "clips used", sorted({c["clip"] for b in out for c in b["cuts"]}))
