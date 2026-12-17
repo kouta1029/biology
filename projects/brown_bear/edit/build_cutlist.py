@@ -1,0 +1,126 @@
+"""
+ヒグマ回 カット表（EDL）生成。
+入力: timeline/timeline_v0_2.json（ナレーション実測）、assets/asset_ledger.json（素材台帳）、edit/clip_durations.tsv
+出力: edit/cutlist_v0_2.json（ブロックごとのカット：素材ID・開始秒・尺・速度・画面部品）
+方針v2.0: 実映像85%以上、カットは3〜5秒、純グラフィック画面は14秒以内。同じ素材区間は使い回さない。
+in点は目安。edit/contact/ のコマ画像で目視確認し、必要なら SEEDS を直して再生成する。
+"""
+import json, os, sys
+BASE = os.path.join(os.path.dirname(__file__), "..")
+_TLP = sys.argv[1] if len(sys.argv) > 1 else (f"{BASE}/timeline/timeline_final.json" if os.path.exists(f"{BASE}/timeline/timeline_final.json") else f"{BASE}/timeline/timeline_v0_2.json")
+TL = json.load(open(_TLP))
+OUT = f"{BASE}/edit/cutlist_final.json" if "final" in _TLP else f"{BASE}/edit/cutlist_v0_2.json"
+LED = {a["id"]: a for a in json.load(open(f"{BASE}/assets/asset_ledger.json"))}
+DUR = dict(l.split("\t") for l in open(f"{BASE}/edit/clip_durations.tsv").read().split("\n") if l)
+FPS = 30
+
+# 素材ごとの使える区間（秒）。edit/contact の密なコマ画像を目視して、ヒグマ・対象種が映る区間だけを残した。
+# 除外: タイトル・地図・インタビュー・人物・手元・飼育下・オオカミの死骸の寄り（cx22 4:00〜5:30、グロ回避）
+SEGS = {
+    "nps11": [(22, 28), (30, 36), (64, 70), (432, 444), (446, 452), (550, 556)],
+    "nps10": [(40, 46), (48, 54)],
+    "nps09": [(48, 62), (64, 74), (114, 122), (248, 262)],
+    "nps07": [(8, 80)], "nps02": [(0, 15)], "nps26": [(70, 76)],
+    "nps01": [(2, 48)], "nps05": [(6, 68)], "nps19": [(0, 30)], "nps20": [(0, 22)],
+    "cx01": [(0, 40)], "cx02": [(0, 29)], "cx03": [(0, 187)], "cx04": [(0, 65)], "cx05": [(0, 121)], "cx06": [(0, 34)],
+    "cx10": [(0, 88)], "cx12": [(0, 19)], "cx13": [(0, 5)], "cx14": [(0, 45)], "cx16": [(0, 70)],
+    "cx19": [(0, 150)], "cx20": [(0, 48)],
+    "cx22": [(0, 4), (60, 90), (96, 110), (114, 190), (192, 236)],
+}
+# 特定の区間（設計書 §5.1）
+FIXED = {
+    "B06": [("cx02", 8.0, 2.0, 0.5)],            # 突進カットを0.5倍スローで
+    "B30": [("cx13", 21.0, 1.5, 0.5)],           # 放獣のジャンプを0.5倍スローで
+    "B14": [("cx22", 115.0, 4.0, 1.0), ("cx22", 125.0, 4.0, 1.0)],  # オオカミの群れが獲物に（1:55〜）
+    "B15": [("cx22", 135.0, 4.0, 1.0), ("cx06", 2.0, 4.0, 1.0)],
+}
+# ブロック → 使う素材（優先順）と画面部品
+PLAN = {
+    "B01": (["nps11", "cx02", "cx04", "nps05", "cx01"], "QuickCut+HudStamp", 2.5),
+    "B02": (["cx01", "nps10"], "FloatingHudVideoScene", 4),
+    "B03": (["nps02", "nps11"], "MysterySilhouette", 4),
+    "B04": (["nps11"], "TitleOverVideo", 4),
+    "B05": (["cx01", "nps10"], "TierRulesCard", 4),
+    "B06": (["cx02", "nps11"], "OverlayStatusHud", 4),
+    "B07": (["nps11", "cx02", "cx04"], "OverlayStatusHud", 4),
+    "B08": (["cx01", "cx14", "cx16"], "MultiVideoCompare", 0),
+    "B09": (["cx04", "nps11"], "OverlayStatusHud(hideFinalTier)", 4),
+    "B10": (["nps10", "cx01"], "SkillSlots", 4),
+    "B11": (["cx03", "nps09", "nps07"], "SkillPopup", 4),
+    "B12": (["nps07", "cx02", "nps11"], "DietChart", 4),
+    "B13": (["cx03", "nps09"], "VideoOnly", 4),
+    "B14": (["cx22", "cx06"], "SkillPopup+PinP", 4),
+    "B15": (["cx22", "cx06"], "MultiVideoCompare(仕留める側/奪う側)", 4),
+    "B16": (["nps05", "nps01"], "SkillPopup+BedRestHud", 4),
+    "B17": (["nps01", "nps05"], "SpeciesLabel", 4),
+    "B18": (["cx03", "nps09"], "VideoOnly", 4),
+    "B19": (["nps11", "cx04"], "SkillCards3", 4),
+    "B20": (["nps10", "cx01"], "BottleneckBadge", 4),
+    "B21": (["cx01", "cx03", "nps10"], "PatchNotesCard(NERF)", 4),
+    "B22": (["nps02", "nps09", "nps07", "cx01"], "VideoOnly(数字テロップのみ)", 5),
+    "B23": (["cx03", "nps09"], "VideoOnly", 4),
+    "B24": (["cx02", "nps10", "nps07"], "MultiVideoCompare", 0),
+    "B25": (["cx04", "cx22", "cx12"], "MatchupTeaser", 4),
+    "B26": (["cx04", "cx22"], "MatchupCard", 4),
+    "B27": (["cx22", "nps19", "nps20"], "VideoOnly", 4),
+    "B28": (["cx04", "cx10", "cx12"], "MatchupCard", 4),
+    "B29": (["cx05", "cx10"], "RoleTeaser", 4),
+    "B30": (["cx13"], "SilhouetteReveal", 0),
+    "B31": (["cx13", "nps11", "cx04"], "MatchupCard", 4),
+    "B32": (["cx13", "cx04"], "MatchupCard+Telop", 4),
+    "B33": (["cx05", "cx13"], "ConditionBar", 4),
+    "B34": (["cx01", "cx20", "cx19"], "MultiVideoCompare+WeightBar", 0),
+    "B35": (["cx05", "cx04", "nps11"], "RoleVerdictCard", 4),
+    "B36": (["nps11", "cx01", "cx04"], "TierBoardScene", 4),
+    "B37": (["nps05", "cx03"], "PatchNotesCard", 4),
+    "B38": (["nps11", "cx02", "cx13"], "NextEpisodeSilhouette", 4),
+}
+cursor = {k: [0, v[0][0]] for k, v in SEGS.items()}  # [区間番号, 位置]
+
+def take(cid, dur):
+    segs = SEGS[cid]
+    for _ in range(len(segs) * 2 + 1):
+        i, pos = cursor[cid]
+        a, b = segs[i % len(segs)]
+        if pos < a:
+            pos = a
+        if pos + dur <= b or (b - a < dur and pos == a):
+            cursor[cid] = [i, pos + dur + 0.5]
+            return round(pos, 2)
+        nxt = (i + 1) % len(segs)
+        cursor[cid] = [nxt, segs[nxt][0] + (0.7 if nxt <= i else 0)]
+    return round(segs[0][0], 2)
+
+out = []
+for ln in TL["lines"]:
+    bid, d = ln["id"], ln["end_sec"] - ln["start_sec"]
+    clips, comp, cut = PLAN[bid]
+    cuts = []
+    if bid in FIXED:
+        for cid, st, du, rate in FIXED[bid]:
+            cuts.append({"clip": cid, "in_sec": st, "dur_sec": round(du / rate, 2), "rate": rate})
+    if cut == 0:  # 複数の映像を同時に並べる画面
+        cuts += [{"clip": c, "in_sec": take(c, d), "dur_sec": round(d, 2), "rate": 1.0, "panel": i} for i, c in enumerate(clips)]
+    else:
+        filled = sum(c["dur_sec"] for c in cuts)
+        i = 0
+        while filled < d - 0.05:
+            du = min(cut, d - filled) if d - filled - cut > 1.5 else d - filled
+            c = clips[i % len(clips)]
+            cuts.append({"clip": c, "in_sec": take(c, du), "dur_sec": round(du, 2), "rate": 1.0})
+            filled += du
+            i += 1
+    t = ln["start_sec"]
+    for c in cuts:
+        if "panel" not in c:
+            c["start_sec"] = round(t, 3); t += c["dur_sec"]
+        else:
+            c["start_sec"] = round(ln["start_sec"], 3)
+        c["src"] = LED[c["clip"]]["proxy_file"]
+        c["credit"] = LED[c["clip"]]["source"] + " / " + LED[c["clip"]]["license"]
+    out.append({"id": bid, "start_sec": ln["start_sec"], "end_sec": ln["end_sec"], "component": comp, "cuts": cuts})
+
+json.dump({"version": os.path.basename(_TLP), "fps": FPS, "total_sec": TL["total_sec"], "blocks": out},
+          open(OUT, "w"), ensure_ascii=False, indent=1)
+n = sum(len(b["cuts"]) for b in out)
+print("blocks", len(out), "cuts", n, "clips used", sorted({c["clip"] for b in out for c in b["cuts"]}))

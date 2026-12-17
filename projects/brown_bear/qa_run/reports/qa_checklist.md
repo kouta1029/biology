@@ -6,7 +6,7 @@
 | CHK-02 | AUTO | Gate 2 | 広域TTS誤読危険語スキャン | **PASS** | 辞書未登録候補=[] |
 | CHK-03 | SUBAGENT | Gate 0 | 独立Gate 0監査（企画・感情曲線・削除テスト） | **PASS** | reports/gate0_planning_audit.md |
 | CHK-04 | SUBAGENT | Gate 1 | 独立Gate 1監査（数値・因果・知識台帳・伏線・反例） | **PASS** | reports/gate1_script_audit.md |
-| CHK-05 | SUBAGENT | Gate 2 | 独立TTS全行読み仮名監査 | **FAIL** | missing: reports/gate2_tts_reading_audit.md |
+| CHK-05 | SUBAGENT | Gate 2 | 独立TTS全行読み仮名監査 | **PASS** | reports/gate2_tts_reading_audit.md |
 
 ## HUMAN_TODO（人手確認必須項目・自動PASS対象外）
 | ID | Kind | Gate | Check | Status | Note |

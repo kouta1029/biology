@@ -39,8 +39,8 @@
       "kind": "SUBAGENT",
       "gate": "Gate 2",
       "title": "独立TTS全行読み仮名監査",
-      "status": "FAIL",
-      "note": "missing: reports/gate2_tts_reading_audit.md"
+      "status": "PASS",
+      "note": "reports/gate2_tts_reading_audit.md"
     }
   ],
   "full_mp4": null,
