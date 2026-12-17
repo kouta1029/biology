@@ -226,7 +226,7 @@ const SCENES: Record<string, React.FC> = {
     const f = useCurrentFrame();
     const b = BY_ID.B15;
     const w = firstOf("B15", "cx22");
-    const bear = firstOf("B15", "cx06");
+    const bear = firstOf("B15", "cx02");
     return (
       <MultiVideoCompare frame={f} title="キル泥棒" caption="仕留めるのはオオカミ、持っていくのはヒグマ"
         cells={[
