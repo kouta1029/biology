@@ -51,7 +51,7 @@ export interface FloatingHudVideoSceneProps {
   secondaryCredit?: string;
   /** Max 3 compact floating metric/stat pills (top-right, Progressive Disclosure) */
   statPills?: FloatingStatPill[];
-  /** Optional RPG skill / buff / nerf / RuneScape-style chat popup (above subtitle zone) */
+  /** Optional skill / buff / nerf / server-log popup (above subtitle zone). Channel-original card design; do not imitate any existing game's chat UI (policy v2.0 §7) */
   popup?: FloatingPopupTag;
   /** Optional 1-2 spatial pins directly over the real footage */
   pins?: FloatingSpatialPin[];

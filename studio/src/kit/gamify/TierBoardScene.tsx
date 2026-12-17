@@ -1,5 +1,5 @@
 import React from "react";
-import { AbsoluteFill, Img, staticFile } from "remotion";
+import { AbsoluteFill, Img, Loop, OffthreadVideo, staticFile } from "remotion";
 import { TOKENS } from "../../core/tokens";
 import { smoothstep } from "../../core/prng";
 import { STANDARD_RANKS, TIER_COLORS, TierRank, rankLabel } from "./BioStatusHud";
@@ -13,6 +13,9 @@ export interface TierEntry {
   appearFrame?: number;
   /** サムネイルの切り抜き位置（object-position） */
   photoPosition?: string;
+  /** 行のカードとスポットライト枠で流す実映像（あれば写真の代わりに再生。方針 v2.0 §7） */
+  videoSrc?: string;
+  videoLoopFrames?: number;
 }
 
 export interface SpecialTierSlot {
@@ -37,6 +40,13 @@ export interface TierBoardSceneProps {
   /** 行ラベルの補足（例: { "?": "データ不足", RAID: "ランク外" }） */
   rowCaptions?: Partial<Record<TierRank, string>>;
   specialSlots?: SpecialTierSlot[];
+  /** ボード全体の背景に流す実映像。長く映すティア表を静止画面にしない（方針 v2.0 §7） */
+  backgroundVideoSrc?: string;
+  backgroundLoopFrames?: number;
+  /** 背景映像のクレジット（右下） */
+  backgroundCredit?: string;
+  /** 背景映像の上に敷く暗さ（0〜1、既定0.72） */
+  backgroundDim?: number;
 }
 
 const ROW_CAPTIONS_DEFAULT: Partial<Record<TierRank, string>> = { "?": "データ不足", RAID: "ランク外" };
@@ -55,6 +65,10 @@ export const TierBoardScene: React.FC<TierBoardSceneProps> = ({
   highlightRanks = [],
   rowCaptions = ROW_CAPTIONS_DEFAULT,
   specialSlots = [],
+  backgroundVideoSrc,
+  backgroundLoopFrames = 330,
+  backgroundCredit,
+  backgroundDim = 0.72,
 }) => {
   const pulse = 0.5 + 0.5 * Math.sin(frame / 6);
   const spotlight = entries.find((e) => e.id === spotlightId);
@@ -62,7 +76,7 @@ export const TierBoardScene: React.FC<TierBoardSceneProps> = ({
   return (
     <AbsoluteFill
       style={{
-        backgroundColor: "#040814",
+        backgroundColor: backgroundVideoSrc ? "#02060E" : "#040814",
         fontFamily: TOKENS.typography.fontSans,
         color: "#F8FAFC",
         padding: "36px 56px 232px 56px",
@@ -71,6 +85,36 @@ export const TierBoardScene: React.FC<TierBoardSceneProps> = ({
         gap: 14,
       }}
     >
+      {backgroundVideoSrc && (
+        <>
+          <AbsoluteFill>
+            <Loop durationInFrames={backgroundLoopFrames} layout="none">
+              <OffthreadVideo
+                src={staticFile(backgroundVideoSrc)}
+                muted
+                style={{ width: "100%", height: "100%", objectFit: "cover" }}
+              />
+            </Loop>
+          </AbsoluteFill>
+          <AbsoluteFill style={{ background: `rgba(2, 6, 14, ${backgroundDim})` }} />
+          {backgroundCredit && (
+            <div
+              style={{
+                position: "absolute",
+                right: 24,
+                bottom: 14,
+                fontSize: 12,
+                fontWeight: 600,
+                color: "rgba(226,232,240,0.72)",
+                textShadow: "0 1px 4px rgba(0,0,0,0.95)",
+                zIndex: 5,
+              }}
+            >
+              {backgroundCredit}
+            </div>
+          )}
+        </>
+      )}
       {/* Subtle Continuous Ambient Scan Sweep (prevents static freeze and adds AAA HUD polish) */}
       <div
         style={{
@@ -85,7 +129,7 @@ export const TierBoardScene: React.FC<TierBoardSceneProps> = ({
         }}
       />
       {/* Top Header + Evaluation Rule (Japanese-first bilingual) */}
-      <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end" }}>
+      <div style={{ position: "relative", display: "flex", justifyContent: "space-between", alignItems: "flex-end" }}>
         <div>
           <div style={{ fontSize: 14, fontWeight: 900, letterSpacing: "0.12em", color: "#FFE600" }}>
             環境メタ格付け / TIER LIST
@@ -109,7 +153,7 @@ export const TierBoardScene: React.FC<TierBoardSceneProps> = ({
       </div>
 
       {/* Main Content: Tier Rows (Left) + Spotlight Card (Right if set) */}
-      <div style={{ flex: 1, display: "flex", gap: 22, minHeight: 0 }}>
+      <div style={{ position: "relative", flex: 1, display: "flex", gap: 22, minHeight: 0 }}>
         {/* 6 Tier Rows */}
         <div style={{ flex: 1, display: "flex", flexDirection: "column", gap: 9 }}>
           {ranks.map((rank) => {
@@ -189,10 +233,20 @@ export const TierBoardScene: React.FC<TierBoardSceneProps> = ({
                             flexShrink: 0,
                           }}
                         >
-                          <Img
-                            src={staticFile(item.photoSrc)}
-                            style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: item.photoPosition ?? "50% 50%" }}
-                          />
+                          {item.videoSrc ? (
+                            <Loop durationInFrames={item.videoLoopFrames ?? 330} layout="none">
+                              <OffthreadVideo
+                                src={staticFile(item.videoSrc)}
+                                muted
+                                style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: item.photoPosition ?? "50% 50%" }}
+                              />
+                            </Loop>
+                          ) : (
+                            <Img
+                              src={staticFile(item.photoSrc)}
+                              style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: item.photoPosition ?? "50% 50%" }}
+                            />
+                          )}
                         </div>
                         <div>
                           <div style={{ fontSize: 18, fontWeight: 900, color: isSpot ? "#FFE600" : "#F8FAFC" }}>
@@ -243,10 +297,20 @@ export const TierBoardScene: React.FC<TierBoardSceneProps> = ({
               </span>
             </div>
             <div style={{ width: "100%", height: 240, borderRadius: 12, overflow: "hidden" }}>
-              <Img
-                src={staticFile(spotlight.photoSrc)}
-                style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: spotlight.photoPosition ?? "50% 50%" }}
-              />
+              {spotlight.videoSrc ? (
+                <Loop durationInFrames={spotlight.videoLoopFrames ?? 330} layout="none">
+                  <OffthreadVideo
+                    src={staticFile(spotlight.videoSrc)}
+                    muted
+                    style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: spotlight.photoPosition ?? "50% 50%" }}
+                  />
+                </Loop>
+              ) : (
+                <Img
+                  src={staticFile(spotlight.photoSrc)}
+                  style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: spotlight.photoPosition ?? "50% 50%" }}
+                />
+              )}
             </div>
             <div style={{ fontSize: 30, fontWeight: 900, color: "#FFFFFF" }}>{spotlight.name}</div>
             <div style={{ fontSize: 17, fontWeight: 800, color: "#38BDF8" }}>{spotlight.tag}</div>
@@ -259,7 +323,7 @@ export const TierBoardScene: React.FC<TierBoardSceneProps> = ({
 
       {/* Special Slots Strip (e.g. RAID BOSS Invader / ? Data Deficient) */}
       {specialSlots.length > 0 && (
-        <div style={{ display: "flex", gap: 16 }}>
+        <div style={{ position: "relative", display: "flex", gap: 16 }}>
           {specialSlots.map((sp, idx) => (
             <div
               key={idx}

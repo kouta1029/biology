@@ -20,6 +20,7 @@ import { CamouflageFullDocumentaryComposition } from "./CamouflageFullDocumentar
 import { ConvergentFullDocumentaryComposition } from "./ConvergentFullDocumentary";
 import { ImmortalFullDocumentaryComposition } from "./ImmortalFullDocumentary";
 import { GamifyLookDevComposition } from "./GamifyLookDev";
+import { BrownBearKitPreview } from "./BrownBearKitPreview";
 import { DeepseaTierFullDocumentaryComposition } from "./DeepseaTierFullDocumentary";
 import { DeepseaTierShortsComposition } from "./DeepseaTierShorts";
 import {
@@ -299,6 +300,14 @@ export const RemotionRoot: React.FC = () => {
         id="Immortal-Full-Documentary"
         component={ImmortalFullDocumentaryComposition}
         durationInFrames={immortalTimeline.total_frames}
+        fps={TOKENS.video.fps}
+        width={TOKENS.video.width}
+        height={TOKENS.video.height}
+      />
+      <Composition
+        id="BrownBear-Kit-Preview"
+        component={BrownBearKitPreview}
+        durationInFrames={480}
         fps={TOKENS.video.fps}
         width={TOKENS.video.width}
         height={TOKENS.video.height}

@@ -8,3 +8,6 @@ export * from "./MatchupCard";
 export * from "./TierRulesCard";
 export * from "./FloatingHudVideoScene";
 export * from "./HighlightedSubtitle";
+export * from "./OverlayStatusHud";
+export * from "./MultiVideoCompare";
+export * from "./RoleVerdictCard";
