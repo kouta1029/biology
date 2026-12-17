@@ -184,7 +184,7 @@ export const OverlayStatusHud: React.FC<OverlayStatusHudProps> = ({
             position: "absolute",
             left: 44,
             bottom: 238,
-            fontSize: 15,
+            fontSize: 20,
             fontWeight: 700,
             color: "rgba(226,232,240,0.88)",
             textShadow: "0 1px 4px rgba(0,0,0,0.95)",

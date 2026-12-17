@@ -17,16 +17,15 @@ FPS = 30
 # 素材ごとの使える区間（秒）。edit/contact の密なコマ画像を目視して、ヒグマ・対象種が映る区間だけを残した。
 # 除外: タイトル・地図・インタビュー・人物・手元・飼育下・オオカミの死骸の寄り（cx22 4:00〜5:30、グロ回避）
 SEGS = {
-    "nps11": [(22, 28), (30, 36), (432, 444), (446, 452), (550, 556)],
-    "nps10": [(40, 46), (48, 54)],
-    "nps09": [(48, 62), (64, 74), (114, 122), (248, 262)],
     "nps02": [(0, 15)], "nps26": [(70, 76)],
     "nps01": [(2, 48)], "nps05": [(6, 68)], "nps19": [(0, 30)], "nps20": [(0, 22)],
     "cx01": [(0, 40)], "cx02": [(0, 29)], "cx03": [(0, 187)], "cx04": [(0, 65)], "cx05": [(0, 121)],
-    "cx10": [(0, 88)], "cx12": [(0, 19)], "cx13": [(0, 5)], "cx14": [(0, 45)], "cx16": [(5, 19)],
+    "cx10": [(18, 26), (36, 44)], "cx12": [(0, 9), (15, 19)], "cx13": [(0, 5)], "cx16": [(5, 19)],
     "cx19": [(0, 150)], "cx20": [(0, 48)],
     "cx22": [(0, 4), (60, 90), (96, 110), (114, 190), (192, 236)],
 }
+# nps09/nps10/nps11 は権利未確認（NPSページに「公共ドメインとみなすべきでない」、撮影者名なし）のため除外
+# cx14 は動物園のトラ（§7.8）なので不使用、cx10 は引きの区間でも肉が映るため不使用、cx12 は肉片の映らない区間のみ
 # nps07（4:3の小窓・低画質）と cx06（352x240）は書き出し後の確認で除外
 # 特定の区間（設計書 §5.1）
 FIXED = {
@@ -37,44 +36,52 @@ FIXED = {
 }
 # ブロック → 使う素材（優先順）と画面部品
 PLAN = {
-    "B01": (["nps11", "cx02", "cx04", "nps05", "cx01"], "QuickCut+HudStamp", 2.5),
-    "B02": (["cx01", "nps10"], "FloatingHudVideoScene", 4),
-    "B03": (["nps02", "nps11"], "MysterySilhouette", 4),
-    "B04": (["nps11"], "TitleOverVideo", 4),
-    "B05": (["cx01", "nps10"], "TierRulesCard", 4),
-    "B06": (["cx02", "nps11"], "OverlayStatusHud", 4),
-    "B07": (["nps11", "cx02", "cx04"], "OverlayStatusHud", 4),
-    "B08": (["cx01", "cx14", "cx16"], "MultiVideoCompare", 0),
-    "B09": (["cx04", "nps11"], "OverlayStatusHud(hideFinalTier)", 4),
-    "B10": (["nps10", "cx01"], "SkillSlots", 4),
-    "B11": (["cx03", "nps09", "cx04"], "SkillPopup", 4),
-    "B12": (["cx03", "cx02", "nps11"], "DietChart", 4),
-    "B13": (["cx03", "nps09"], "VideoOnly", 4),
+    "B01": (["cx01", "cx02", "cx04", "nps05", "cx03"], "QuickCut+HudStamp", 2.5),
+    "B02": (["cx01", "nps01"], "FloatingHudVideoScene", 4),
+    "B03": (["nps02", "cx05"], "MysterySilhouette", 4),
+    "B04": (["cx02", "cx01"], "TitleOverVideo", 4),
+    "B05": (["cx01", "nps01"], "TierRulesCard", 4),
+    "B06": (["cx02", "cx04"], "OverlayStatusHud", 4),
+    "B07": (["cx04", "cx02", "cx01"], "OverlayStatusHud", 4),
+    "B08": (["cx01", "cx13", "cx16"], "MultiVideoCompare", 0),
+    "B09": (["cx04", "cx01"], "OverlayStatusHud(hideFinalTier)", 4),
+    "B10": (["cx05", "cx01"], "SkillSlots", 4),
+    "B11": (["cx03", "cx01", "cx04"], "SkillPopup", 4),
+    "B12": (["cx03", "cx02", "cx05"], "DietChart", 4),
+    "B13": (["cx03", "cx04"], "VideoOnly", 4),
     "B14": (["cx22", "cx02"], "SkillPopup+PinP", 4),
     "B15": (["cx22", "cx02"], "MultiVideoCompare(仕留める側/奪う側)", 4),
     "B16": (["nps05", "nps01"], "SkillPopup+BedRestHud", 4),
     "B17": (["nps01", "nps05"], "SpeciesLabel", 4),
-    "B18": (["cx03", "nps09"], "VideoOnly", 4),
-    "B19": (["nps11", "cx04"], "SkillCards3", 4),
-    "B20": (["nps10", "cx01"], "BottleneckBadge", 4),
-    "B21": (["cx01", "cx03", "nps10"], "PatchNotesCard(NERF)", 4),
-    "B22": (["nps02", "nps09", "cx04", "cx01"], "VideoOnly(数字テロップのみ)", 5),
-    "B23": (["cx03", "nps09"], "VideoOnly", 4),
-    "B24": (["cx02", "nps10", "nps09"], "MultiVideoCompare", 0),
+    "B18": (["cx03", "nps02"], "VideoOnly", 4),
+    "B19": (["cx04", "cx02", "cx03"], "SkillCards3", 4),
+    "B20": (["cx05", "cx01"], "BottleneckBadge", 4),
+    "B21": (["cx01", "cx03", "nps01"], "PatchNotesCard(NERF)", 4),
+    "B22": (["nps02", "cx05", "cx04", "cx01"], "VideoOnly(数字テロップのみ)", 5),
+    "B23": (["cx03", "cx05"], "VideoOnly", 4),
+    "B24": (["cx02", "nps01", "cx04"], "MultiVideoCompare", 0),
     "B25": (["cx04", "cx22", "cx12"], "MatchupTeaser", 4),
     "B26": (["cx04", "cx22"], "MatchupCard", 4),
     "B27": (["cx22", "nps19", "nps20"], "VideoOnly", 4),
-    "B28": (["cx04", "cx10", "cx12"], "MatchupCard", 4),
-    "B29": (["cx05", "cx10"], "RoleTeaser", 4),
+    "B28": (["cx04", "cx12"], "MatchupCard", 4),
+    "B29": (["cx05", "cx12"], "RoleTeaser", 4),
     "B30": (["cx13"], "SilhouetteReveal", 0),
-    "B31": (["cx13", "nps11", "cx04"], "MatchupCard", 4),
-    "B32": (["cx13", "cx04"], "MatchupCard+Telop", 4),
-    "B33": (["cx05", "cx13"], "ConditionBar", 4),
+    "B31": (["cx13", "cx04", "cx05"], "MatchupCard", 4),
+    "B32": (["cx04", "cx05"], "MatchupCard+Telop", 4),
+    "B33": (["cx05", "cx04"], "ConditionBar", 4),
     "B34": (["cx01", "cx20", "cx19"], "MultiVideoCompare+WeightBar", 0),
-    "B35": (["cx05", "cx04", "nps11"], "RoleVerdictCard", 4),
-    "B36": (["nps11", "cx01", "cx04"], "TierBoardScene", 4),
+    "B35": (["cx05", "cx04", "cx02"], "RoleVerdictCard", 4),
+    "B36": (["cx01", "cx04", "cx02"], "TierBoardScene", 4),
     "B37": (["nps05", "cx03"], "PatchNotesCard", 4),
-    "B38": (["nps11", "cx02", "cx13"], "NextEpisodeSilhouette", 4),
+    "B38": (["cx02", "cx04", "cx01"], "NextEpisodeSilhouette", 4),
+}
+CREDIT = {
+    "cx01": "映像：USFWS/NCTC（パブリックドメイン）", "cx02": "映像：Mike's Birds / CC BY-SA 2.0", "cx03": "映像：Jussy / CC BY 3.0",
+    "cx04": "映像：Jerry Harlin / CC BY 3.0", "cx05": "映像：Katmai National Park and Preserve / CC BY 2.0",
+    "cx10": "映像：Anita Ritenour / CC BY 2.0", "cx12": "映像：Kiliii Yuyan / CC BY 3.0", "cx13": "映像：WWF Tigers / CC BY 3.0",
+    "cx16": "映像：ZDF/Tango Film, Pelorus Jack Films / CC BY 4.0", "cx19": "映像：Lennart Hessel / CC BY 3.0",
+    "cx20": "映像：Amada44 / CC BY-SA 3.0", "cx22": "映像：Yellowstone National Park（パブリックドメイン）",
+    **{k: "映像：NPS / Neal Herbert（パブリックドメイン）" for k in ("nps01", "nps02", "nps05", "nps19", "nps20")},
 }
 cursor = {k: [0, v[0][0]] for k, v in SEGS.items()}  # [区間番号, 位置]
 
@@ -118,7 +125,7 @@ for ln in TL["lines"]:
         else:
             c["start_sec"] = round(ln["start_sec"], 3)
         c["src"] = LED[c["clip"]]["proxy_file"]
-        c["credit"] = LED[c["clip"]]["source"] + " / " + LED[c["clip"]]["license"]
+        c["credit"] = CREDIT[c["clip"]]
     out.append({"id": bid, "start_sec": ln["start_sec"], "end_sec": ln["end_sec"], "component": comp, "cuts": cuts})
 
 json.dump({"version": os.path.basename(_TLP), "fps": FPS, "total_sec": TL["total_sec"], "blocks": out},

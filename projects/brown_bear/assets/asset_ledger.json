@@ -19,7 +19,8 @@
   "behaviors": [
    "snow_den"
   ],
-  "usable_sec_est": 45
+  "usable_sec_est": 45,
+  "artist": "NPS / Neal Herbert"
  },
  {
   "id": "nps02",
@@ -41,7 +42,8 @@
   "behaviors": [
    "establishing"
   ],
-  "usable_sec_est": 15
+  "usable_sec_est": 15,
+  "artist": "NPS / Neal Herbert"
  },
  {
   "id": "nps03",
@@ -99,15 +101,16 @@
   "source_url": "https://www.nps.gov/media/video/view.htm?id=2BA10559-A0AC-4C20-8822-8329117C0B5D",
   "download_url": "https://www.nps.gov/nps-audiovideo/audiovideo/bf7508a8-1619-4bff-9699-a101fb8e20b81080p.mp4",
   "credit": "NPS / Neal Herbert",
-  "license": "NPS-hosted; no explicit statement (federal work presumed PD; confirm credit before use)",
-  "commercial_ok": "verify",
+  "license": "Public domain（NPS職員 Neal Herbert 撮影の米国政府著作物、17 U.S.C. §105。同撮影者の nps01/02 はページに Public domain と明記）",
+  "commercial_ok": true,
   "qc_grade": "A",
   "label_ja": "雪・冬眠明け（歩行）",
   "qc_note_ja": "6-66s 雪の中を歩く。近〜中距離。冒頭・末尾のタイトルカードは除く",
   "behaviors": [
    "snow_den"
   ],
-  "usable_sec_est": 55
+  "usable_sec_est": 55,
+  "artist": "NPS / Neal Herbert"
  },
  {
   "id": "nps06",
@@ -187,7 +190,7 @@
   "commercial_ok": "verify",
   "qc_grade": "B",
   "label_ja": "干潟でマテ貝掘り",
-  "qc_note_ja": "0:45-0:55, 1:45-1:55, 3:55-4:30 干潟を掘る親子。遠め。クレジット要確認",
+  "qc_note_ja": "0:45-0:55, 1:45-1:55, 3:55-4:30 干潟を掘る親子。遠め。クレジット要確認／2026-12-17: NPSページに「公共ドメインとみなすべきでない」とあり撮影者名もないため、権利確認まで不採用",
   "behaviors": [
    "dig",
    "cubs"
@@ -210,7 +213,7 @@
   "commercial_ok": "verify",
   "qc_grade": "B",
   "label_ja": "内陸のヒグマ（草原・川・ベリー・子グマ）",
-  "qc_note_ja": "0:15-0:25 草原, 0:42-0:50 子グマ2頭, 0:58-1:05 ベリー, 1:43-1:50 草原, 2:00-2:08 川。クレジット要確認",
+  "qc_note_ja": "0:15-0:25 草原, 0:42-0:50 子グマ2頭, 0:58-1:05 ベリー, 1:43-1:50 草原, 2:00-2:08 川。クレジット要確認／2026-12-17: NPSページに「公共ドメインとみなすべきでない」とあり撮影者名もないため、権利確認まで不採用",
   "behaviors": [
    "forage",
    "cubs",
@@ -234,7 +237,7 @@
   "commercial_ok": "verify",
   "qc_grade": "A",
   "label_ja": "ブルックス滝：立ち上がり・鮭捕り・闘争・水中",
-  "qc_note_ja": "0:39-0:50 立ち上がり/草原, 0:56-1:03 鮭を食べる, 1:09-1:30 滝での鮭捕り, 6:24-6:30 鮭, 6:45-6:51 鮭捕り, 7:03-7:15 2頭の闘争, 7:24-7:30 水中の熊, 7:25前後 子連れ。2.35:1の黒帯あり（16:9へ拡大トリミング）",
+  "qc_note_ja": "0:39-0:50 立ち上がり/草原, 0:56-1:03 鮭を食べる, 1:09-1:30 滝での鮭捕り, 6:24-6:30 鮭, 6:45-6:51 鮭捕り, 7:03-7:15 2頭の闘争, 7:24-7:30 水中の熊, 7:25前後 子連れ。2.35:1の黒帯あり（16:9へ拡大トリミング）／2026-12-17: NPSページに「公共ドメインとみなすべきでない」とあり撮影者名もないため、権利確認まで不採用",
   "behaviors": [
    "rear_fight",
    "salmon",
@@ -414,7 +417,8 @@
   "behaviors": [
    "wolf"
   ],
-  "usable_sec_est": 15
+  "usable_sec_est": 15,
+  "artist": "NPS / Neal Herbert"
  },
  {
   "id": "nps20",
@@ -436,7 +440,8 @@
   "behaviors": [
    "wolf"
   ],
-  "usable_sec_est": 15
+  "usable_sec_est": 15,
+  "artist": "NPS / Neal Herbert"
  },
  {
   "id": "nps21",
@@ -619,8 +624,8 @@
   "title": "File:Brown Bear (Ursus arctos).webm",
   "source": "Wikimedia Commons（kota がダウンロード提供）",
   "source_url": "https://commons.wikimedia.org/wiki/File:Brown_Bear_(Ursus_arctos).webm",
-  "license": "Public domain（Commons APIで確認済）",
-  "artist": "要転記（公開前にCommonsページの作者名をクレジットへ）",
+  "license": "Public domain（米国政府著作物）",
+  "artist": "USFWS/NCTC",
   "commercial_ok": true,
   "qc_grade": "A",
   "label_ja": "草原で採食・歩行（寄り）",
@@ -629,7 +634,8 @@
    "forage",
    "walk"
   ],
-  "usable_sec_est": 35
+  "usable_sec_est": 35,
+  "license_checked": "2026-12-17 Commonsファイルページで作者・ライセンスを確認"
  },
  {
   "id": "cx02",
@@ -640,8 +646,8 @@
   "title": "File:Brown bear fishing for salmon -- Crescent Lake, Alaska - August 2015.webm",
   "source": "Wikimedia Commons（kota がダウンロード提供）",
   "source_url": "https://commons.wikimedia.org/wiki/File:Brown_bear_fishing_for_salmon_--_Crescent_Lake,_Alaska_-_August_2015.webm",
-  "license": "CC BY-SA 2.0（Commons APIで確認済）",
-  "artist": "要転記（公開前にCommonsページの作者名をクレジットへ）",
+  "license": "CC BY-SA 2.0",
+  "artist": "Mike's Birds",
   "commercial_ok": true,
   "qc_grade": "A",
   "label_ja": "川で鮭を追う（走る・立ち上がる）",
@@ -651,7 +657,8 @@
    "run",
    "rear_fight"
   ],
-  "usable_sec_est": 25
+  "usable_sec_est": 25,
+  "license_checked": "2026-12-17 Commonsファイルページで作者・ライセンスを確認"
  },
  {
   "id": "cx03",
@@ -662,8 +669,8 @@
   "title": "File:Grizzly bear and her cubs eating grass.webm",
   "source": "Wikimedia Commons（kota がダウンロード提供）",
   "source_url": "https://commons.wikimedia.org/wiki/File:Grizzly_bear_and_her_cubs_eating_grass.webm",
-  "license": "CC BY 3.0（Commons APIで確認済）",
-  "artist": "要転記（公開前にCommonsページの作者名をクレジットへ）",
+  "license": "CC BY 3.0",
+  "artist": "Jussy",
   "commercial_ok": true,
   "qc_grade": "A",
   "label_ja": "母グマと子3頭の採食",
@@ -672,7 +679,8 @@
    "cubs",
    "forage"
   ],
-  "usable_sec_est": 60
+  "usable_sec_est": 60,
+  "license_checked": "2026-12-17 Commonsファイルページで作者・ライセンスを確認"
  },
  {
   "id": "cx04",
@@ -683,8 +691,8 @@
   "title": "File:Grizzly bears (Ursus arctos) in Alaska.webm",
   "source": "Wikimedia Commons（kota がダウンロード提供）",
   "source_url": "https://commons.wikimedia.org/wiki/File:Grizzly_bears_(Ursus_arctos)_in_Alaska.webm",
-  "license": "CC BY 3.0（Commons APIで確認済）",
-  "artist": "要転記（公開前にCommonsページの作者名をクレジットへ）",
+  "license": "CC BY 3.0",
+  "artist": "Jerry Harlin",
   "commercial_ok": true,
   "qc_grade": "A",
   "label_ja": "川の中で2頭が向き合う・小競り合い",
@@ -693,7 +701,8 @@
    "rear_fight",
    "walk"
   ],
-  "usable_sec_est": 30
+  "usable_sec_est": 30,
+  "license_checked": "2026-12-17 Commonsファイルページで作者・ライセンスを確認"
  },
  {
   "id": "cx05",
@@ -704,8 +713,8 @@
   "title": "File:Brown bears play fighting.webm",
   "source": "Wikimedia Commons（kota がダウンロード提供）",
   "source_url": "https://commons.wikimedia.org/wiki/File:Brown_bears_play_fighting.webm",
-  "license": "Public domain（Commons APIで確認済）",
-  "artist": "要転記（公開前にCommonsページの作者名をクレジットへ）",
+  "license": "CC BY 2.0",
+  "artist": "Katmai National Park and Preserve",
   "commercial_ok": true,
   "qc_grade": "B",
   "label_ja": "川で2頭がじゃれ合い（遠景）",
@@ -713,7 +722,8 @@
   "behaviors": [
    "rear_fight"
   ],
-  "usable_sec_est": 20
+  "usable_sec_est": 20,
+  "license_checked": "2026-12-17 Commonsファイルページで作者・ライセンスを確認"
  },
  {
   "id": "cx06",
@@ -807,7 +817,17 @@
   "behaviors": [
    "polar_bear"
   ],
-  "usable_sec_est": 20
+  "usable_sec_est": 20,
+  "usable": [
+   [
+    18,
+    26
+   ],
+   [
+    36,
+    44
+   ]
+  ]
  },
  {
   "id": "cx11",
@@ -845,7 +865,17 @@
   "behaviors": [
    "polar_bear"
   ],
-  "usable_sec_est": 15
+  "usable_sec_est": 15,
+  "usable": [
+   [
+    0,
+    9
+   ],
+   [
+    15,
+    19
+   ]
+  ]
  },
  {
   "id": "cx13",
@@ -996,8 +1026,8 @@
   "title": "File:Hippos in the Hluhluwe-Umfolozi Game Reserve.webm",
   "source": "Wikimedia Commons（kota がダウンロード提供）",
   "source_url": "https://commons.wikimedia.org/wiki/File:Hippos_in_the_Hluhluwe-Umfolozi_Game_Reserve.webm",
-  "license": "CC BY-SA 3.0（Commons APIで確認済）",
-  "artist": "要転記（公開前にCommonsページの作者名をクレジットへ）",
+  "license": "CC BY-SA 3.0",
+  "artist": "Amada44",
   "commercial_ok": true,
   "qc_grade": "A",
   "label_ja": "川岸で休むカバの群れ（野生）",
@@ -1005,7 +1035,8 @@
   "behaviors": [
    "hippo"
   ],
-  "usable_sec_est": 20
+  "usable_sec_est": 20,
+  "license_checked": "2026-12-17 Commonsファイルページで作者・ライセンスを確認"
  },
  {
   "id": "cx21",
@@ -1034,8 +1065,8 @@
   "title": "File:Wolf b-roll footage.webm",
   "source": "Wikimedia Commons（kota がダウンロード提供）",
   "source_url": "https://commons.wikimedia.org/wiki/File:Wolf_b-roll_footage.webm",
-  "license": "Public domain",
-  "artist": "NPS (Yellowstone)",
+  "license": "Public domain（米国政府著作物）",
+  "artist": "Yellowstone National Park",
   "commercial_ok": true,
   "qc_grade": "A",
   "label_ja": "オオカミ：寄り・群れ・獲物の周り",
@@ -1043,6 +1074,7 @@
   "behaviors": [
    "wolf"
   ],
-  "usable_sec_est": 60
+  "usable_sec_est": 60,
+  "license_checked": "2026-12-17 Commonsファイルページで作者・ライセンスを確認"
  }
 ]
