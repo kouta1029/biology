@@ -1,6 +1,6 @@
 {
   "project_name": "ecological-archive-10-brown-bear",
-  "script_path": "../script/narration_v0_1_voicevox.txt",
+  "script_path": "../script/narration_v0_2_voicevox.txt",
   "full_mp4": "C:/Users/akasofukouta/Documents/生態アーカイブ/studio/out/brown-bear-final-master.mp4",
   "custom_pre_render_cmd": "cmd /c \"cd /d C:/Users/akasofukouta/Documents/生態アーカイブ/studio && npx tsc --noEmit\"",
   "lufs_min": -15.3,
