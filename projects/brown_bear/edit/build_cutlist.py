@@ -122,5 +122,7 @@ for ln in TL["lines"]:
 
 json.dump({"version": os.path.basename(_TLP), "fps": FPS, "total_sec": TL["total_sec"], "blocks": out},
           open(OUT, "w"), ensure_ascii=False, indent=1)
+if "final" in _TLP:  # コンポジションが読むコピー
+    json.dump({"blocks": out}, open(f"{BASE}/../../studio/src/data/brownBearCutlist.json", "w"), ensure_ascii=False, indent=1)
 n = sum(len(b["cuts"]) for b in out)
 print("blocks", len(out), "cuts", n, "clips used", sorted({c["clip"] for b in out for c in b["cuts"]}))
