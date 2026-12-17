@@ -1,0 +1,102 @@
+# pass1 (-14.5/-2.0/11)
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'C:\Users\akasofukouta\Documents\生態アーカイブ\.claude\worktrees\distracted-kalam-c6eb43\studio\out\brown-bear-final-master.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf61.7.100
+    comment         : Made with Remotion 4.0.548
+  Duration: 00:10:07.94, start: 0.000000, bitrate: 6634 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuvj420p(pc, bt470bg/unknown/unknown, progressive), 1920x1080 [SAR 1:1 DAR 16:9], 6308 kb/s, 30 fps, 30 tbr, 90k tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+    Side data:
+      ICC Profile: (456 bytes)
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 317 kb/s (default)
+    Metadata:
+      handler_name    : SoundHandler
+Stream mapping:
+  Stream #0:1 -> #0:0 (aac (native) -> pcm_s16le (native))
+Press [q] to stop, [?] for help
+Output #0, null, to 'pipe:':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    comment         : Made with Remotion 4.0.548
+    encoder         : Lavf63.1.102
+  Stream #0:0(und): Audio: pcm_s16le, 192000 Hz, stereo, s16, 6144 kb/s (default)
+    Metadata:
+      encoder         : Lavc63.1.102 pcm_s16le
+      handler_name    : SoundHandler
+[Parsed_loudnorm_0 @ 0000018f66c60580] 
+{
+	"input_i" : "-23.60",
+	"input_tp" : "-4.51",
+	"input_lra" : "4.10",
+	"input_thresh" : "-33.72",
+	"output_i" : "-15.04",
+	"output_tp" : "-2.00",
+	"output_lra" : "3.20",
+	"output_thresh" : "-25.14",
+	"normalization_type" : "dynamic",
+	"target_offset" : "0.54"
+}
+[out#0/null @ 0000018f64db3880] video:0KiB audio:455952KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+size=N/A time=00:10:08.00 bitrate=N/A speed=39.6x elapsed=0:00:15.36    
+
+# pass2
+loudnorm=I=-14.5:TP=-2.0:LRA=11:measured_I=-23.60:measured_TP=-4.51:measured_LRA=4.10:measured_thresh=-33.72:offset=0.54:linear=true:print_format=json
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'C:\Users\akasofukouta\Documents\生態アーカイブ\.claude\worktrees\distracted-kalam-c6eb43\studio\out\brown-bear-final-master.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf61.7.100
+    comment         : Made with Remotion 4.0.548
+  Duration: 00:10:07.94, start: 0.000000, bitrate: 6634 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuvj420p(pc, bt470bg/unknown/unknown, progressive), 1920x1080 [SAR 1:1 DAR 16:9], 6308 kb/s, 30 fps, 30 tbr, 90k tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+    Side data:
+      ICC Profile: (456 bytes)
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 317 kb/s (default)
+    Metadata:
+      handler_name    : SoundHandler
+Stream mapping:
+  Stream #0:0 -> #0:0 (copy)
+  Stream #0:1 -> #0:1 (aac (native) -> aac (native))
+Press [q] to stop, [?] for help
+Output #0, mp4, to 'C:\Users\akasofukouta\Documents\生態アーカイブ\.claude\worktrees\distracted-kalam-c6eb43\studio\out\brown-bear-final-master-ln.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    comment         : Made with Remotion 4.0.548
+    encoder         : Lavf63.1.102
+  Stream #0:0(und): Video: h264 (High) (avc1 / 0x31637661), yuvj420p(pc, bt470bg/unknown/unknown, progressive), 1920x1080 [SAR 1:1 DAR 16:9], q=2-31, 6308 kb/s, 30 fps, 30 tbr, 90k tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+    Side data:
+      ICC Profile: (456 bytes)
+  Stream #0:1(und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 192 kb/s (default)
+    Metadata:
+      encoder         : Lavc63.1.102 aac
+      handler_name    : SoundHandler
+[Parsed_loudnorm_0 @ 0000026f2a095500] 
+{
+	"input_i" : "-23.60",
+	"input_tp" : "-4.51",
+	"input_lra" : "4.10",
+	"input_thresh" : "-33.72",
+	"output_i" : "-14.68",
+	"output_tp" : "-2.00",
+	"output_lra" : "3.10",
+	"output_thresh" : "-24.77",
+	"normalization_type" : "dynamic",
+	"target_offset" : "0.18"
+}
+[mp4 @ 0000026f2c075880] Starting second pass: moving the moov atom to the beginning of the file
+[out#0/mp4 @ 0000026f2a029980] video:468156KiB audio:14342KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.135364%
+frame=18238 fps=618 q=-1.0 Lsize=  483151KiB time=00:10:08.00 bitrate=6509.8kbits/s speed=20.6x elapsed=0:00:29.53    
+[aac @ 0000026f2c2fa500] Qavg: 1380.892
