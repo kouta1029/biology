@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <!-- C09_01: ジャイアントパンダの消化管模式図＋F7照合済み数値ボード -->
+  <rect width="1280" height="720" fill="#FAF6EE" />
+  <rect x="24" y="24" width="1232" height="672" rx="24" fill="none" stroke="#2B2B2B" stroke-width="2.5" stroke-opacity="0.14" />
+
+  <text x="640" y="84" text-anchor="middle" font-family="'Noto Sans JP', 'Yu Gothic UI', sans-serif" font-size="34" font-weight="900" fill="#2B2B2B">ジャイアントパンダ：肉食に似た「短い管」の竹戦略</text>
+
+  <!-- 上段：パンダの単純・一直線な消化管模式図 -->
+  <g id="panda-tract" transform="translate(88, 134)">
+    <rect x="0" y="0" width="1104" height="206" rx="22" fill="#FFFFFF" stroke="#5B7A99" stroke-width="4" />
+    <text x="36" y="46" font-family="'Noto Sans JP', sans-serif" font-size="22" font-weight="800" fill="#5B7A99">消化管の特徴：大きな発酵室がない</text>
+
+    <!-- 一直線の単純な管 -->
+    <g transform="translate(86, 118)">
+      <circle cx="0" cy="0" r="34" fill="#1E5631" />
+      <text x="0" y="8" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="20" font-weight="800" fill="#FAF6EE">口</text>
+
+      <!-- 単純な胃 -->
+      <line x1="34" y1="0" x2="200" y2="0" stroke="#2B2B2B" stroke-width="12" stroke-linecap="round" />
+      <ellipse cx="264" cy="0" rx="64" ry="34" fill="#5B7A99" fill-opacity="0.22" stroke="#5B7A99" stroke-width="4" />
+      <text x="264" y="7" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="18" font-weight="800" fill="#2B2B2B">単純な胃</text>
+
+      <!-- 短い腸（高速通過矢印） -->
+      <line x1="328" y1="0" x2="770" y2="0" stroke="#5B7A99" stroke-width="14" stroke-linecap="round" />
+      <polyline points="748,-20 778,0 748,20" fill="none" stroke="#5B7A99" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
+      <text x="548" y="-22" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="19" font-weight="800" fill="#5B7A99">比較的短い腸（消化しきれない繊維は速く排出）</text>
+
+      <circle cx="848" cy="0" r="34" fill="#7A7A7A" />
+      <text x="848" y="8" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="18" font-weight="800" fill="#FAF6EE">排出</text>
+    </g>
+  </g>
+
+  <!-- 下段左：乾物消化率 約20%未満（F7照合済み） -->
+  <g id="panda-stat-1" transform="translate(88, 378)">
+    <rect x="0" y="0" width="528" height="260" rx="22" fill="#FFFFFF" stroke="#2B2B2B" stroke-width="3" />
+    <text x="34" y="52" font-family="'Noto Sans JP', sans-serif" font-size="22" font-weight="800" fill="#2B2B2B">竹の乾物消化率</text>
+    <text x="34" y="138" font-family="'Noto Sans JP', sans-serif" font-size="58" font-weight="900" fill="#5B7A99">約 20% 未満</text>
+
+    <!-- 横バーゲージ -->
+    <rect x="34" y="168" width="460" height="24" rx="12" fill="#2B2B2B" fill-opacity="0.10" />
+    <rect x="34" y="168" width="92" height="24" rx="12" fill="#5B7A99" />
+    <text x="34" y="230" font-family="'Noto Sans JP', sans-serif" font-size="15" fill="#7A7A7A">出典：Dierenfeld et al. (1982); Curr Biol (2019)</text>
+  </g>
+
+  <!-- 下段右：エネルギーの48〜61%を竹のタンパク質から（F7照合済み） -->
+  <g id="panda-stat-2" transform="translate(664, 378)">
+    <rect x="0" y="0" width="528" height="260" rx="22" fill="#FFFFFF" stroke="#1E5631" stroke-width="3" />
+    <text x="34" y="52" font-family="'Noto Sans JP', sans-serif" font-size="22" font-weight="800" fill="#1E5631">竹のタンパク質から得るエネルギー比率</text>
+    <text x="34" y="138" font-family="'Noto Sans JP', sans-serif" font-size="58" font-weight="900" fill="#1E5631">約 48〜61%</text>
+
+    <!-- 横バーゲージ -->
+    <rect x="34" y="168" width="460" height="24" rx="12" fill="#2B2B2B" fill-opacity="0.10" />
+    <rect x="34" y="168" width="220" height="24" rx="12" fill="#1E5631" />
+    <rect x="254" y="168" width="60" height="24" rx="12" fill="#E39A3B" />
+    <text x="34" y="230" font-family="'Noto Sans JP', sans-serif" font-size="15" fill="#7A7A7A">出典：Nie et al. (2019)｜部位を選び大量に食べる適応</text>
+  </g>
+</svg>

@@ -1,0 +1,102 @@
+[
+  {
+    "local_file": "projects/camouflage/assets/raw_footage/camo_cuttlefish_1.jpg",
+    "species_jp": "コウイカ（暗所ステルス）",
+    "wikimedia_title": "File:Cuttlefish at night.jpg",
+    "author": "Victor Micallef",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cuttlefish_at_night.jpg",
+    "width": 3680,
+    "height": 2760
+  },
+  {
+    "local_file": "projects/camouflage/assets/raw_footage/camo_cuttlefish_2.jpg",
+    "species_jp": "コウイカ（皮膚質感変形）",
+    "wikimedia_title": "File:Sepia smithi.jpg",
+    "author": "Rickard Zerpe",
+    "license": "CC BY 2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Sepia_smithi.jpg",
+    "width": 3639,
+    "height": 2729
+  },
+  {
+    "local_file": "projects/camouflage/assets/raw_footage/camo_flamboyant.jpg",
+    "species_jp": "ハナイカ（鮮烈な色素胞）",
+    "wikimedia_title": "File:Flamboyant cuttlefish (Ascarosepion pfefferi) (14217841147).jpg",
+    "author": "Rickard Zerpe",
+    "license": "CC BY-SA 2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Flamboyant_cuttlefish_(Ascarosepion_pfefferi)_(14217841147).jpg",
+    "width": 4608,
+    "height": 3456
+  },
+  {
+    "local_file": "projects/camouflage/assets/raw_footage/camo_glassfrog_1.jpg",
+    "species_jp": "グラスフロッグ（透明な体）",
+    "wikimedia_title": "File:Flickr - ggallice - Glass frog (4) cropped.jpg",
+    "author": "Geoff Gallice from Gainesville, FL, USA",
+    "license": "CC BY 2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Flickr_-_ggallice_-_Glass_frog_(4)_cropped.jpg",
+    "width": 2445,
+    "height": 1992
+  },
+  {
+    "local_file": "projects/camouflage/assets/raw_footage/camo_glassfrog_2.jpg",
+    "species_jp": "グラスフロッグ（別アングル）",
+    "wikimedia_title": "File:Hyalinobatrachium kawense.jpg",
+    "author": "A. Aury",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Hyalinobatrachium_kawense.jpg",
+    "width": 1697,
+    "height": 1280
+  },
+  {
+    "local_file": "projects/camouflage/assets/raw_footage/camo_chameleon_1.jpg",
+    "species_jp": "パンサーカメレオン（青緑構造色）",
+    "wikimedia_title": "File:Panther chameleon (Furcifer pardalis) male Nosy Be.jpg",
+    "author": "Charles J. Sharp",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Panther_chameleon_(Furcifer_pardalis)_male_Nosy_Be.jpg",
+    "width": 4355,
+    "height": 2903
+  },
+  {
+    "local_file": "projects/camouflage/assets/raw_footage/camo_chameleon_2.jpg",
+    "species_jp": "パンサーカメレオン（鮮やか変色）",
+    "wikimedia_title": "File:Panther chameleon (Furcifer pardalis) male Montagne d’Ambre.jpg",
+    "author": "Charles J. Sharp",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Panther_chameleon_(Furcifer_pardalis)_male_Montagne_d%E2%80%99Ambre.jpg",
+    "width": 6000,
+    "height": 2880
+  },
+  {
+    "local_file": "projects/camouflage/assets/raw_footage/camo_leafinsect_1.jpg",
+    "species_jp": "コノハムシ（葉の完全擬態）",
+    "wikimedia_title": "File:Giant Leaf Insect (Phyllium giganteum) (8758260988).jpg",
+    "author": "Bernard DUPONT from FRANCE",
+    "license": "CC BY-SA 2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Giant_Leaf_Insect_(Phyllium_giganteum)_(8758260988).jpg",
+    "width": 3813,
+    "height": 2502
+  },
+  {
+    "local_file": "projects/camouflage/assets/raw_footage/camo_orchidmantis_1.jpg",
+    "species_jp": "ハナカマキリ（花びら攻撃擬態）",
+    "wikimedia_title": "File:Hymenopus coronatus Resting on Orchid Petals.jpg",
+    "author": "MicrocosmicWorld",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Hymenopus_coronatus_Resting_on_Orchid_Petals.jpg",
+    "width": 6000,
+    "height": 4169
+  },
+  {
+    "local_file": "projects/camouflage/assets/raw_footage/camo_ultrablack_1.jpg",
+    "species_jp": "フウチョウの仲間（超黒の羽）",
+    "wikimedia_title": "File:Paradise Riflebird (Ptiloris paradiseus) (31418919975).jpg",
+    "author": "Dominic Sherony",
+    "license": "CC BY-SA 2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Paradise_Riflebird_(Ptiloris_paradiseus)_(31418919975).jpg",
+    "width": 3462,
+    "height": 2319
+  }
+]

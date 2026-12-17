@@ -29,6 +29,7 @@ env/
 # Blender & Render Artifacts (Local GPU is NOT used)
 *.blend1
 *.blend2
+*.wav
 /renders/
 /frames/
 /output/
@@ -44,9 +45,23 @@ env/
 .ipynb_checkpoints/
 /content/
 
+# Node / Remotion Studio
+node_modules/
+studio/out/
+studio/.remotion/
+studio/public/media/
+studio/public/audio/
+studio/public/models/*.glb
+studio/public/models/*.gltf
+studio/public/models/*.obj
+studio/public/models/*.fbx
+
 # OS Specific
 Thumbs.db
 ehthumbs.db
 Desktop.ini
 $RECYCLE.BIN/
 .DS_Store
+
+# Voice synthesis caches (regenerable)
+**/wav_cache_*/

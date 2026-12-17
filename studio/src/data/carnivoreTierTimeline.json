@@ -1,0 +1,717 @@
+{
+  "project": "carnivore_tier_full",
+  "fps": 30,
+  "total_sec": 748.801,
+  "total_frames": 22464,
+  "chapters": {
+    "C01": {
+      "start_frame": 8,
+      "end_frame": 1151
+    },
+    "C02": {
+      "start_frame": 1188,
+      "end_frame": 3334
+    },
+    "C03": {
+      "start_frame": 3371,
+      "end_frame": 5313
+    },
+    "C04": {
+      "start_frame": 5350,
+      "end_frame": 7648
+    },
+    "C05": {
+      "start_frame": 7686,
+      "end_frame": 10669
+    },
+    "C06": {
+      "start_frame": 10706,
+      "end_frame": 12897
+    },
+    "C07": {
+      "start_frame": 12934,
+      "end_frame": 16129
+    },
+    "C08": {
+      "start_frame": 16166,
+      "end_frame": 19466
+    },
+    "C09": {
+      "start_frame": 19526,
+      "end_frame": 21330
+    },
+    "C10": {
+      "start_frame": 21368,
+      "end_frame": 22428
+    }
+  },
+  "bgm_mute_windows": [
+    {
+      "start_frame": 276,
+      "end_frame": 299,
+      "reason": "turning_point_before_C01_L02"
+    },
+    {
+      "start_frame": 1512,
+      "end_frame": 1536,
+      "reason": "turning_point_before_C02_L02"
+    },
+    {
+      "start_frame": 2636,
+      "end_frame": 2657,
+      "reason": "turning_point_before_C02_L05"
+    },
+    {
+      "start_frame": 4135,
+      "end_frame": 4157,
+      "reason": "turning_point_before_C03_L03"
+    },
+    {
+      "start_frame": 4534,
+      "end_frame": 4558,
+      "reason": "turning_point_before_C03_L04"
+    },
+    {
+      "start_frame": 6490,
+      "end_frame": 6512,
+      "reason": "turning_point_before_C04_L04"
+    },
+    {
+      "start_frame": 8501,
+      "end_frame": 8522,
+      "reason": "turning_point_before_C05_L03"
+    },
+    {
+      "start_frame": 9846,
+      "end_frame": 9869,
+      "reason": "turning_point_before_C05_L06"
+    },
+    {
+      "start_frame": 11886,
+      "end_frame": 11908,
+      "reason": "turning_point_before_C06_L04"
+    },
+    {
+      "start_frame": 13677,
+      "end_frame": 13699,
+      "reason": "turning_point_before_C07_L03"
+    },
+    {
+      "start_frame": 14660,
+      "end_frame": 14683,
+      "reason": "turning_point_before_C07_L06"
+    },
+    {
+      "start_frame": 16928,
+      "end_frame": 16988,
+      "reason": "climax_bumper_before_C08_L03"
+    },
+    {
+      "start_frame": 17335,
+      "end_frame": 17358,
+      "reason": "turning_point_before_C08_L04"
+    },
+    {
+      "start_frame": 19025,
+      "end_frame": 19049,
+      "reason": "turning_point_before_C08_L08"
+    },
+    {
+      "start_frame": 19466,
+      "end_frame": 19526,
+      "reason": "climax_bumper_before_C09_L00"
+    },
+    {
+      "start_frame": 19880,
+      "end_frame": 19904,
+      "reason": "turning_point_before_C09_L01"
+    },
+    {
+      "start_frame": 20878,
+      "end_frame": 20901,
+      "reason": "turning_point_before_C09_L04"
+    }
+  ],
+  "lines": [
+    {
+      "id": "C01_L01",
+      "chapter": "C01",
+      "prosody": "HOOK",
+      "start_sec": 0.25,
+      "end_sec": 9.199,
+      "start_frame": 8,
+      "end_frame": 276,
+      "text": "陸上肉食獣サーバーで一番ぶっ壊れな最強ビルドといえば、百獣の王ライオンや単体最強のトラを思い浮かべるかもしれません。"
+    },
+    {
+      "id": "C01_L02",
+      "chapter": "C01",
+      "prosody": "REVEAL",
+      "start_sec": 9.979,
+      "end_sec": 24.603,
+      "start_frame": 299,
+      "end_frame": 738,
+      "text": "ところが今回の環境メタ解析で「Sランク」を単独制覇したのは、ネコ科でもクマ科でもない意外なハンター。さらに肉食獣のルールごと吹き飛ばす、体重六トン級の草食レイドボスも潜んでいます。"
+    },
+    {
+      "id": "C01_L03",
+      "chapter": "C01",
+      "prosody": "HOOK",
+      "start_sec": 24.983,
+      "end_sec": 38.359,
+      "start_frame": 749,
+      "end_frame": 1151,
+      "text": "今回は「狩猟効率・身体スペック・生存適応力・防衛対抗力」の四軸スコアと弱点ペナルティで、陸上肉食獣サーバー九種を徹底格付けします。"
+    },
+    {
+      "id": "C02_L01",
+      "chapter": "C02",
+      "prosody": "NORMAL",
+      "start_sec": 39.609,
+      "end_sec": 50.404,
+      "start_frame": 1188,
+      "end_frame": 1512,
+      "text": "まずは最下位ティアから見ていきましょう。なお前提として、進化はポイントを自分で選んで振るのではなく、環境で結果的に生き残ったビルドの話です。"
+    },
+    {
+      "id": "C02_L02",
+      "chapter": "C02",
+      "prosody": "REVEAL",
+      "start_sec": 51.184,
+      "end_sec": 64.016,
+      "start_frame": 1536,
+      "end_frame": 1920,
+      "text": "記念すべき「Fランク」に配置するのは、なんと「ジャイアントパンダ」。実は分類上、立派な食肉目クマ科、つまり肉食獣サーバーの登録キャラクターです。"
+    },
+    {
+      "id": "C02_L03",
+      "chapter": "C02",
+      "prosody": "NORMAL",
+      "start_sec": 64.516,
+      "end_sec": 77.039,
+      "start_frame": 1935,
+      "end_frame": 2311,
+      "text": "犬歯も消化管の構造も基本は肉食動物ベースのままなのに、食事のおよそ九十九パーセントを栄養価の低い竹へ振り切るという、前代未聞のビルド転向を行いました。"
+    },
+    {
+      "id": "C02_L04",
+      "chapter": "C02",
+      "prosody": "NORMAL",
+      "start_sec": 77.539,
+      "end_sec": 87.853,
+      "start_frame": 2326,
+      "end_frame": 2636,
+      "text": "ゲノム解析では、肉のうま味を感じる受容体遺伝子が機能を失っていることも報告されており、もはや肉を食べる気力そのものがオフになっています。"
+    },
+    {
+      "id": "C02_L05",
+      "chapter": "C02",
+      "prosody": "TENSION",
+      "start_sec": 88.573,
+      "end_sec": 97.256,
+      "start_frame": 2657,
+      "end_frame": 2918,
+      "text": "しかし竹は消化効率が極めて悪いため、一日に十時間から十六時間も食べ続けなければエネルギーを維持できません。"
+    },
+    {
+      "id": "C02_L06",
+      "chapter": "C02",
+      "prosody": "NORMAL",
+      "start_sec": 97.756,
+      "end_sec": 111.132,
+      "start_frame": 2933,
+      "end_frame": 3334,
+      "text": "熊としての体格と省エネ代謝で生き残ってはいますが、肉食獣サーバーで狩猟を完全放棄した弱点ペナルティ一段減点。素点四十点から「Fランク」へ配置します。"
+    },
+    {
+      "id": "C03_L01",
+      "chapter": "C03",
+      "prosody": "NORMAL",
+      "start_sec": 112.382,
+      "end_sec": 126.537,
+      "start_frame": 3371,
+      "end_frame": 3796,
+      "text": "続いて「Dランク」は、サバンナ最速のスピードスター「チーター」です。短距離の最高速度は時速百キロメートル前後、わずか数秒でトップスピードに達します。"
+    },
+    {
+      "id": "C03_L02",
+      "chapter": "C03",
+      "prosody": "NORMAL",
+      "start_sec": 127.037,
+      "end_sec": 137.842,
+      "start_frame": 3811,
+      "end_frame": 4135,
+      "text": "細長い脚、しなる背骨、スパイクのように地面を噛む引っ込められない爪。すべてを加速力へ一点振りした、典型的なガラスキャノンビルドです。"
+    },
+    {
+      "id": "C03_L03",
+      "chapter": "C03",
+      "prosody": "TENSION",
+      "start_sec": 138.562,
+      "end_sec": 151.138,
+      "start_frame": 4157,
+      "end_frame": 4534,
+      "text": "しかし、スピード全振りの代償はあまりにも過酷です。体を極限まで軽量化した結果、防御力と格闘戦のパワーは大型肉食獣の中で最弱クラス。"
+    },
+    {
+      "id": "C03_L04",
+      "chapter": "C03",
+      "prosody": "REVEAL",
+      "start_sec": 151.918,
+      "end_sec": 163.865,
+      "start_frame": 4558,
+      "end_frame": 4916,
+      "text": "ここで第一のマッチアップ検証、「チーター対ブチハイエナ」。せっかく命がけで仕留めた獲物も、ハイエナやライオンに横取りされる「ルート横取り」の被害が絶えません。"
+    },
+    {
+      "id": "C03_L05",
+      "chapter": "C03",
+      "prosody": "NORMAL",
+      "start_sec": 164.365,
+      "end_sec": 177.09,
+      "start_frame": 4931,
+      "end_frame": 5313,
+      "text": "さらに過去の個体数激減による遺伝的多様性の低さも大きな懸念材料。四軸平均は四十五点、ロマンあふれる紙装甲ビルドとして「Dランク」です。"
+    },
+    {
+      "id": "C04_L01",
+      "chapter": "C04",
+      "prosody": "REVEAL",
+      "start_sec": 178.34,
+      "end_sec": 188.356,
+      "start_frame": 5350,
+      "end_frame": 5651,
+      "text": "続いて「Cランク」に登場するのは、狩猟効率だけ見ればサーバー最強クラス、アフリカの「リカオン」です。"
+    },
+    {
+      "id": "C04_L02",
+      "chapter": "C04",
+      "prosody": "NORMAL",
+      "start_sec": 188.856,
+      "end_sec": 205.539,
+      "start_frame": 5666,
+      "end_frame": 6166,
+      "text": "十頭前後の群れで役割を分担し、獲物を交互に追い立てるリレー戦術を駆使します。研究条件による幅はあるものの、狩猟成功率は六十パーセントから八十五パーセント前後と、陸上大型肉食獣トップ級です。"
+    },
+    {
+      "id": "C04_L03",
+      "chapter": "C04",
+      "prosody": "NORMAL",
+      "start_sec": 206.039,
+      "end_sec": 216.343,
+      "start_frame": 6181,
+      "end_frame": 6490,
+      "text": "さらに仲間同士の絆も極めて強く、狩りに参加できなかった子どもや傷ついた仲間へ吐き戻して食料を分け与える、理想のパーティプレイを見せます。"
+    },
+    {
+      "id": "C04_L04",
+      "chapter": "C04",
+      "prosody": "TENSION",
+      "start_sec": 217.063,
+      "end_sec": 229.735,
+      "start_frame": 6512,
+      "end_frame": 6892,
+      "text": "しかし、ここでサイズという現実の壁が立ちはだかります。リカオンの体重は二十キロから三十キログラム前後と、ライオンやブチハイエナに比べて圧倒的に軽量です。"
+    },
+    {
+      "id": "C04_L05",
+      "chapter": "C04",
+      "prosody": "NORMAL",
+      "start_sec": 230.235,
+      "end_sec": 243.376,
+      "start_frame": 6907,
+      "end_frame": 7301,
+      "text": "そのためライオンやハイエナとの直接衝突では勝ち目が薄く、獲物を奪われたり縄張りを追われたりしやすいうえ、生息地分断により国際自然保護連合の絶滅危惧種に指定されています。"
+    },
+    {
+      "id": "C04_L06",
+      "chapter": "C04",
+      "prosody": "NORMAL",
+      "start_sec": 243.876,
+      "end_sec": 254.937,
+      "start_frame": 7316,
+      "end_frame": 7648,
+      "text": "狩猟効率九十四点は驚異的ですが、身体スペックと環境リスクの制約から四軸平均六十四点、「Cランク」と評価します。"
+    },
+    {
+      "id": "C05_L01",
+      "chapter": "C05",
+      "prosody": "REVEAL",
+      "start_sec": 256.187,
+      "end_sec": 268.539,
+      "start_frame": 7686,
+      "end_frame": 8056,
+      "text": "ここから中堅上位の「Bランク」帯に入ります。まずは百獣の王「ライオン」。えっ、ライオンがBランク？と思う方も多いはずです。"
+    },
+    {
+      "id": "C05_L02",
+      "chapter": "C05",
+      "prosody": "NORMAL",
+      "start_sec": 269.039,
+      "end_sec": 283.354,
+      "start_frame": 8071,
+      "end_frame": 8501,
+      "text": "ライオンはネコ科で唯一、本格的な群れ「プライド」を形成するチーム型ビルド。体格も強大で、メスたちの連携狩猟とオスによる縄張り防衛はサバンナで絶大な存在感を放ちます。"
+    },
+    {
+      "id": "C05_L03",
+      "chapter": "C05",
+      "prosody": "TENSION",
+      "start_sec": 284.074,
+      "end_sec": 298.751,
+      "start_frame": 8522,
+      "end_frame": 8963,
+      "text": "しかし大型の群れを維持する食料コストは莫大です。単独での狩猟成功率は概ね二割前後と高くなく、開けた草原マップ以外、たとえば深い森林や寒冷地では汎用性が落ちます。"
+    },
+    {
+      "id": "C05_L04",
+      "chapter": "C05",
+      "prosody": "NORMAL",
+      "start_sec": 299.251,
+      "end_sec": 311.283,
+      "start_frame": 8978,
+      "end_frame": 9338,
+      "text": "サバンナ専用としては超強力ですが、マップ適応力とコスパの制約から四軸平均は七十四点。意外にも中堅の「Bランク」にとどまります。"
+    },
+    {
+      "id": "C05_L05",
+      "chapter": "C05",
+      "prosody": "NORMAL",
+      "start_sec": 311.783,
+      "end_sec": 328.189,
+      "start_frame": 9353,
+      "end_frame": 9846,
+      "text": "同じBランクのもう一体は、究極の万能ステルス暗殺者「ヒョウ」です。アフリカからアジアの広域、サバンナから熱帯林、さらには都市近郊にまでスポーンできる適応力八十八点を誇ります。"
+    },
+    {
+      "id": "C05_L06",
+      "chapter": "C05",
+      "prosody": "REVEAL",
+      "start_sec": 328.969,
+      "end_sec": 340.83,
+      "start_frame": 9869,
+      "end_frame": 10225,
+      "text": "最大の神スキルは、自分の体重並みの獲物を顎でくわえて木の上へ引き上げる「樹上セーフハウス」。これによりライオンやハイエナによるルート横取りを大幅に回避します。"
+    },
+    {
+      "id": "C05_L07",
+      "chapter": "C05",
+      "prosody": "NORMAL",
+      "start_sec": 341.33,
+      "end_sec": 355.623,
+      "start_frame": 10240,
+      "end_frame": 10669,
+      "text": "ただし大型肉食獣との正面衝突ではパワー負けするため、徹底した隠密運用が必須。四軸平均七十三点、最強の汎用ソロキャラとして「Bランク」です。"
+    },
+    {
+      "id": "C06_L01",
+      "chapter": "C06",
+      "prosody": "REVEAL",
+      "start_sec": 356.873,
+      "end_sec": 369.897,
+      "start_frame": 10706,
+      "end_frame": 11097,
+      "text": "ここからは陸上肉食獣サーバーの上位陣、「Aランク」の怪物たちです。まずは永遠のネット論争、第二のマッチアップ「ライオン対トラ」を検証しましょう。"
+    },
+    {
+      "id": "C06_L02",
+      "chapter": "C06",
+      "prosody": "NORMAL",
+      "start_sec": 370.397,
+      "end_sec": 384.445,
+      "start_frame": 11112,
+      "end_frame": 11533,
+      "text": "トラは現生ネコ科最大級。特にアムールトラのオスは平均百八十から二百キログラム超、大型個体では三百キログラム級にも達し、身体スペックは九十八点と圧倒的です。"
+    },
+    {
+      "id": "C06_L03",
+      "chapter": "C06",
+      "prosody": "NORMAL",
+      "start_sec": 384.945,
+      "end_sec": 396.209,
+      "start_frame": 11548,
+      "end_frame": 11886,
+      "text": "ネコ科でありながら水浴びや遊泳も得意で、密林の闇から単独でイノシシや大型シカ、時には小型のクマ類まで制圧する完全無欠のソロアタッカーです。"
+    },
+    {
+      "id": "C06_L04",
+      "chapter": "C06",
+      "prosody": "TENSION",
+      "start_sec": 396.929,
+      "end_sec": 408.129,
+      "start_frame": 11908,
+      "end_frame": 12244,
+      "text": "一対一のタイマンなら体格と筋力に勝るトラが有利とされますが、なぜSランクではなくAランクなのか。それは完全ソロビルドゆえの致命的リスクです。"
+    },
+    {
+      "id": "C06_L05",
+      "chapter": "C06",
+      "prosody": "NORMAL",
+      "start_sec": 408.629,
+      "end_sec": 418.56,
+      "start_frame": 12259,
+      "end_frame": 12557,
+      "text": "仲間が助けてくれないため、狩りで一度でも大ケガをすれば即ゲームオーバー。さらに森林減少と密猟で個体数が大きく落ち込んでいます。"
+    },
+    {
+      "id": "C06_L06",
+      "chapter": "C06",
+      "prosody": "NORMAL",
+      "start_sec": 419.06,
+      "end_sec": 429.887,
+      "start_frame": 12572,
+      "end_frame": 12897,
+      "text": "単体戦闘力は文句なしのトップ級ですが、生存リスクの制約から四軸平均八十二点、堂々の「Aランク」に配置します。"
+    },
+    {
+      "id": "C07_L01",
+      "chapter": "C07",
+      "prosody": "REVEAL",
+      "start_sec": 431.137,
+      "end_sec": 439.574,
+      "start_frame": 12934,
+      "end_frame": 13187,
+      "text": "続くAランクの化け物は、陸上最強クラスの重戦車タンク「ヒグマ」、北米のグリズリーを含むブラウンベアです。"
+    },
+    {
+      "id": "C07_L02",
+      "chapter": "C07",
+      "prosody": "NORMAL",
+      "start_sec": 440.074,
+      "end_sec": 455.903,
+      "start_frame": 13202,
+      "end_frame": 13677,
+      "text": "大型の亜種では数百キログラムに達する巨体と、分厚い脂肪・強靭な前脚の打撃力。しかも肉だけでなくサケ、木の実、草、昆虫まで食べる雑食性という究極の安定リソース管理を持ちます。"
+    },
+    {
+      "id": "C07_L03",
+      "chapter": "C07",
+      "prosody": "TENSION",
+      "start_sec": 456.623,
+      "end_sec": 467.077,
+      "start_frame": 13699,
+      "end_frame": 14012,
+      "text": "実はヒグマの四軸平均素点は八十八点と、文句なしのSランク帯。しかし、ここで避けられない弱点ペナルティが発動します。"
+    },
+    {
+      "id": "C07_L04",
+      "chapter": "C07",
+      "prosody": "NORMAL",
+      "start_sec": 467.577,
+      "end_sec": 479.129,
+      "start_frame": 14027,
+      "end_frame": 14374,
+      "text": "寒冷地では冬の数か月間、巣穴で冬眠という「長期ログアウト」を余儀なくされ、活動期にも巨体を維持する莫大なカロリー確保が必須となります。"
+    },
+    {
+      "id": "C07_L05",
+      "chapter": "C07",
+      "prosody": "NORMAL",
+      "start_sec": 479.629,
+      "end_sec": 488.653,
+      "start_frame": 14389,
+      "end_frame": 14660,
+      "text": "そのため素点八十八点から弱点ペナルティ一段減点。最強の重戦車ながら「Aランク」へ配置します。"
+    },
+    {
+      "id": "C07_L06",
+      "chapter": "C07",
+      "prosody": "REVEAL",
+      "start_sec": 489.433,
+      "end_sec": 498.563,
+      "start_frame": 14683,
+      "end_frame": 14957,
+      "text": "そして三体目のAランクは、映画などの影響で「卑怯な死肉あさり」と誤解されがちな「ブチハイエナ」です。"
+    },
+    {
+      "id": "C07_L07",
+      "chapter": "C07",
+      "prosody": "NORMAL",
+      "start_sec": 499.063,
+      "end_sec": 510.914,
+      "start_frame": 14972,
+      "end_frame": 15327,
+      "text": "近年の野外調査では、ブチハイエナは獲物の大半、地域によってはおよそ六十パーセントから九十パーセントを自力で狩る超優秀なハンターであることが分かっています。"
+    },
+    {
+      "id": "C07_L08",
+      "chapter": "C07",
+      "prosody": "NORMAL",
+      "start_sec": 511.414,
+      "end_sec": 524.822,
+      "start_frame": 15342,
+      "end_frame": 15745,
+      "text": "さらに他の肉食獣が食べ残す硬い骨まで噛み砕いて骨髄から栄養を回収する強大な咬合力と、メス主導の最大数十頭におよぶクラン社会で、ライオンと真っ向から渡り合います。"
+    },
+    {
+      "id": "C07_L09",
+      "chapter": "C07",
+      "prosody": "NORMAL",
+      "start_sec": 525.322,
+      "end_sec": 537.631,
+      "start_frame": 15760,
+      "end_frame": 16129,
+      "text": "狩猟・回収効率・集団防衛の三拍子が揃った隠れ最強格。四軸平均八十三点、文句なしの「Aランク」です。"
+    },
+    {
+      "id": "C08_L01",
+      "chapter": "C08",
+      "prosody": "REVEAL",
+      "start_sec": 538.881,
+      "end_sec": 549.409,
+      "start_frame": 16166,
+      "end_frame": 16482,
+      "text": "いよいよ頂上決戦。第三のマッチアップ、「単体最強タンクのヒグマ対、究極の連携パーティ、ハイイロオオカミ」です。"
+    },
+    {
+      "id": "C08_L02",
+      "chapter": "C08",
+      "prosody": "NORMAL",
+      "start_sec": 549.909,
+      "end_sec": 564.267,
+      "start_frame": 16497,
+      "end_frame": 16928,
+      "text": "北米イエローストーンなどでは、実際にヒグマとオオカミの群れが獲物を巡って激突します。一対一ならヒグマが圧倒しますが、オオカミは前後から波状攻撃を仕掛け、組織戦で対抗します。"
+    },
+    {
+      "id": "C08_L03",
+      "chapter": "C08",
+      "prosody": "TENSION",
+      "start_sec": 566.267,
+      "end_sec": 577.829,
+      "start_frame": 16988,
+      "end_frame": 17335,
+      "text": "ここで、空席だった単独「Sランク」の扉がついに開きます。ネコ科でもクマ科でもない、陸上肉食獣サーバー真の王者の正体とは。"
+    },
+    {
+      "id": "C08_L04",
+      "chapter": "C08",
+      "prosody": "REVEAL",
+      "start_sec": 578.609,
+      "end_sec": 586.129,
+      "start_frame": 17358,
+      "end_frame": 17584,
+      "text": "全九種の頂点・単独「Sランク」に輝くのが、「ハイイロオオカミ」です。"
+    },
+    {
+      "id": "C08_L05",
+      "chapter": "C08",
+      "prosody": "NORMAL",
+      "start_sec": 586.629,
+      "end_sec": 600.517,
+      "start_frame": 17599,
+      "end_frame": 18016,
+      "text": "オオカミ最大の強みは、北極圏のツンドラから針葉樹林、草原、乾燥地帯まで、北半球のあらゆるマップに適応した生存適応力九十六点の圧倒的汎用性です。"
+    },
+    {
+      "id": "C08_L06",
+      "chapter": "C08",
+      "prosody": "NORMAL",
+      "start_sec": 601.017,
+      "end_sec": 614.244,
+      "start_frame": 18031,
+      "end_frame": 18427,
+      "text": "単体の体重は三十キロから六十キログラム前後と控えめながら、家族単位の高度なパック連携と驚異的な持久力で、自分より何倍も大きいヘラジカやバイソンを連携撃破します。"
+    },
+    {
+      "id": "C08_L07",
+      "chapter": "C08",
+      "prosody": "NORMAL",
+      "start_sec": 614.744,
+      "end_sec": 634.179,
+      "start_frame": 18442,
+      "end_frame": 19025,
+      "text": "さらにイエローストーン国立公園の再導入事例では、オオカミがシカの行動を変えることで植生や生態系全体に影響を与える「栄養カスケード」研究でも広く注目されました。なお、その影響の大きさについては研究者の間でも議論が続いています。"
+    },
+    {
+      "id": "C08_L08",
+      "chapter": "C08",
+      "prosody": "REVEAL",
+      "start_sec": 634.959,
+      "end_sec": 648.857,
+      "start_frame": 19049,
+      "end_frame": 19466,
+      "text": "冬眠せず一年中稼働し、どんな環境でもパックの知性と持久力で環境メタを支配する究極のチームビルド。四軸平均八十七点、単独「Sランク」制覇です。"
+    },
+    {
+      "id": "C09_L00",
+      "chapter": "C09",
+      "prosody": "TENSION",
+      "start_sec": 650.857,
+      "end_sec": 662.676,
+      "start_frame": 19526,
+      "end_frame": 19880,
+      "text": "待ってください。陸上肉食獣サーバーに緊急アラートが鳴り響いています。肉食獣のルールそのものを物理で粉砕する、規格外のレイドボスが現れました。"
+    },
+    {
+      "id": "C09_L01",
+      "chapter": "C09",
+      "prosody": "REVEAL",
+      "start_sec": 663.456,
+      "end_sec": 671.637,
+      "start_frame": 19904,
+      "end_frame": 20149,
+      "text": "Tier表の枠外に置かなければならない絶対不可侵の存在、草食系レイドボス「アフリカゾウ」です。"
+    },
+    {
+      "id": "C09_L02",
+      "chapter": "C09",
+      "prosody": "NORMAL",
+      "start_sec": 672.137,
+      "end_sec": 682.548,
+      "start_frame": 20164,
+      "end_frame": 20476,
+      "text": "オスは体高三メートル超、体重最大六トン級。これはトラやライオンの二十倍から三十倍にあたる、陸上最大の移動要塞です。"
+    },
+    {
+      "id": "C09_L03",
+      "chapter": "C09",
+      "prosody": "NORMAL",
+      "start_sec": 683.048,
+      "end_sec": 695.933,
+      "start_frame": 20491,
+      "end_frame": 20878,
+      "text": "健康な成獣に対しては、百獣の王ライオンの群れであっても正面から手出しすることはほぼ不可能。強大な牙と筋肉の塊である鼻の一撃で、肉食獣ごと弾き飛ばします。"
+    },
+    {
+      "id": "C09_L04",
+      "chapter": "C09",
+      "prosody": "REVEAL",
+      "start_sec": 696.713,
+      "end_sec": 711.007,
+      "start_frame": 20901,
+      "end_frame": 21330,
+      "text": "肉を食べないのに、頂点捕食者たちすら手出しできない別格の存在として環境そのものを作り変える規格外ビルド。だからランク外の「レイドボス・脅威度マックス」として別枠に配置します。"
+    },
+    {
+      "id": "C10_L01",
+      "chapter": "C10",
+      "prosody": "FINALE",
+      "start_sec": 712.257,
+      "end_sec": 719.339,
+      "start_frame": 21368,
+      "end_frame": 21580,
+      "text": "これが、四軸スコアと弱点ペナルティで完成した陸上肉食獣サーバーの最終Tier表です。"
+    },
+    {
+      "id": "C10_L02",
+      "chapter": "C10",
+      "prosody": "FINALE",
+      "start_sec": 719.939,
+      "end_sec": 730.809,
+      "start_frame": 21598,
+      "end_frame": 21924,
+      "text": "単独Sランクを制したのは、単体の筋力やスピードではなく、北半球全域への適応力とパックの知性を磨き上げたハイイロオオカミでした。"
+    },
+    {
+      "id": "C10_L03",
+      "chapter": "C10",
+      "prosody": "FINALE",
+      "start_sec": 731.409,
+      "end_sec": 747.601,
+      "start_frame": 21942,
+      "end_frame": 22428,
+      "text": "あなたは「素点八十八点のヒグマ」は冬眠ペナルティ込みでAランクとSランクのどちらだと思いますか？ぜひコメント欄で議論しましょう。次回は「海の頂点捕食者サーバーTier表」でお会いしましょう。"
+    }
+  ]
+}

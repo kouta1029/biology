@@ -1,0 +1,130 @@
+{
+  "stage": "release",
+  "project": "09_ocean_apex_tier",
+  "items": [
+    {
+      "id": "CHK-01",
+      "kind": "AUTO",
+      "gate": "Gate 1",
+      "title": "収益化NGワード自動スキャン",
+      "status": "PASS",
+      "note": "検出=[]"
+    },
+    {
+      "id": "CHK-02",
+      "kind": "AUTO",
+      "gate": "Gate 2",
+      "title": "広域TTS誤読危険語スキャン",
+      "status": "PASS",
+      "note": "辞書未登録候補=[]"
+    },
+    {
+      "id": "CHK-03",
+      "kind": "SUBAGENT",
+      "gate": "Gate 0",
+      "title": "独立Gate 0監査（企画・感情曲線・削除テスト）",
+      "status": "PASS",
+      "note": "reports/gate0_planning_audit.md"
+    },
+    {
+      "id": "CHK-04",
+      "kind": "SUBAGENT",
+      "gate": "Gate 1",
+      "title": "独立Gate 1監査（数値・因果・知識台帳・伏線・反例）",
+      "status": "PASS",
+      "note": "reports/gate1_script_audit.md"
+    },
+    {
+      "id": "CHK-05",
+      "kind": "SUBAGENT",
+      "gate": "Gate 2",
+      "title": "独立TTS全行読み仮名監査",
+      "status": "PASS",
+      "note": "reports/gate2_tts_reading_audit.md"
+    },
+    {
+      "id": "CHK-06",
+      "kind": "AUTO",
+      "gate": "Gate 4.5",
+      "title": "exceptions.json スキーマ＆タイムスタンプ明記",
+      "status": "PASS",
+      "note": "不備=[]"
+    },
+    {
+      "id": "CHK-07",
+      "kind": "AUTO",
+      "gate": "Gate 2-4",
+      "title": "プロジェクト固有事前検証コマンド",
+      "status": "PASS",
+      "note": "cmd /c \"cd studio && npx tsc --noEmit\""
+    },
+    {
+      "id": "CHK-08",
+      "kind": "AUTO",
+      "gate": "Gate 5",
+      "title": "本編MP4存在・SHA-256・ffprobe基本検証",
+      "status": "PASS",
+      "note": "duration=537.69s, sha256=45e83f0640b1, streams=v:1/a:1"
+    },
+    {
+      "id": "CHK-09",
+      "kind": "AUTO",
+      "gate": "Gate 5",
+      "title": "音量ラウドネス（ebur128 LUFS / True Peak）",
+      "status": "PASS",
+      "note": "I=-14.1 LUFS (target -15.3..-13.8), TruePeak=-2.2 dBFS (<= -1.0)"
+    },
+    {
+      "id": "CHK-10",
+      "kind": "AUTO",
+      "gate": "Gate 5",
+      "title": "黒画面・フリーズ・長時間無音検出（black/freeze/silence）",
+      "status": "PASS",
+      "note": "blacks=0, freezes(>=15.0s)=0, silences(>=4s)=0"
+    },
+    {
+      "id": "CHK-11",
+      "kind": "AUTO",
+      "gate": "Gate 5",
+      "title": "実MP4代表フレーム抽出（evidence/mp4_verify）",
+      "status": "PASS",
+      "note": "extracted=12 frames in evidence/mp4_verify"
+    },
+    {
+      "id": "CHK-12",
+      "kind": "SUBAGENT",
+      "gate": "Gate 5",
+      "title": "独立Gate 5ブラインド無音ストーリー復元監査",
+      "status": "PASS",
+      "note": "reports/gate5_blind_silent_review.md"
+    },
+    {
+      "id": "CHK-13",
+      "kind": "AUTO",
+      "gate": "Gate 6",
+      "title": "bug_registry.json 未解決P0/P1＝0件",
+      "status": "PASS",
+      "note": "open_p0_p1=[]"
+    },
+    {
+      "id": "CHK-14",
+      "kind": "SUBAGENT",
+      "gate": "Gate 6",
+      "title": "独立・批判的レビュアー最終承認（VERDICT: PASS + SHA-256一致）",
+      "status": "PASS",
+      "note": "reports/adversarial_review.md (expected sha12=45e83f0640b1)"
+    }
+  ],
+  "full_mp4": {
+    "path": "studio/out/ocean-apex-tier-final-master.mp4",
+    "sha256": "45e83f0640b1f0b2e49a9e3233449b63898b12a0475eb9295cfe6ae7a637ab79",
+    "sha256_12": "45e83f0640b1",
+    "duration_sec": 537.69,
+    "lufs": -14.1,
+    "true_peak_dbfs": -2.2,
+    "blacks": 0,
+    "freezes": 0,
+    "silences": 0
+  },
+  "short_mp4": null
+}

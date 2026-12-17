@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- CMN_01a: 統一微生物アイコン（球菌・エネルギー/通常版） -->
+  <g id="microbe-coccus">
+    <!-- 外側の柔らかいオーラ（視認性向上） -->
+    <circle cx="128" cy="128" r="96" fill="#E39A3B" fill-opacity="0.16" />
+    <!-- 本体 -->
+    <circle cx="128" cy="128" r="76" fill="#E39A3B" stroke="#2B2B2B" stroke-width="6" />
+    <!-- 内側のハイライト（立体感・親しみやすさ） -->
+    <path d="M 88 94 A 54 54 0 0 1 148 76" fill="none" stroke="#FAF6EE" stroke-width="8" stroke-linecap="round" opacity="0.7" />
+    <!-- 内部の核様体・顆粒ドット（科学的なディテール） -->
+    <circle cx="116" cy="136" r="14" fill="#FAF6EE" fill-opacity="0.45" />
+    <circle cx="152" cy="118" r="9" fill="#FAF6EE" fill-opacity="0.45" />
+    <circle cx="144" cy="154" r="7" fill="#FAF6EE" fill-opacity="0.35" />
+  </g>
+</svg>

@@ -1,0 +1,66 @@
+{
+  "project": "carnivore_tier_shorts",
+  "fps": 30,
+  "total_sec": 41.473,
+  "total_frames": 1244,
+  "chapters": {
+    "S01": {
+      "start_frame": 8,
+      "end_frame": 1208
+    }
+  },
+  "bgm_mute_windows": [
+    {
+      "start_frame": 227,
+      "end_frame": 251,
+      "reason": "turning_point_before_S01_L02"
+    },
+    {
+      "start_frame": 906,
+      "end_frame": 930,
+      "reason": "turning_point_before_S01_L04"
+    }
+  ],
+  "lines": [
+    {
+      "id": "S01_L01",
+      "chapter": "S01",
+      "prosody": "HOOK",
+      "start_sec": 0.25,
+      "end_sec": 7.578,
+      "start_frame": 8,
+      "end_frame": 227,
+      "text": "陸上最速のチーターと、小柄な肉食ハンター「リカオン」。狩りが圧倒的にうまいのはどっち？"
+    },
+    {
+      "id": "S01_L02",
+      "chapter": "S01",
+      "prosody": "REVEAL",
+      "start_sec": 8.358,
+      "end_sec": 17.243,
+      "start_frame": 251,
+      "end_frame": 517,
+      "text": "実は時速百キロのチーターより、体重わずか二十五キロ前後のリカオンの方が、圧倒的な狩猟成功率を誇ります。"
+    },
+    {
+      "id": "S01_L03",
+      "chapter": "S01",
+      "prosody": "NORMAL",
+      "start_sec": 17.743,
+      "end_sec": 30.213,
+      "start_frame": 532,
+      "end_frame": 906,
+      "text": "十頭前後のチームで獲物を交互に追い立てるリレー戦術で、成功率は研究により六十から八十五パーセント前後と陸上トップ級。しかも仲間へ食料を分け与えます。"
+    },
+    {
+      "id": "S01_L04",
+      "chapter": "S01",
+      "prosody": "REVEAL",
+      "start_sec": 30.993,
+      "end_sec": 40.273,
+      "start_frame": 930,
+      "end_frame": 1208,
+      "text": "ただし体格差でライオンに弱くCランク止まり。本編ではライオンやトラ、オオカミまで陸上肉食獣九種を完全格付けしています。"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <!-- C03_03: CH03キラー演出「尿素Uターン・窒素リサイクル循環図」 -->
+  <rect x="16" y="16" width="928" height="508" rx="24" fill="#FAF6EE" stroke="#2B2B2B" stroke-width="3" />
+
+  <!-- 上部：ルーメン（細菌工場）ボックス -->
+  <g id="node-rumen" transform="translate(290, 48)">
+    <rect x="0" y="0" width="380" height="124" rx="24" fill="#E39A3B" fill-opacity="0.22" stroke="#E39A3B" stroke-width="5" />
+    <text x="190" y="50" text-anchor="middle" font-family="'Noto Sans JP', 'Yu Gothic UI', sans-serif" font-size="26" font-weight="800" fill="#2B2B2B">ルーメン（細菌工場）</text>
+    <text x="190" y="88" text-anchor="middle" font-family="'Noto Sans JP', 'Yu Gothic UI', sans-serif" font-size="18" font-weight="700" fill="#1E5631">窒素を受け取り、再びタンパク質を合成！</text>
+  </g>
+
+  <!-- 左側：体内で生まれた尿素 → 排出ルート（落ちかける） -->
+  <g id="route-waste" transform="translate(100, 210)">
+    <rect x="0" y="0" width="210" height="72" rx="36" fill="#FFFFFF" stroke="#5B7A99" stroke-width="4" />
+    <text x="105" y="44" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="24" font-weight="800" fill="#5B7A99">体内の「尿素」</text>
+
+    <!-- 下の排出（尿）ボックスへ伸びる薄い破線 -->
+    <line x1="105" y1="72" x2="105" y2="188" stroke="#7A7A7A" stroke-width="6" stroke-dasharray="10 8" />
+    <polyline points="90,174 105,194 120,174" fill="none" stroke="#7A7A7A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+
+    <!-- 下部：排出（尿）ボックス -->
+    <rect x="15" y="204" width="180" height="66" rx="14" fill="#5B7A99" fill-opacity="0.14" stroke="#5B7A99" stroke-width="3" stroke-dasharray="8 6" />
+    <text x="105" y="245" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="20" font-weight="700" fill="#5B7A99">外へ捨てる（尿）</text>
+  </g>
+
+  <!-- 中央〜右：キラー演出「Uターン・バイパス矢印」 -->
+  <g id="route-uturn">
+    <!-- 太い琥珀のUターンカーブ -->
+    <path d="M 248 340
+             C 340 390, 560 390, 680 310
+             C 750 264, 756 176, 688 118"
+          fill="none" stroke="#E39A3B" stroke-width="16" stroke-linecap="round" />
+    <polyline points="714,114 680,110 692,144" fill="none" stroke="#E39A3B" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
+
+    <!-- Uターン途中の「唾液・胃の壁」経由バッジ -->
+    <rect x="448" y="328" width="248" height="58" rx="29" fill="#1E5631" />
+    <text x="572" y="365" text-anchor="middle" font-family="'Noto Sans JP', 'Yu Gothic UI', sans-serif" font-size="22" font-weight="800" fill="#FAF6EE">唾液・胃の壁を経由</text>
+
+    <!-- 「捨てる前にUターン！」ラベル -->
+    <rect x="320" y="228" width="224" height="46" rx="23" fill="#FAF6EE" stroke="#E39A3B" stroke-width="4" />
+    <text x="432" y="259" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="20" font-weight="800" fill="#E39A3B">資源としてリサイクル</text>
+  </g>
+
+  <!-- 右下：控えめな科学注釈 -->
+  <text x="904" y="494" text-anchor="end" font-family="'Noto Sans JP', sans-serif" font-size="15" fill="#7A7A7A">※無限に栄養が生まれるわけではない（エネルギー・窒素・摂食量が必要）</text>
+</svg>

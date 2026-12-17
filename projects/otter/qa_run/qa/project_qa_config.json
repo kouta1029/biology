@@ -1,0 +1,50 @@
+{
+  "project_name": "ecological-archive-07-otter",
+  "script_path": "C:/Users/akasofukouta/Documents/生態アーカイブ/projects/otter/script/narration_v0_2_voicevox.txt",
+  "pronunciation_file": "C:/Users/akasofukouta/Documents/生態アーカイブ/projects/otter/audio/generate_voicevox.py",
+  "full_mp4": "C:/Users/akasofukouta/Documents/生態アーカイブ/studio/out/otter-final-master.mp4",
+  "short_mp4": "",
+  "require_short": false,
+  "lufs_min": -15.3,
+  "lufs_max": -13.8,
+  "peak_max_dbfs": -1.0,
+  "freeze_max_sec": 15.0,
+  "custom_pre_render_cmd": "cmd /c \"cd /d C:/Users/akasofukouta/Documents/生態アーカイブ/studio && npx tsc --noEmit\"",
+  "motion_sample_timestamps": [
+    5.0,
+    30.0,
+    240.0
+  ],
+  "ng_words": [
+    "自殺",
+    "自傷",
+    "拷問",
+    "発狂",
+    "殺す",
+    "死ね",
+    "首を吊る",
+    "リストカット"
+  ],
+  "tts_risky_patterns": [
+    [
+      "対馬",
+      "「対馬」が「たいうま」と誤読される恐れ（ツシマに置換）"
+    ],
+    [
+      "糞",
+      "「糞」が「くそ」と誤読される恐れ（フンに置換）"
+    ],
+    [
+      "雄|雌",
+      "「雄・雌」が「ゆう・し」と誤読される恐れ"
+    ],
+    [
+      "新荘川",
+      "「新荘川」の読み分割（シンジョウガワに置換）"
+    ],
+    [
+      "×",
+      "「×」誤読"
+    ]
+  ]
+}

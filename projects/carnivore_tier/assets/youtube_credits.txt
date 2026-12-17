@@ -1,0 +1,31 @@
+=== 映像・写真素材クレジット（Wikimedia Commons / NPS / 商用利用可） ===
+※すべての映像素材は教育ドキュメンタリー構成のため、尺のトリミング・無音化・720pリサイズ・UI重畳の改変を行っています。
+
+- ジャイアントパンダ (c8_panda_1): File:Female panda and cub.webm by Brian Gratwicke (CC BY 2.0) / https://commons.wikimedia.org/wiki/File:Female_panda_and_cub.webm
+- ジャイアントパンダ (c8_panda_2): File:Giant panda (Ailuropoda melanoleuca) in a zoo.webm by Brian Gratwicke (CC BY 2.0) / https://commons.wikimedia.org/wiki/File:Giant_panda_(Ailuropoda_melanoleuca)_in_a_zoo.webm
+- チーター (c8_cheetah_1): File:2019-04-07 AT Wien 13 Hietzing, Tiergarten Schönbrunn, Acinonyx jubatus.webm by Paul Korecky (CC BY-SA 2.0) / https://commons.wikimedia.org/wiki/File:2019-04-07_AT_Wien_13_Hietzing,_Tiergarten_Schönbrunn,_Acinonyx_jubatus.webm
+- チーター (c8_cheetah_2): File:2024-06-01 LJUBLJANA ZOO LJUBLJANA - Panthera pardus saxicolor 4.webm by NaIzletuSi ™ (CC BY 3.0) / https://commons.wikimedia.org/wiki/File:2024-06-01_LJUBLJANA_ZOO_LJUBLJANA_-_Panthera_pardus_saxicolor_4.webm
+- リカオン (c8_wilddog_1): File:African wild dogs (Lycaon pictus) and puppies.webm by Paul Hayes (CC BY 3.0) / https://commons.wikimedia.org/wiki/File:African_wild_dogs_(Lycaon_pictus)_and_puppies.webm
+- リカオン (c8_wilddog_2): File:African Wild Dogs (Lycaon pictus).webm by Bernard DUPONT (CC BY-SA 2.0) / https://commons.wikimedia.org/wiki/File:African_Wild_Dogs_(Lycaon_pictus).webm
+- ライオン (c8_lion_1): File:Die Lebensräume der Löwen.webm by ZDF/Tango Film / Pelorus Jack Filmprods LLC et al. (CC BY 4.0) / https://commons.wikimedia.org/wiki/File:Die_Lebensräume_der_Löwen.webm
+- ライオン (c8_lion_2): File:La lassitude du lion.webm by Thierry Dugnolle (CC BY-SA 4.0) / https://commons.wikimedia.org/wiki/File:La_lassitude_du_lion.webm
+- ヒョウ (c8_leopard_1): File:2024-06-01 LJUBLJANA ZOO LJUBLJANA - Panthera pardus saxicolor 7.webm by NaIzletuSi ™ (CC BY 3.0) / https://commons.wikimedia.org/wiki/File:2024-06-01_LJUBLJANA_ZOO_LJUBLJANA_-_Panthera_pardus_saxicolor_7.webm
+- ヒョウ (c8_leopard_2): File:Amurleopard Xembalo (Zoo Leipzig) (4).webm by Fiver, der Hellseher (CC BY-SA 4.0) / https://commons.wikimedia.org/wiki/File:Amurleopard_Xembalo_(Zoo_Leipzig)_(4).webm
+- トラ (c8_tiger_1): File:2017-10-01 AT Wien 13 Hietzing, Tiergarten Schönbrunn, Panthera tigris altaica.webm by Paul Korecky (CC BY-SA 2.0) / https://commons.wikimedia.org/wiki/File:2017-10-01_AT_Wien_13_Hietzing,_Tiergarten_Schönbrunn,_Panthera_tigris_altaica.webm
+- トラ (c8_tiger_2): File:2023-08-18 ZOO LJUBLJANA - Panthera tigris altaica 2.webm by NaIzletuSi ™ (CC BY 3.0) / https://commons.wikimedia.org/wiki/File:2023-08-18_ZOO_LJUBLJANA_-_Panthera_tigris_altaica_2.webm
+- ヒグマ（グリズリー） (c8_grizzly_1): File:Braunbär Balu und Grizzlybärin Jane (Tierpark Bischofswerda).webm by Fiver, der Hellseher (CC BY-SA 4.0) / https://commons.wikimedia.org/wiki/File:Braunbär_Balu_und_Grizzlybärin_Jane_(Tierpark_Bischofswerda).webm
+- ヒグマ（グリズリー） (c8_grizzly_2): File:Grizzlybär (Tierpark Weißwasser) (1).webm by Fiver, der Hellseher (CC BY-SA 4.0) / https://commons.wikimedia.org/wiki/File:Grizzlybär_(Tierpark_Weißwasser)_(1).webm
+- ブチハイエナ (c8_hyena_1): File:Spotted Hyena (Crocuta crocuta) coming to drink ....webm by Bernard DUPONT (CC BY-SA 2.0) / https://commons.wikimedia.org/wiki/File:Spotted_Hyena_(Crocuta_crocuta)_coming_to_drink_....webm
+- ブチハイエナ (c8_hyena_2): File:Spotted Hyenas (Crocuta crocuta).webm by Bernard DUPONT (CC BY-SA 2.0) / https://commons.wikimedia.org/wiki/File:Spotted_Hyenas_(Crocuta_crocuta).webm
+- ハイイロオオカミ (c8_wolf_1): File:2023-02-17 ZOO LJUBLJANA Canis lupus VOLK 2.webm by NaIzletuSi ™ (CC BY 3.0) / https://commons.wikimedia.org/wiki/File:2023-02-17_ZOO_LJUBLJANA_Canis_lupus_VOLK_2.webm
+- ハイイロオオカミ (c8_wolf_2): File:Wolf b-roll footage.webm by Yellowstone National Park / NPS (Public Domain) / https://commons.wikimedia.org/wiki/File:Wolf_b-roll_footage.webm
+- アフリカゾウ（レイドボス） (c8_elephant_1): File:African bush elephants (Loxodonta africana).webm by Paul Keller (CC BY 2.0) / https://commons.wikimedia.org/wiki/File:African_bush_elephants_(Loxodonta_africana).webm
+- アフリカゾウ（レイドボス） (c8_elephant_2): File:African elephants (Loxodonta africana) splashing.webm by Kent Wang (CC BY-SA 2.0) / https://commons.wikimedia.org/wiki/File:African_elephants_(Loxodonta_africana)_splashing.webm
+
+=== ライセンス条文URL ===
+- CC BY 2.0: https://creativecommons.org/licenses/by/2.0/
+- CC BY 3.0: https://creativecommons.org/licenses/by/3.0/
+- CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+- CC BY-SA 2.0: https://creativecommons.org/licenses/by-sa/2.0/
+- CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+- 音声合成: VOICEVOX（青山龍星） / BGM・SE: チャンネル独自生成音源

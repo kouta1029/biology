@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <!-- C01_01: 冒頭20秒キラー演出「ゾウ1頭（約6,000kg）vs ライオン30頭（約190kg）」 -->
+  <defs>
+    <!-- 雄ライオン ミニシルエット（30頭配置用） -->
+    <g id="lion-mini" fill="#5B7A99">
+      <!-- 胴体・たてがみ・脚・尾のシンプルシルエット -->
+      <path d="M 10 34
+               C 8 24, 14 14, 24 12
+               C 32 10, 40 16, 44 22
+               L 66 22
+               C 74 22, 80 28, 80 36
+               L 80 54 L 72 54 L 70 42
+               L 60 42 L 58 54 L 50 54 L 50 40
+               L 34 40 L 32 54 L 24 54 L 24 42
+               L 18 54 L 10 54 L 12 40
+               C 8 38, 8 36, 10 34 Z" />
+      <!-- 尻尾 -->
+      <path d="M 78 28 C 86 26, 90 34, 86 42" fill="none" stroke="#5B7A99" stroke-width="3.5" stroke-linecap="round" />
+      <circle cx="86" cy="43" r="3" />
+    </g>
+  </defs>
+
+  <!-- 背景クリーム -->
+  <rect width="1280" height="720" fill="#FAF6EE" />
+  <rect x="24" y="24" width="1232" height="672" rx="24" fill="none" stroke="#2B2B2B" stroke-width="2.5" stroke-opacity="0.14" />
+
+  <!-- 上部タイトル -->
+  <text x="640" y="88" text-anchor="middle" font-family="'Noto Sans JP', 'Yu Gothic UI', sans-serif" font-size="30" font-weight="800" fill="#2B2B2B">体重の比較：アフリカゾウ vs ライオン</text>
+
+  <!-- 左側：アフリカゾウ 1頭シルエット（深緑 #1E5631） -->
+  <g id="elephant-side" transform="translate(64, 140)">
+    <!-- ゾウ横向きシルエット -->
+    <path d="M 118 228
+             C 106 254, 96 298, 102 332
+             C 106 352, 124 358, 134 344
+             C 138 338, 132 326, 126 322
+             C 122 302, 128 274, 140 254
+             L 152 260
+             C 158 296, 160 356, 162 414
+             L 210 414 L 216 326
+             L 240 326 L 244 414 L 290 414 L 296 314
+             C 340 318, 386 312, 422 300
+             L 426 414 L 474 414 L 480 316
+             L 496 314 L 502 414 L 546 414
+             L 548 278
+             C 564 252, 568 214, 558 178
+             C 542 122, 488 86, 412 80
+             C 334 74, 276 92, 234 76
+             C 198 62, 164 68, 138 96
+             C 114 122, 104 162, 118 228 Z"
+          fill="#1E5631" />
+    <!-- 大きな耳の切り抜きアクセント -->
+    <path d="M 192 104 C 228 96, 256 128, 252 174 C 248 212, 222 232, 198 222 C 188 184, 186 140, 192 104 Z"
+          fill="#FAF6EE" fill-opacity="0.16" />
+    <!-- 牙（クリーム色） -->
+    <path d="M 136 218 C 102 236, 72 240, 48 226 C 74 256, 112 256, 144 234 Z" fill="#FAF6EE" stroke="#1E5631" stroke-width="3" />
+    <!-- 尻尾 -->
+    <path d="M 556 196 C 578 224, 582 268, 574 304" fill="none" stroke="#1E5631" stroke-width="7" stroke-linecap="round" />
+
+    <!-- 下部ラベル -->
+    <text x="310" y="472" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="24" font-weight="700" fill="#1E5631">アフリカゾウ（雄・1頭）</text>
+    <text x="310" y="520" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="44" font-weight="900" fill="#2B2B2B">約 6,000 <tspan font-size="26">kg</tspan></text>
+  </g>
+
+  <!-- 中央：約30倍バッジ -->
+  <g id="ratio-badge" transform="translate(658, 330)">
+    <circle cx="0" cy="0" r="68" fill="#E39A3B" stroke="#FAF6EE" stroke-width="6" />
+    <text x="0" y="-12" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="20" font-weight="700" fill="#FAF6EE">およそ</text>
+    <text x="0" y="32" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="42" font-weight="900" fill="#FAF6EE">30倍</text>
+  </g>
+
+  <!-- 右側：ライオン 30頭（5列 × 6段） -->
+  <g id="lions-30-grid" transform="translate(756, 148)">
+    <!-- 1段目（5頭） -->
+    <use href="#lion-mini" x="0" y="0" />
+    <use href="#lion-mini" x="92" y="0" />
+    <use href="#lion-mini" x="184" y="0" />
+    <use href="#lion-mini" x="276" y="0" />
+    <use href="#lion-mini" x="368" y="0" />
+    <!-- 2段目（5頭） -->
+    <use href="#lion-mini" x="0" y="64" />
+    <use href="#lion-mini" x="92" y="64" />
+    <use href="#lion-mini" x="184" y="64" />
+    <use href="#lion-mini" x="276" y="64" />
+    <use href="#lion-mini" x="368" y="64" />
+    <!-- 3段目（5頭） -->
+    <use href="#lion-mini" x="0" y="128" />
+    <use href="#lion-mini" x="92" y="128" />
+    <use href="#lion-mini" x="184" y="128" />
+    <use href="#lion-mini" x="276" y="128" />
+    <use href="#lion-mini" x="368" y="128" />
+    <!-- 4段目（5頭） -->
+    <use href="#lion-mini" x="0" y="192" />
+    <use href="#lion-mini" x="92" y="192" />
+    <use href="#lion-mini" x="184" y="192" />
+    <use href="#lion-mini" x="276" y="192" />
+    <use href="#lion-mini" x="368" y="192" />
+    <!-- 5段目（5頭） -->
+    <use href="#lion-mini" x="0" y="256" />
+    <use href="#lion-mini" x="92" y="256" />
+    <use href="#lion-mini" x="184" y="256" />
+    <use href="#lion-mini" x="276" y="256" />
+    <use href="#lion-mini" x="368" y="256" />
+    <!-- 6段目（5頭） -->
+    <use href="#lion-mini" x="0" y="320" />
+    <use href="#lion-mini" x="92" y="320" />
+    <use href="#lion-mini" x="184" y="320" />
+    <use href="#lion-mini" x="276" y="320" />
+    <use href="#lion-mini" x="368" y="320" />
+
+    <!-- 下部ラベル -->
+    <text x="230" y="464" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="24" font-weight="700" fill="#5B7A99">ライオン（雄・1頭 約190kg）</text>
+    <text x="230" y="512" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="38" font-weight="900" fill="#2B2B2B">30頭分<tspan font-size="22" font-weight="700" fill="#5B7A99"> に相当</tspan></text>
+  </g>
+
+  <!-- 右下：一例注釈（設計書§8準拠） -->
+  <text x="1230" y="680" text-anchor="end" font-family="'Noto Sans JP', sans-serif" font-size="16" fill="#7A7A7A">※体重は成長した雄の一例（個体差・亜種差あり）</text>
+</svg>

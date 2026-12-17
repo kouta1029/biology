@@ -1,0 +1,170 @@
+{
+ "OT_V01": {
+  "file": "media/otter/ot_v01.mp4",
+  "artist": "Waterschap Noorderzijlvest",
+  "license": "CC BY 3.0",
+  "label": "泳ぐユーラシアカワウソ（オランダ）"
+ },
+ "OT_V02": {
+  "file": "media/otter/ot_v02.mp4",
+  "artist": "https://www.flickr.com/photos/gails_pictures/",
+  "license": "CC BY 2.0",
+  "label": "ユーラシアカワウソ"
+ },
+ "OT_V03": {
+  "file": "media/otter/ot_v03.mp4",
+  "artist": "https://www.flickr.com/photos/gails_pictures/",
+  "license": "CC BY 2.0",
+  "label": "ユーラシアカワウソ"
+ },
+ "OT_V04": {
+  "file": "media/otter/ot_v04.mp4",
+  "artist": "Uusijani",
+  "license": "CC0",
+  "label": "毛づくろいするユーラシアカワウソ"
+ },
+ "OT_V06": {
+  "file": "media/otter/ot_v06.mp4",
+  "artist": "Inocybe/Piero d'Houin",
+  "license": "CC BY-SA 4.0",
+  "label": "泳ぐユーラシアカワウソ（フランス）"
+ },
+ "OT_V07": {
+  "file": "media/otter/ot_v07.mp4",
+  "artist": "BLM Oregon &amp; Washington",
+  "license": "Public domain",
+  "label": "川の流れ（米国オレゴン州）"
+ },
+ "OT_P01": {
+  "file": "media/otter/ot_p01.jpg",
+  "artist": "Alexander Leisser",
+  "license": "CC BY-SA 4.0",
+  "label": "ユーラシアカワウソ"
+ },
+ "OT_P02": {
+  "file": "media/otter/ot_p02.jpg",
+  "artist": "Bouke ten Cate",
+  "license": "CC BY 4.0",
+  "label": "ユーラシアカワウソ"
+ },
+ "OT_P04": {
+  "file": "media/otter/ot_p04.jpg",
+  "artist": "Mike Pennington",
+  "license": "CC BY-SA 2.0",
+  "label": "海岸のユーラシアカワウソ（英国）"
+ },
+ "OT_P03": {
+  "file": "media/otter/ot_p03.jpg",
+  "artist": "User:MatthiasKabel",
+  "license": "CC BY-SA 3.0",
+  "label": "ユーラシアカワウソ（動物園）"
+ },
+ "OT_S01": {
+  "file": "media/otter/ot_s01.jpg",
+  "artist": "gailhampshire from Cradley, Malvern, U.K",
+  "license": "CC BY 2.0",
+  "label": "カワウソの糞（スプレイント）"
+ },
+ "OT_S02": {
+  "file": "media/otter/ot_s02.jpg",
+  "artist": "gailhampshire from Cradley, Malvern, U.K",
+  "license": "CC BY 2.0",
+  "label": "カワウソの糞（スプレイント）"
+ },
+ "OT_T01": {
+  "file": "media/otter/ot_t01.jpg",
+  "artist": "Saigen Jiro",
+  "license": "CC0",
+  "label": "対馬・厳原"
+ },
+ "OT_T02": {
+  "file": "media/otter/ot_t02.jpg",
+  "artist": "Saigen Jiro",
+  "license": "CC0",
+  "label": "対馬・厳原（別カット）"
+ },
+ "OT_T03": {
+  "file": "media/otter/ot_t03.jpg",
+  "artist": "Pontafon",
+  "license": "CC BY-SA 3.0",
+  "label": "ツシマヤマネコ"
+ },
+ "OT_T04": {
+  "file": "media/otter/ot_t04.jpg",
+  "artist": "NASA Johnson Space Center",
+  "license": "Public domain",
+  "label": "宇宙から見た対馬海峡（NASA）"
+ },
+ "OT_U01": {
+  "file": "media/otter/ot_u01.jpg",
+  "artist": "Yobito KAYANUMA",
+  "license": "CC BY-SA 3.0",
+  "label": "宇和海"
+ },
+ "OT_R01": {
+  "file": "media/otter/ot_r01.jpg",
+  "artist": "Maarten Heerlien from Voorschoten, The Netherlands",
+  "license": "CC BY 2.0",
+  "label": "瀬戸内海"
+ },
+ "OT_R02": {
+  "file": "media/otter/ot_r02.jpg",
+  "artist": "Reggaeman",
+  "license": "CC BY-SA 3.0",
+  "label": "高知県須崎市"
+ },
+ "OT_R04": {
+  "file": "media/otter/ot_r04.jpg",
+  "artist": "Reggaeman",
+  "license": "CC BY-SA 3.0",
+  "label": "高知県・仁淀川"
+ },
+ "OT_H01": {
+  "file": "media/otter/ot_h01.jpg",
+  "artist": "Kawahara Keiga",
+  "license": "Public domain",
+  "label": "川原慶賀が描いたカワウソ（江戸時代）"
+ },
+ "OT_H02": {
+  "file": "media/otter/ot_h02.jpg",
+  "artist": "Ishizaki Yūshi",
+  "license": "Public domain",
+  "label": "石崎融思が描いたカワウソ（江戸時代）"
+ },
+ "OT_M01": {
+  "file": "media/otter/ot_m01.jpg",
+  "artist": "Daderot",
+  "license": "CC0",
+  "label": "ニホンカワウソの骨格標本（国立科学博物館）"
+ },
+ "OT_M02": {
+  "file": "media/otter/ot_m02.jpg",
+  "artist": "Momotarou2012",
+  "license": "CC BY-SA 3.0",
+  "label": "ニホンカワウソの骨格標本"
+ },
+ "OT_M03": {
+  "file": "media/otter/ot_m03.jpg",
+  "artist": "KKPCW",
+  "license": "CC BY-SA 4.0",
+  "label": "ニホンカワウソ（標本）"
+ },
+ "OT_D01": {
+  "file": "",
+  "artist": "",
+  "license": "Public domain",
+  "label": "地図データ（国境・都道府県）"
+ },
+ "OT_A01": {
+  "file": "",
+  "artist": "",
+  "license": "自作（権利者：制作者）",
+  "label": "BGM・環境音・効果音（本作用に自作）"
+ },
+ "OT_N01": {
+  "file": "",
+  "artist": "",
+  "license": "VOICEVOX利用規約・青山龍星の利用規約（商用可、クレジット表記「VOICEVOX:青山龍星」）",
+  "label": "ナレーション"
+ }
+}

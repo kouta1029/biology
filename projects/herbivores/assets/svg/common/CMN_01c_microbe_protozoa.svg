@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- CMN_01c: 統一微生物アイコン（繊毛のある原生生物風・多様性表現用） -->
+  <g id="microbe-protozoa">
+    <!-- 周囲の短い繊毛 -->
+    <g stroke="#2B2B2B" stroke-width="4" stroke-linecap="round">
+      <line x1="128" y1="36" x2="128" y2="52" />
+      <line x1="176" y1="48" x2="168" y2="62" />
+      <line x1="210" y1="84" x2="196" y2="92" />
+      <line x1="216" y1="128" x2="200" y2="128" />
+      <line x1="206" y1="172" x2="192" y2="164" />
+      <line x1="172" y1="206" x2="164" y2="192" />
+      <line x1="128" y1="220" x2="128" y2="204" />
+      <line x1="84" y1="206" x2="92" y2="192" />
+      <line x1="50" y1="172" x2="64" y2="164" />
+      <line x1="40" y1="128" x2="56" y2="128" />
+      <line x1="48" y1="84" x2="62" y2="92" />
+      <line x1="82" y1="48" x2="90" y2="62" />
+    </g>
+    <!-- 楕円ボディ -->
+    <ellipse cx="128" cy="128" rx="76" ry="70" fill="#E39A3B" stroke="#2B2B2B" stroke-width="6" />
+    <!-- ハイライト -->
+    <path d="M 86 90 A 56 48 0 0 1 154 78" fill="none" stroke="#FAF6EE" stroke-width="7" stroke-linecap="round" opacity="0.65" />
+    <!-- 大核・食胞イメージ -->
+    <ellipse cx="114" cy="130" rx="22" ry="16" fill="#FAF6EE" fill-opacity="0.45" />
+    <circle cx="160" cy="118" r="10" fill="#FAF6EE" fill-opacity="0.4" />
+    <circle cx="152" cy="152" r="8" fill="#FAF6EE" fill-opacity="0.35" />
+  </g>
+</svg>

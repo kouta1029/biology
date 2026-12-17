@@ -1,0 +1,47 @@
+{
+  "name": "ecological-archive-studio",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Quality-first Remotion + Three.js studio for Ecological Archive documentaries",
+  "scripts": {
+    "dev": "remotion studio src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "still:terrain": "remotion still src/index.ts LookDev-Terrain out/lookdev-terrain.png --frame=90 --gl=angle",
+    "still:bio": "remotion still src/index.ts LookDev-BioMacro out/lookdev-bio.png --frame=120 --gl=angle",
+    "still:xray": "remotion still src/index.ts LookDev-AnatomyXray out/lookdev-xray.png --frame=85 --gl=angle",
+    "still:model": "remotion still src/index.ts LookDev-GeneratedModel out/lookdev-model.png --frame=55 --gl=angle",
+    "still:venom-ttx": "remotion still src/index.ts Venom-TTX-Block out/venom-ttx.png --frame=125 --gl=angle",
+    "still:venom-btx": "remotion still src/index.ts Venom-BTX-Open out/venom-btx.png --frame=125 --gl=angle",
+    "still:venom-thumb": "remotion still src/index.ts Thumbnail-Venom out/thumbnail-venom.png --frame=0 --gl=angle",
+    "render:terrain": "remotion render src/index.ts LookDev-Terrain out/lookdev-terrain.mp4 --concurrency=1 --gl=angle",
+    "render:bio": "remotion render src/index.ts LookDev-BioMacro out/lookdev-bio.mp4 --concurrency=1 --gl=angle",
+    "render:xray": "remotion render src/index.ts LookDev-AnatomyXray out/lookdev-xray.mp4 --concurrency=1 --gl=angle",
+    "render:model": "remotion render src/index.ts LookDev-GeneratedModel out/lookdev-model.mp4 --concurrency=1 --gl=angle",
+    "render:venom-ttx": "remotion render src/index.ts Venom-TTX-Block out/venom-ttx.mp4 --concurrency=1 --gl=angle",
+    "render:venom-btx": "remotion render src/index.ts Venom-BTX-Open out/venom-btx.mp4 --concurrency=1 --gl=angle",
+    "render:venom-opening": "remotion render src/index.ts Venom-Full-Documentary out/venom-opening-25s.mp4 --frames=0-749 --concurrency=1 --gl=angle",
+    "render:venom-full": "remotion render src/index.ts Venom-Full-Documentary out/venom-full-documentary.mp4 --concurrency=1 --gl=angle",
+    "still:venom-split": "remotion still src/index.ts Venom-Full-Documentary out/venom-split-check.png --frame=5420 --gl=angle",
+    "still:venom-trio3d": "remotion still src/index.ts Venom-Full-Documentary out/venom-trio3d-check.png --frame=1180 --gl=angle",
+    "still:venom-ch04": "remotion still src/index.ts Venom-Full-Documentary out/venom-ch04-check.png --frame=8950 --gl=angle",
+    "still:venom-ch05-desert": "remotion still src/index.ts Venom-Full-Documentary out/venom-ch05-desert-check.png --frame=9640 --gl=angle",
+    "still:venom-ch05-ld50": "remotion still src/index.ts Venom-Full-Documentary out/venom-ch05-ld50-check.png --frame=10150 --gl=angle",
+    "render:pilot": "remotion render src/index.ts Pilot-CH02-Herbivores out/pilot-ch02.mp4 --concurrency=1 --gl=angle",
+    "still:pilot-diagram": "remotion still src/index.ts Pilot-CH02-Herbivores out/pilot-ch02-diagram.png --frame=410 --gl=angle"
+  },
+  "dependencies": {
+    "@react-three/fiber": "^8.17.10",
+    "@remotion/cli": "^4.0.240",
+    "@remotion/three": "^4.0.240",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "^4.0.240",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.12",
+    "@types/react-dom": "18.3.1",
+    "@types/three": "^0.170.0",
+    "typescript": "^5.7.2"
+  }
+}

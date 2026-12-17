@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <!-- C09_02: クライマックス総括「植物食・4つの生存戦略」消化管図鑑カード4枚並列 -->
+  <rect width="1280" height="720" fill="#FAF6EE" />
+  <rect x="24" y="24" width="1232" height="672" rx="24" fill="none" stroke="#2B2B2B" stroke-width="2.5" stroke-opacity="0.14" />
+
+  <text x="640" y="84" text-anchor="middle" font-family="'Noto Sans JP', 'Yu Gothic UI', sans-serif" font-size="36" font-weight="900" fill="#2B2B2B">植物で生きる「4つの設計」まとめ</text>
+
+  <!-- カード1：ウシ（前腸発酵） -->
+  <g id="summary-card-cow" transform="translate(52, 126)">
+    <rect x="0" y="0" width="276" height="528" rx="20" fill="#FFFFFF" stroke="#1E5631" stroke-width="4" />
+    <path d="M 0 20 A 20 20 0 0 1 20 0 L 256 0 A 20 20 0 0 1 276 20 L 276 58 L 0 58 Z" fill="#1E5631" />
+    <text x="138" y="38" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="18" font-weight="800" fill="#FAF6EE">TYPE 01｜前腸発酵</text>
+    <text x="138" y="106" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="30" font-weight="900" fill="#2B2B2B">ウシ</text>
+
+    <!-- ミニ模式図：前に大きな琥珀タンク -->
+    <g transform="translate(26, 150)">
+      <rect x="0" y="0" width="224" height="164" rx="14" fill="#FAF6EE" stroke="#2B2B2B" stroke-width="1.5" stroke-opacity="0.2" />
+      <line x1="20" y1="82" x2="204" y2="82" stroke="#2B2B2B" stroke-width="6" stroke-linecap="round" />
+      <ellipse cx="82" cy="82" rx="44" ry="34" fill="#E39A3B" stroke="#2B2B2B" stroke-width="3" />
+      <text x="82" y="88" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="15" font-weight="800" fill="#FAF6EE">前発酵</text>
+      <line x1="128" y1="82" x2="184" y2="82" stroke="#1E5631" stroke-width="10" stroke-linecap="round" />
+    </g>
+
+    <text x="138" y="366" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="19" font-weight="800" fill="#1E5631">体内の共同工場</text>
+    <text x="138" y="406" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="16" fill="#2B2B2B">ルーメンで微生物を育て</text>
+    <text x="138" y="432" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="16" fill="#2B2B2B">小腸でタンパクを直接回収</text>
+    <rect x="28" y="464" width="220" height="36" rx="18" fill="#1E5631" fill-opacity="0.14" />
+    <text x="138" y="488" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="15" font-weight="800" fill="#1E5631">効率重視・窒素リサイクル</text>
+  </g>
+
+  <!-- カード2：ゾウ（後腸発酵＋量） -->
+  <g id="summary-card-elephant" transform="translate(352, 126)">
+    <rect x="0" y="0" width="276" height="528" rx="20" fill="#FFFFFF" stroke="#E39A3B" stroke-width="4" />
+    <path d="M 0 20 A 20 20 0 0 1 20 0 L 256 0 A 20 20 0 0 1 276 20 L 276 58 L 0 58 Z" fill="#E39A3B" />
+    <text x="138" y="38" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="18" font-weight="800" fill="#FAF6EE">TYPE 02｜後腸発酵</text>
+    <text x="138" y="106" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="30" font-weight="900" fill="#2B2B2B">ゾウ</text>
+
+    <!-- ミニ模式図：後ろに大きな琥珀タンク -->
+    <g transform="translate(26, 150)">
+      <rect x="0" y="0" width="224" height="164" rx="14" fill="#FAF6EE" stroke="#2B2B2B" stroke-width="1.5" stroke-opacity="0.2" />
+      <line x1="20" y1="82" x2="204" y2="82" stroke="#2B2B2B" stroke-width="6" stroke-linecap="round" />
+      <line x1="40" y1="82" x2="96" y2="82" stroke="#1E5631" stroke-width="10" stroke-linecap="round" />
+      <ellipse cx="144" cy="82" rx="44" ry="34" fill="#E39A3B" stroke="#2B2B2B" stroke-width="3" />
+      <text x="144" y="88" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="15" font-weight="800" fill="#FAF6EE">後発酵</text>
+    </g>
+
+    <text x="138" y="366" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="19" font-weight="800" fill="#E39A3B">圧倒的な「量の戦略」</text>
+    <text x="138" y="406" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="16" fill="#2B2B2B">1日75〜150kgの植物を食べ</text>
+    <text x="138" y="432" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="16" fill="#2B2B2B">消化率の低さを量で補う</text>
+    <rect x="28" y="464" width="220" height="36" rx="18" fill="#E39A3B" fill-opacity="0.18" />
+    <text x="138" y="488" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="15" font-weight="800" fill="#2B2B2B">巨体×大量処理</text>
+  </g>
+
+  <!-- カード3：ウサギ（後腸＋盲腸便ループ） -->
+  <g id="summary-card-rabbit" transform="translate(652, 126)">
+    <rect x="0" y="0" width="276" height="528" rx="20" fill="#FFFFFF" stroke="#1E5631" stroke-width="4" />
+    <path d="M 0 20 A 20 20 0 0 1 20 0 L 256 0 A 20 20 0 0 1 276 20 L 276 58 L 0 58 Z" fill="#1E5631" />
+    <text x="138" y="38" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="18" font-weight="800" fill="#FAF6EE">TYPE 03｜後腸＋再摂取</text>
+    <text x="138" y="106" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="30" font-weight="900" fill="#2B2B2B">ウサギ</text>
+
+    <!-- ミニ模式図：後ろ発酵＋ぐるっと口へ戻るループ -->
+    <g transform="translate(26, 150)">
+      <rect x="0" y="0" width="224" height="164" rx="14" fill="#FAF6EE" stroke="#2B2B2B" stroke-width="1.5" stroke-opacity="0.2" />
+      <line x1="28" y1="62" x2="196" y2="62" stroke="#2B2B2B" stroke-width="6" stroke-linecap="round" />
+      <ellipse cx="148" cy="62" rx="34" ry="24" fill="#E39A3B" stroke="#2B2B2B" stroke-width="3" />
+      <!-- ループ矢印 -->
+      <path d="M 156 88 C 156 138, 44 138, 44 82" fill="none" stroke="#E39A3B" stroke-width="8" stroke-linecap="round" />
+      <polyline points="32,94 44,76 56,94" fill="none" stroke="#E39A3B" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+      <text x="104" y="146" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="14" font-weight="800" fill="#E39A3B">もう一周！</text>
+    </g>
+
+    <text x="138" y="366" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="19" font-weight="800" fill="#1E5631">盲腸便で食べ直す</text>
+    <text x="138" y="406" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="16" fill="#2B2B2B">後ろで作られた微生物栄養を</text>
+    <text x="138" y="432" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="16" fill="#2B2B2B">もう一度、胃と小腸へ通す</text>
+    <rect x="28" y="464" width="220" height="36" rx="18" fill="#1E5631" fill-opacity="0.14" />
+    <text x="138" y="488" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="15" font-weight="800" fill="#1E5631">小型×2周回収</text>
+  </g>
+
+  <!-- カード4：パンダ（短い管＋高速排出） -->
+  <g id="summary-card-panda" transform="translate(952, 126)">
+    <rect x="0" y="0" width="276" height="528" rx="20" fill="#FFFFFF" stroke="#5B7A99" stroke-width="4" />
+    <path d="M 0 20 A 20 20 0 0 1 20 0 L 256 0 A 20 20 0 0 1 276 20 L 276 58 L 0 58 Z" fill="#5B7A99" />
+    <text x="138" y="38" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="18" font-weight="800" fill="#FAF6EE">TYPE 04｜単純・高速型</text>
+    <text x="138" y="106" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="30" font-weight="900" fill="#2B2B2B">パンダ</text>
+
+    <!-- ミニ模式図：発酵室なしの短い一直線 -->
+    <g transform="translate(26, 150)">
+      <rect x="0" y="0" width="224" height="164" rx="14" fill="#FAF6EE" stroke="#2B2B2B" stroke-width="1.5" stroke-opacity="0.2" />
+      <line x1="28" y1="82" x2="188" y2="82" stroke="#5B7A99" stroke-width="10" stroke-linecap="round" />
+      <polyline points="172,68 192,82 172,96" fill="none" stroke="#5B7A99" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+      <text x="112" y="54" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="15" font-weight="800" fill="#5B7A99">短い管・速く通過</text>
+    </g>
+
+    <text x="138" y="366" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="19" font-weight="800" fill="#5B7A99">選んで大量・高速排出</text>
+    <text x="138" y="406" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="16" fill="#2B2B2B">肉食に似た短い消化管のまま</text>
+    <text x="138" y="432" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="16" fill="#2B2B2B">竹の利用しやすい部位を選ぶ</text>
+    <rect x="28" y="464" width="220" height="36" rx="18" fill="#5B7A99" fill-opacity="0.16" />
+    <text x="138" y="488" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="15" font-weight="800" fill="#5B7A99">消化率2割未満×選択</text>
+  </g>
+</svg>

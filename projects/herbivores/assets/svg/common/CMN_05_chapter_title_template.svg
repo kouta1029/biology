@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <!-- CMN_05: 章タイトルカードテンプレート（1920x1080・2秒転換用） -->
+  <rect width="1920" height="1080" fill="#FAF6EE" />
+
+  <!-- 上部・下部の繊細なフレームライン -->
+  <rect x="80" y="70" width="1760" height="940" rx="24" fill="none" stroke="#2B2B2B" stroke-width="2" stroke-opacity="0.14" />
+
+  <!-- 左上：チャンネル＆企画名 -->
+  <text x="140" y="148" font-family="'Noto Sans JP', 'Yu Gothic UI', sans-serif" font-size="24" font-weight="600" fill="#7A7A7A" letter-spacing="3">生態アーカイブ｜草食動物総覧</text>
+
+  <!-- 中央：章番号＋区切りライン＋章タイトル -->
+  <g transform="translate(960, 500)">
+    <!-- 章番号バッジ -->
+    <rect x="-110" y="-120" width="220" height="48" rx="24" fill="#1E5631" />
+    <text x="0" y="-88" text-anchor="middle" font-family="'Noto Sans JP', 'Yu Gothic UI', sans-serif" font-size="24" font-weight="700" fill="#FAF6EE" letter-spacing="3">CHAPTER 01</text>
+
+    <!-- メインタイトル -->
+    <text x="0" y="20" text-anchor="middle" font-family="'Noto Sans JP', 'Yu Gothic UI', sans-serif" font-size="72" font-weight="800" fill="#2B2B2B">ウシの体にある「細菌工場」</text>
+
+    <!-- 2色アクセントライン（深緑＋琥珀） -->
+    <line x1="-220" y1="74" x2="100" y2="74" stroke="#1E5631" stroke-width="6" stroke-linecap="round" />
+    <line x1="120" y1="74" x2="220" y2="74" stroke="#E39A3B" stroke-width="6" stroke-linecap="round" />
+
+    <!-- サブタイトル（任意） -->
+    <text x="0" y="138" text-anchor="middle" font-family="'Noto Sans JP', 'Yu Gothic UI', sans-serif" font-size="28" font-weight="500" fill="#5B7A99">ルーメンで進むエネルギーとタンパク質の2経路</text>
+  </g>
+</svg>

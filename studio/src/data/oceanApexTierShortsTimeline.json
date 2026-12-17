@@ -1,0 +1,75 @@
+{
+  "project": "ocean_apex_tier_shorts",
+  "fps": 30,
+  "total_sec": 36.035,
+  "total_frames": 1081,
+  "chapters": {
+    "S01": {
+      "start_frame": 8,
+      "end_frame": 1045
+    }
+  },
+  "bgm_mute_windows": [
+    {
+      "start_frame": 158,
+      "end_frame": 180,
+      "reason": "turning_point_before_S01_L01"
+    },
+    {
+      "start_frame": 478,
+      "end_frame": 502,
+      "reason": "turning_point_before_S01_L02"
+    },
+    {
+      "start_frame": 756,
+      "end_frame": 780,
+      "reason": "turning_point_before_S01_L03"
+    }
+  ],
+  "lines": [
+    {
+      "id": "S01_L00",
+      "chapter": "S01",
+      "prosody": "HOOK",
+      "start_sec": 0.25,
+      "end_sec": 5.274,
+      "start_frame": 8,
+      "end_frame": 158,
+      "text": "海の最強ホホジロザメが、なぜSランクではなくAランク止まりなのでしょうか。",
+      "rich_text": "海の最強{{gold:ホホジロザメ}}が、なぜSランクではなく{{red:Aランク止まり}}なのでしょうか。"
+    },
+    {
+      "id": "S01_L01",
+      "chapter": "S01",
+      "prosody": "TENSION",
+      "start_sec": 6.014,
+      "end_sec": 15.945,
+      "start_frame": 180,
+      "end_frame": 478,
+      "text": "全長6メートル級、冷たい海でも高速で襲う部分内温性を持ち、4軸平均は85.5点の素点S級です。",
+      "rich_text": "全長6メートル級、冷たい海でも高速で襲う{{cyan:部分内温性}}を持ち、4軸平均は{{gold:85.5点}}の素点S級です。"
+    },
+    {
+      "id": "S01_L02",
+      "chapter": "S01",
+      "prosody": "REVEAL",
+      "start_sec": 16.745,
+      "end_sec": 25.193,
+      "start_frame": 502,
+      "end_frame": 756,
+      "text": "しかし単独行動の弱点を突かれ、南アフリカではシャチの組織戦術で肝臓を狙われ、狩場を数ヶ月も放棄しました。",
+      "rich_text": "しかし単独行動の弱点を突かれ、南アフリカでは{{gold:シャチの組織戦術}}で肝臓を狙われ、狩場を数ヶ月も放棄しました。"
+    },
+    {
+      "id": "S01_L03",
+      "chapter": "S01",
+      "prosody": "REVEAL",
+      "start_sec": 25.993,
+      "end_sec": 34.835,
+      "start_frame": 780,
+      "end_frame": 1045,
+      "text": "知能と文化で全海域を制すシャチが単独S。全9種と史上最大レイドボスの完全格付けは、下のリンクから本編へ。",
+      "rich_text": "知能と文化で全海域を制すシャチが{{gold:単独S}}。全9種と史上最大レイドボスの完全格付けは、下のリンクから本編へ。"
+    }
+  ]
+}

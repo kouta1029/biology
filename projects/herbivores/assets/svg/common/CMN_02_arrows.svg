@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520">
+  <!-- CMN_02: 標準矢印セット（意味固定カラー・レイヤー分離） -->
+
+  <!-- ① エネルギー経路（琥珀 #E39A3B） -->
+  <g id="arrow-energy" transform="translate(40, 40)">
+    <text x="0" y="20" font-family="'Noto Sans JP', 'Yu Gothic UI', sans-serif" font-size="18" font-weight="700" fill="#2B2B2B">エネルギー経路（琥珀 #E39A3B）</text>
+    <line x1="0" y1="56" x2="500" y2="56" stroke="#E39A3B" stroke-width="14" stroke-linecap="round" />
+    <polyline points="476,34 510,56 476,78" fill="none" stroke="#E39A3B" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+
+  <!-- ② タンパク質経路（深緑 #1E5631） -->
+  <g id="arrow-protein" transform="translate(40, 140)">
+    <text x="0" y="20" font-family="'Noto Sans JP', 'Yu Gothic UI', sans-serif" font-size="18" font-weight="700" fill="#2B2B2B">タンパク質経路（深緑 #1E5631）</text>
+    <line x1="0" y1="56" x2="500" y2="56" stroke="#1E5631" stroke-width="14" stroke-linecap="round" />
+    <polyline points="476,34 510,56 476,78" fill="none" stroke="#1E5631" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+
+  <!-- ③ 肉食・対比（寒色グレー #5B7A99） -->
+  <g id="arrow-carnivore" transform="translate(40, 240)">
+    <text x="0" y="20" font-family="'Noto Sans JP', 'Yu Gothic UI', sans-serif" font-size="18" font-weight="700" fill="#2B2B2B">肉食側・対比（寒色グレー #5B7A99）</text>
+    <line x1="0" y1="56" x2="500" y2="56" stroke="#5B7A99" stroke-width="12" stroke-linecap="round" />
+    <polyline points="478,36 510,56 478,76" fill="none" stroke="#5B7A99" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+
+  <!-- ④ 仮説（グレー破線＋ラベル） -->
+  <g id="arrow-hypothesis" transform="translate(40, 340)">
+    <text x="0" y="20" font-family="'Noto Sans JP', 'Yu Gothic UI', sans-serif" font-size="18" font-weight="700" fill="#7A7A7A">仮説・解釈（グレー破線 #7A7A7A）</text>
+    <line x1="0" y1="56" x2="496" y2="56" stroke="#7A7A7A" stroke-width="8" stroke-linecap="round" stroke-dasharray="16 14" />
+    <polyline points="478,38 506,56 478,74" fill="none" stroke="#7A7A7A" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+    <!-- 仮説バッジ -->
+    <rect x="200" y="38" width="84" height="34" rx="17" fill="#FAF6EE" stroke="#7A7A7A" stroke-width="3" stroke-dasharray="6 4" />
+    <text x="242" y="61" text-anchor="middle" font-family="'Noto Sans JP', 'Yu Gothic UI', sans-serif" font-size="16" font-weight="700" fill="#7A7A7A">仮説</text>
+  </g>
+
+  <!-- ⑤ リサイクルUターン矢印（CH03尿素・CH06盲腸便ループ用） -->
+  <g id="arrow-uturn" transform="translate(600, 90)">
+    <text x="64" y="-16" text-anchor="middle" font-family="'Noto Sans JP', 'Yu Gothic UI', sans-serif" font-size="18" font-weight="700" fill="#2B2B2B">Uターン循環</text>
+    <path d="M 30 20 L 30 220 C 30 280, 110 280, 110 220 L 110 34" fill="none" stroke="#E39A3B" stroke-width="14" stroke-linecap="round" />
+    <polyline points="88,58 110,24 132,58" fill="none" stroke="#E39A3B" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <!-- C07_01: 10%法則ピラミッド（100マス→10マス→1マス面積比＋狩りの天井対比） -->
+  <rect width="1280" height="720" fill="#FAF6EE" />
+  <rect x="24" y="24" width="1232" height="672" rx="24" fill="none" stroke="#2B2B2B" stroke-width="2.5" stroke-opacity="0.14" />
+
+  <text x="640" y="84" text-anchor="middle" font-family="'Noto Sans JP', 'Yu Gothic UI', sans-serif" font-size="34" font-weight="900" fill="#2B2B2B">なぜ肉食動物は大きくなれないのか？「10%の法則」</text>
+
+  <!-- 左側：面積比ブロックピラミッド（100 → 10 → 1） -->
+  <g id="pyramid-blocks" transform="translate(88, 138)">
+    <!-- 上段：肉食動物（1%） -->
+    <g transform="translate(260, 0)">
+      <rect x="0" y="18" width="52" height="52" rx="8" fill="#5B7A99" stroke="#2B2B2B" stroke-width="3" />
+      <text x="74" y="42" font-family="'Noto Sans JP', sans-serif" font-size="22" font-weight="800" fill="#5B7A99">肉食動物：約 1%</text>
+      <text x="74" y="68" font-family="'Noto Sans JP', sans-serif" font-size="16" fill="#7A7A7A">（100の草 → わずか1相当）</text>
+    </g>
+
+    <!-- 上向き矢印（約10%） -->
+    <text x="286" y="114" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="18" font-weight="800" fill="#5B7A99">▲ 約1割へ絞られる</text>
+
+    <!-- 中段：草食動物（10%＝10マス） -->
+    <g transform="translate(116, 134)">
+      <rect x="0" y="0" width="340" height="68" rx="12" fill="#E39A3B" stroke="#2B2B2B" stroke-width="3" />
+      <!-- 10等分の縦線 -->
+      <g stroke="#FAF6EE" stroke-width="2" stroke-opacity="0.55">
+        <line x1="34" y1="0" x2="34" y2="68" />
+        <line x1="68" y1="0" x2="68" y2="68" />
+        <line x1="102" y1="0" x2="102" y2="68" />
+        <line x1="136" y1="0" x2="136" y2="68" />
+        <line x1="170" y1="0" x2="170" y2="68" />
+        <line x1="204" y1="0" x2="204" y2="68" />
+        <line x1="238" y1="0" x2="238" y2="68" />
+        <line x1="272" y1="0" x2="272" y2="68" />
+        <line x1="306" y1="0" x2="306" y2="68" />
+      </g>
+      <text x="170" y="42" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="22" font-weight="800" fill="#FAF6EE">草食動物：約 10%</text>
+    </g>
+
+    <!-- 上向き矢印（約10%） -->
+    <text x="286" y="242" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="18" font-weight="800" fill="#E39A3B">▲ 呼吸・体温・排出で多くが使われ、次へ渡るのは一部</text>
+
+    <!-- 下段：植物（100%＝広い土台ブロック） -->
+    <g transform="translate(0, 266)">
+      <rect x="0" y="0" width="572" height="196" rx="16" fill="#1E5631" stroke="#2B2B2B" stroke-width="3" />
+      <!-- グリッド模様（100マスのイメージ） -->
+      <g stroke="#FAF6EE" stroke-width="1.5" stroke-opacity="0.22">
+        <line x1="57" y1="0" x2="57" y2="196" />
+        <line x1="114" y1="0" x2="114" y2="196" />
+        <line x1="171" y1="0" x2="171" y2="196" />
+        <line x1="228" y1="0" x2="228" y2="196" />
+        <line x1="286" y1="0" x2="286" y2="196" />
+        <line x1="343" y1="0" x2="343" y2="196" />
+        <line x1="400" y1="0" x2="400" y2="196" />
+        <line x1="457" y1="0" x2="457" y2="196" />
+        <line x1="514" y1="0" x2="514" y2="196" />
+        <line x1="0" y1="49" x2="572" y2="49" />
+        <line x1="0" y1="98" x2="572" y2="98" />
+        <line x1="0" y1="147" x2="572" y2="147" />
+      </g>
+      <text x="286" y="92" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="30" font-weight="900" fill="#FAF6EE">植物（太陽エネルギーの土台）</text>
+      <text x="286" y="134" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="22" font-weight="700" fill="#FAF6EE">100%</text>
+    </g>
+  </g>
+
+  <!-- 右側：狩りの天井 vs 植物の直接利用 対比カード -->
+  <g id="hunting-ceiling" transform="translate(720, 156)">
+    <rect x="0" y="0" width="496" height="206" rx="20" fill="#FFFFFF" stroke="#5B7A99" stroke-width="4" />
+    <text x="28" y="48" font-family="'Noto Sans JP', sans-serif" font-size="22" font-weight="800" fill="#5B7A99">肉食動物：狩りの天井</text>
+    <text x="28" y="92" font-family="'Noto Sans JP', sans-serif" font-size="18" fill="#2B2B2B">・動き回る獲物を探し、追い、仕留める</text>
+    <text x="28" y="128" font-family="'Noto Sans JP', sans-serif" font-size="18" fill="#2B2B2B">・失敗やケガの大きなリスク</text>
+    <text x="28" y="164" font-family="'Noto Sans JP', sans-serif" font-size="18" fill="#2B2B2B">・巨体を維持する大量の獲物が必要</text>
+
+    <rect x="0" y="236" width="496" height="206" rx="20" fill="#FFFFFF" stroke="#1E5631" stroke-width="4" />
+    <text x="28" y="284" font-family="'Noto Sans JP', sans-serif" font-size="22" font-weight="800" fill="#1E5631">大型草食動物：直接利用</text>
+    <text x="28" y="328" font-family="'Noto Sans JP', sans-serif" font-size="18" fill="#2B2B2B">・逃げない植物を広い場所から直接食べる</text>
+    <text x="28" y="364" font-family="'Noto Sans JP', sans-serif" font-size="18" fill="#2B2B2B">・体重1kgあたりの消費エネルギーが低め</text>
+    <text x="28" y="400" font-family="'Noto Sans JP', sans-serif" font-size="18" fill="#2B2B2B">・大きな消化管で粗末な餌も活用しやすい</text>
+  </g>
+
+  <!-- 必須注記（設計書§6厳守） -->
+  <text x="1226" y="676" text-anchor="end" font-family="'Noto Sans JP', sans-serif" font-size="16" font-weight="700" fill="#7A7A7A">※模式図（約10%は概数／実際の効率は生態系・条件により大きく変動します）</text>
+</svg>

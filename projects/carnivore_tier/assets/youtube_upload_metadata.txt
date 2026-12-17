@@ -1,0 +1,100 @@
+============================================================
+第8作『陸上肉食獣サーバー 最強Tier表』YouTube公開用メタデータ一式
+============================================================
+
+■ 推奨タイトル（YouTube A/Bテスト・クリック率最適化）
+【本命】なぜライオンはBランクなのか？陸上肉食獣9種＋規格外ボスを徹底格付け【最強Tier表】
+【案2】 陸上肉食獣で一番“ぶっ壊れ”な最強ビルドは誰？全9種＋6トン級レイドボス【Tier表】
+【案3】 百獣の王ライオンはSランクじゃない。陸上肉食獣サーバー最強Tier表【生態解説】
+
+※サムネイル「なぜ肉食獣の王はBなのか / 単独Sの正体？」と完全重複させず、タイトル側で「9種＋6トン級ボス・Tier表」という具体性を補完する設計です。
+
+------------------------------------------------------------
+■ YouTube 概要欄（このままコピペ可能）
+------------------------------------------------------------
+「百獣の王ライオン」も「単体最強のトラ」も、陸上肉食獣サーバーの単独Sランクではない――？
+今回は『地球オンライン：陸上肉食獣サーバー』の9種＋別枠レイドボスを、一次研究データに基づく「4軸スコア＋弱点ペナルティ」で徹底格付けします！
+
+【今回の4軸評価ルール（各0〜100点）】
+① 狩猟効率（成功率・戦術の汎用性）
+② 身体スペック（サイズ・咬合力・機動力）
+③ 生存・適応力（環境適応・省エネ・分布域）
+④ 防衛・対抗力（天敵耐性・獲物防衛・群れ連携）
+※4軸平均からランク決定（S=85以上 / A=75〜84 / B=65〜74 / C=55〜64 / D=40〜54 / F=39以下）。致命的な弱点がある場合は「-1段ペナルティ」を適用。
+※進化は「ポイントを選んで振る」ものではなく、環境の中で結果的に生き残った生存戦略をゲーム用語で可視化しています。
+
+▼ コメント欄で議論しよう！
+素点88点（S級）ながら冬眠＆高維持費ペナルティでAランクとなった「ヒグマ（グリズリー）」。
+あなたはヒグマは【Aランク】と【Sランク】のどちらだと思いますか？理由もぜひコメントで教えてください！
+
+【チャプター】
+0:00 導入・4軸評価ルール＆弱点ペナルティ
+0:39 [F] ジャイアントパンダ（食肉目からの竹専食転向）
+1:52 [D] チーター vs ブチハイエナ（時速100km紙装甲と盗食）
+2:58 [C] リカオン（狩猟成功率トップ級94点と体格の壁）
+4:16 [B] ライオン ＆ ヒョウ（百獣の王がBの理由と樹上セーフハウス）
+5:56 [A] 永遠の論争「ライオン vs トラ」＆ 単体最強トラ
+7:11 [A] ヒグマ（素点88→冬眠-1段）＆ ブチハイエナ（死肉あさりの誤解）
+8:58 [頂上マッチアップ] ヒグマ vs ハイイロオオカミ
+9:24 [単独Sランク解禁] 陸上肉食獣サーバー真の王者
+10:49 [緊急警報・別枠] ルール破壊の草食系レイドボス（体重6トン級）
+11:52 最終Tier表【完全版】＆ 次回予告
+
+【主な参考資料・出典】
+・Zhao et al. (2010) "Pseudogenization of the umami taste receptor gene Tas1r1 in the giant panda" (Molecular Biology and Evolution)
+・Wilson et al. (2013) "Locomotion dynamics of hunting in wild cheetahs" (Nature)
+・Creel & Creel (2002) "The African Wild Dog: Behavior, Ecology, and Conservation" (Princeton Univ. Press)
+・Kruuk (1972) "The Spotted Hyena: A Study of Predation and Social Behavior" / Holekamp et al.
+・Ripple & Beschta (2012) / Hobbs et al. (2024) Yellowstone wolf trophic cascade research
+・IUCN Red List of Threatened Species（各種保全状況）
+
+【映像・音声クレジット（商用利用可素材）】
+※すべての映像素材は教育ドキュメンタリー構成のため、尺のトリミング・無音化・720pリサイズ・UI重畳の改変を行っています。
+・ジャイアントパンダ: Female panda and cub.webm / Giant panda (Ailuropoda melanoleuca) in a zoo.webm by Brian Gratwicke (CC BY 2.0)
+・チーター: 2019-04-07 AT Wien 13 Hietzing, Tiergarten Schönbrunn, Acinonyx jubatus.webm by Paul Korecky (CC BY-SA 2.0) / 2024-06-01 LJUBLJANA ZOO LJUBLJANA - Panthera pardus saxicolor 4.webm by NaIzletuSi ™ (CC BY 3.0)
+・リカオン: African wild dogs (Lycaon pictus) and puppies.webm by Paul Hayes (CC BY 3.0) / African Wild Dogs (Lycaon pictus).webm by Bernard DUPONT (CC BY-SA 2.0)
+・ライオン: Die Lebensräume der Löwen.webm by ZDF/Tango Film / Pelorus Jack Filmprods LLC et al. (CC BY 4.0) / La lassitude du lion.webm by Thierry Dugnolle (CC BY-SA 4.0)
+・ヒョウ: 2024-06-01 LJUBLJANA ZOO LJUBLJANA - Panthera pardus saxicolor 7.webm by NaIzletuSi ™ (CC BY 3.0) / Amurleopard Xembalo (Zoo Leipzig) (4).webm by Fiver, der Hellseher (CC BY-SA 4.0)
+・トラ: 2017-10-01 AT Wien 13 Hietzing, Tiergarten Schönbrunn, Panthera tigris altaica.webm by Paul Korecky (CC BY-SA 2.0) / 2023-08-18 ZOO LJUBLJANA - Panthera tigris altaica 2.webm by NaIzletuSi ™ (CC BY 3.0)
+・ヒグマ: Braunbär Balu und Grizzlybärin Jane (Tierpark Bischofswerda).webm / Grizzlybär (Tierpark Weißwasser) (1).webm by Fiver, der Hellseher (CC BY-SA 4.0)
+・ブチハイエナ: Spotted Hyena (Crocuta crocuta) coming to drink ....webm / Spotted Hyenas (Crocuta crocuta).webm by Bernard DUPONT (CC BY-SA 2.0)
+・ハイイロオオカミ: 2023-02-17 ZOO LJUBLJANA Canis lupus VOLK 2.webm by NaIzletuSi ™ (CC BY 3.0) / Wolf b-roll footage.webm by Yellowstone National Park / NPS (Public Domain)
+・アフリカゾウ: African bush elephants (Loxodonta africana).webm by Paul Keller (CC BY 2.0) / African elephants (Loxodonta africana) splashing.webm by Kent Wang (CC BY-SA 2.0)
+・License URLs:
+  CC BY 2.0: https://creativecommons.org/licenses/by/2.0/
+  CC BY 3.0: https://creativecommons.org/licenses/by/3.0/
+  CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+  CC BY-SA 2.0: https://creativecommons.org/licenses/by-sa/2.0/
+  CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+・音声合成: VOICEVOX（青山龍星） / BGM・SE: チャンネル独自生成音源
+
+#肉食獣 #動物Tier表 #生態解説
+
+------------------------------------------------------------
+■ YouTube タグ（カンマ区切り・そのままコピペ可能）
+------------------------------------------------------------
+肉食獣,動物最強ランキング,動物Tier表,ライオン,トラ,ヒグマ,グリズリー,ハイイロオオカミ,ブチハイエナ,チーター,リカオン,ヒョウ,ジャイアントパンダ,アフリカゾウ,ライオン vs トラ,最強動物,生態解説,進化学,生き物解説,野生動物,TierZoo,生態アーカイブ,動物ドキュメンタリー,雑学
+
+------------------------------------------------------------
+■ 固定コメント案（公開直後にピン留め推奨）
+------------------------------------------------------------
+ご視聴ありがとうございます！
+今回のTier表で一番議論が割れそうなのが「素点88点→冬眠ペナルティ(-1段)でAランク」になったヒグマ（グリズリー）です🐻
+
+みなさんは…
+👍 ヒグマは【Aランク】が妥当（冬眠の長期ログアウトは重い）
+💬 ヒグマは【Sランク】だろ！（単体最強＋雑食の安定感は反則）
+
+どちらだと思いますか？他の動物（ライオンBやオオカミ単独Sなど）へのツッコミも大歓迎です！
+
+------------------------------------------------------------
+■ 縦型Shorts用（carnivore-tier-shorts.mp4）
+------------------------------------------------------------
+【タイトル】
+チーターより狩りが上手い！？成功率60〜85%の最強チーム肉食獣「リカオン」 #Shorts #肉食獣 #動物Tier表
+
+【概要欄】
+時速100kmのチーターより圧倒的に狩猟成功率が高い肉食獣「リカオン」。
+それでもCランク止まりの理由とは？
+▼ 本編（ライオン・トラ・ヒグマ・オオカミ全9種＋別枠6トン級レイドボス格付け）は関連動画から！
+音声：VOICEVOX（青山龍星） / 映像：Wikimedia Commons (CC BY 3.0)

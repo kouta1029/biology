@@ -1,0 +1,522 @@
+[
+  {
+    "asset_id": "OT_V01",
+    "file": "media/otter/ot_v01.mp4",
+    "kind": "video",
+    "label": "泳ぐユーラシアカワウソ（オランダ）",
+    "used_in": [
+      "C01_L01"
+    ],
+    "commons_title": "File:Zwemmende otter in de Onlanden.webm",
+    "page_url": "https://commons.wikimedia.org/wiki/File%3AZwemmende_otter_in_de_Onlanden.webm",
+    "artist": "Waterschap Noorderzijlvest",
+    "credit": "YouTube: Zwemmende otter in de Onlanden – View/save archived versions on archive.org",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "commercial_use": true,
+    "modification": "縮小・トリミング・色調整（動画は24秒以内に切り出し、音声削除）",
+    "attribution_required": true,
+    "checked_on": "2026-12-11"
+  },
+  {
+    "asset_id": "OT_V02",
+    "file": "media/otter/ot_v02.mp4",
+    "kind": "video",
+    "label": "ユーラシアカワウソ",
+    "used_in": [
+      "C01_L06"
+    ],
+    "commons_title": "File:Eurasian Otter (Lutra lutra).webm",
+    "page_url": "https://commons.wikimedia.org/wiki/File%3AEurasian_Otter_%28Lutra_lutra%29.webm",
+    "artist": "https://www.flickr.com/photos/gails_pictures/",
+    "credit": "Eurasian Otter (Lutra lutra) - Flickr",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "commercial_use": true,
+    "modification": "縮小・トリミング・色調整（動画は24秒以内に切り出し、音声削除）",
+    "attribution_required": true,
+    "checked_on": "2026-12-11"
+  },
+  {
+    "asset_id": "OT_V03",
+    "file": "media/otter/ot_v03.mp4",
+    "kind": "video",
+    "label": "ユーラシアカワウソ",
+    "used_in": [
+      "C03_L06"
+    ],
+    "commons_title": "File:Eurasian Otter. Lutra lutra. Mustelidae.webm",
+    "page_url": "https://commons.wikimedia.org/wiki/File%3AEurasian_Otter._Lutra_lutra._Mustelidae.webm",
+    "artist": "https://www.flickr.com/photos/gails_pictures/",
+    "credit": "Eurasian Otter. Lutra lutra. Mustelidae - Flickr",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "commercial_use": true,
+    "modification": "縮小・トリミング・色調整（動画は24秒以内に切り出し、音声削除）",
+    "attribution_required": true,
+    "checked_on": "2026-12-11"
+  },
+  {
+    "asset_id": "OT_V04",
+    "file": "media/otter/ot_v04.mp4",
+    "kind": "video",
+    "label": "毛づくろいするユーラシアカワウソ",
+    "used_in": [
+      "C07_L02"
+    ],
+    "commons_title": "File:Otter (Lutra lutra) grooming.webm",
+    "page_url": "https://commons.wikimedia.org/wiki/File%3AOtter_%28Lutra_lutra%29_grooming.webm",
+    "artist": "Uusijani",
+    "credit": "Own work",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "commercial_use": true,
+    "modification": "縮小・トリミング・色調整（動画は24秒以内に切り出し、音声削除）",
+    "attribution_required": false,
+    "checked_on": "2026-12-11"
+  },
+  {
+    "asset_id": "OT_V06",
+    "file": "media/otter/ot_v06.mp4",
+    "kind": "video",
+    "label": "泳ぐユーラシアカワウソ（フランス）",
+    "used_in": [
+      "C02_L03"
+    ],
+    "commons_title": "File:Loutre nageant2.webm",
+    "page_url": "https://commons.wikimedia.org/wiki/File%3ALoutre_nageant2.webm",
+    "artist": "Inocybe/Piero d'Houin",
+    "credit": "Own work",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "commercial_use": true,
+    "modification": "縮小・トリミング・色調整（動画は24秒以内に切り出し、音声削除）",
+    "attribution_required": true,
+    "checked_on": "2026-12-11"
+  },
+  {
+    "asset_id": "OT_V07",
+    "file": "media/otter/ot_v07.mp4",
+    "kind": "video",
+    "label": "川の流れ（米国オレゴン州）",
+    "used_in": [
+      "C07_L03"
+    ],
+    "commons_title": "File:Sixes River (33895113543).webm",
+    "page_url": "https://commons.wikimedia.org/wiki/File%3ASixes_River_%2833895113543%29.webm",
+    "artist": "BLM Oregon &amp; Washington",
+    "credit": "Sixes River",
+    "license": "Public domain",
+    "license_url": "",
+    "commercial_use": true,
+    "modification": "縮小・トリミング・色調整（動画は24秒以内に切り出し、音声削除）",
+    "attribution_required": false,
+    "checked_on": "2026-12-11"
+  },
+  {
+    "asset_id": "OT_P01",
+    "file": "media/otter/ot_p01.jpg",
+    "kind": "image",
+    "label": "ユーラシアカワウソ",
+    "used_in": [
+      "C02_L01"
+    ],
+    "commons_title": "File:European otter 01.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File%3AEuropean_otter_01.jpg",
+    "artist": "Alexander Leisser",
+    "credit": "Own work",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "commercial_use": true,
+    "modification": "縮小・トリミング・色調整（動画は24秒以内に切り出し、音声削除）",
+    "attribution_required": true,
+    "checked_on": "2026-12-11"
+  },
+  {
+    "asset_id": "OT_P02",
+    "file": "media/otter/ot_p02.jpg",
+    "kind": "image",
+    "label": "ユーラシアカワウソ",
+    "used_in": [
+      "C06_L05"
+    ],
+    "commons_title": "File:Otter - Eurasian otter - Lutra lutra.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File%3AOtter_-_Eurasian_otter_-_Lutra_lutra.jpg",
+    "artist": "Bouke ten Cate",
+    "credit": "Own work",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "commercial_use": true,
+    "modification": "縮小・トリミング・色調整（動画は24秒以内に切り出し、音声削除）",
+    "attribution_required": true,
+    "checked_on": "2026-12-11"
+  },
+  {
+    "asset_id": "OT_P04",
+    "file": "media/otter/ot_p04.jpg",
+    "kind": "image",
+    "label": "海岸のユーラシアカワウソ（英国）",
+    "used_in": [
+      "C05_L02"
+    ],
+    "commons_title": "File:Eurasian Otter (Lutra lutra) on the beach at Norwick - geograph.org.uk - 5921283.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File%3AEurasian_Otter_%28Lutra_lutra%29_on_the_beach_at_Norwick_-_geograph.org.uk_-_5921283.jpg",
+    "artist": "Mike Pennington",
+    "credit": "Geograph Britain and Ireland",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "commercial_use": true,
+    "modification": "縮小・トリミング・色調整（動画は24秒以内に切り出し、音声削除）",
+    "attribution_required": true,
+    "checked_on": "2026-12-11"
+  },
+  {
+    "asset_id": "OT_P03",
+    "file": "media/otter/ot_p03.jpg",
+    "kind": "image",
+    "label": "ユーラシアカワウソ（動物園）",
+    "used_in": [
+      "THUMBNAIL"
+    ],
+    "commons_title": "File:Lutra lutra Zoo Salzburg 20140330 03.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File%3ALutra_lutra_Zoo_Salzburg_20140330_03.jpg",
+    "artist": "User:MatthiasKabel",
+    "credit": "Own work",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "commercial_use": true,
+    "modification": "縮小・トリミング・色調整（動画は24秒以内に切り出し、音声削除）",
+    "attribution_required": true,
+    "checked_on": "2026-12-11"
+  },
+  {
+    "asset_id": "OT_S01",
+    "file": "media/otter/ot_s01.jpg",
+    "kind": "image",
+    "label": "カワウソの糞（スプレイント）",
+    "used_in": [
+      "C01_L05"
+    ],
+    "commons_title": "File:Otter spraint - Flickr - gailhampshire.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File%3AOtter_spraint_-_Flickr_-_gailhampshire.jpg",
+    "artist": "gailhampshire from Cradley, Malvern, U.K",
+    "credit": "Otter spraint",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "commercial_use": true,
+    "modification": "縮小・トリミング・色調整（動画は24秒以内に切り出し、音声削除）",
+    "attribution_required": true,
+    "checked_on": "2026-12-11"
+  },
+  {
+    "asset_id": "OT_S02",
+    "file": "media/otter/ot_s02.jpg",
+    "kind": "image",
+    "label": "カワウソの糞（スプレイント）",
+    "used_in": [
+      "C05_L03"
+    ],
+    "commons_title": "File:Otter spraint (32462748671).jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File%3AOtter_spraint_%2832462748671%29.jpg",
+    "artist": "gailhampshire from Cradley, Malvern, U.K",
+    "credit": "Otter spraint",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "commercial_use": true,
+    "modification": "縮小・トリミング・色調整（動画は24秒以内に切り出し、音声削除）",
+    "attribution_required": true,
+    "checked_on": "2026-12-11"
+  },
+  {
+    "asset_id": "OT_T01",
+    "file": "media/otter/ot_t01.jpg",
+    "kind": "image",
+    "label": "対馬・厳原",
+    "used_in": [
+      "C01_L04"
+    ],
+    "commons_title": "File:Izuhara, Tsushima-1.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File%3AIzuhara%2C_Tsushima-1.jpg",
+    "artist": "Saigen Jiro",
+    "credit": "Own work",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "commercial_use": true,
+    "modification": "縮小・トリミング・色調整（動画は24秒以内に切り出し、音声削除）",
+    "attribution_required": false,
+    "checked_on": "2026-12-11"
+  },
+  {
+    "asset_id": "OT_T02",
+    "file": "media/otter/ot_t02.jpg",
+    "kind": "image",
+    "label": "対馬・厳原（別カット）",
+    "used_in": [
+      "C07_K04"
+    ],
+    "commons_title": "File:Izuhara, Tsushima-2.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File%3AIzuhara%2C_Tsushima-2.jpg",
+    "artist": "Saigen Jiro",
+    "credit": "Own work",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "commercial_use": true,
+    "modification": "縮小・トリミング・色調整（動画は24秒以内に切り出し、音声削除）",
+    "attribution_required": false,
+    "checked_on": "2026-12-11"
+  },
+  {
+    "asset_id": "OT_T03",
+    "file": "media/otter/ot_t03.jpg",
+    "kind": "image",
+    "label": "ツシマヤマネコ",
+    "used_in": [
+      "C05_L01"
+    ],
+    "commons_title": "File:Tsushima Cat 001.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File%3ATsushima_Cat_001.jpg",
+    "artist": "Pontafon",
+    "credit": "Photo created by Pontafon.",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "commercial_use": true,
+    "modification": "縮小・トリミング・色調整（動画は24秒以内に切り出し、音声削除）",
+    "attribution_required": true,
+    "checked_on": "2026-12-11"
+  },
+  {
+    "asset_id": "OT_T04",
+    "file": "media/otter/ot_t04.jpg",
+    "kind": "image",
+    "label": "宇宙から見た対馬海峡（NASA）",
+    "used_in": [
+      "C05_L07"
+    ],
+    "commons_title": "File:The Korea Strait separates Busan, Korea, and Fukuoka, Japan (iss072e436132).jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File%3AThe_Korea_Strait_separates_Busan%2C_Korea%2C_and_Fukuoka%2C_Japan_%28iss072e436132%29.jpg",
+    "artist": "NASA Johnson Space Center",
+    "credit": "This image or video was catalogued by Lyndon B. Johnson Space Center of the United States National Aeronautics and Space Administration (NASA) under Photo ID: i",
+    "license": "Public domain",
+    "license_url": "",
+    "commercial_use": true,
+    "modification": "縮小・トリミング・色調整（動画は24秒以内に切り出し、音声削除）",
+    "attribution_required": false,
+    "checked_on": "2026-12-11"
+  },
+  {
+    "asset_id": "OT_U01",
+    "file": "media/otter/ot_u01.jpg",
+    "kind": "image",
+    "label": "宇和海",
+    "used_in": [
+      "C04_L01"
+    ],
+    "commons_title": "File:宇和海 - panoramio.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File%3A%E5%AE%87%E5%92%8C%E6%B5%B7_-_panoramio.jpg",
+    "artist": "Yobito KAYANUMA",
+    "credit": "https://web.archive.org/web/20161017092241/http://www.panoramio.com/photo/47115266",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "commercial_use": true,
+    "modification": "縮小・トリミング・色調整（動画は24秒以内に切り出し、音声削除）",
+    "attribution_required": true,
+    "checked_on": "2026-12-11"
+  },
+  {
+    "asset_id": "OT_R01",
+    "file": "media/otter/ot_r01.jpg",
+    "kind": "image",
+    "label": "瀬戸内海",
+    "used_in": [
+      "C04_L03"
+    ],
+    "commons_title": "File:Seto Inland Sea (6453260509).jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File%3ASeto_Inland_Sea_%286453260509%29.jpg",
+    "artist": "Maarten Heerlien from Voorschoten, The Netherlands",
+    "credit": "Seto Inland Sea",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "commercial_use": true,
+    "modification": "縮小・トリミング・色調整（動画は24秒以内に切り出し、音声削除）",
+    "attribution_required": true,
+    "checked_on": "2026-12-11"
+  },
+  {
+    "asset_id": "OT_R02",
+    "file": "media/otter/ot_r02.jpg",
+    "kind": "image",
+    "label": "高知県須崎市",
+    "used_in": [
+      "C03_L01"
+    ],
+    "commons_title": "File:Susaki city view.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File%3ASusaki_city_view.jpg",
+    "artist": "Reggaeman",
+    "credit": "Own work",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "commercial_use": true,
+    "modification": "縮小・トリミング・色調整（動画は24秒以内に切り出し、音声削除）",
+    "attribution_required": true,
+    "checked_on": "2026-12-11"
+  },
+  {
+    "asset_id": "OT_R04",
+    "file": "media/otter/ot_r04.jpg",
+    "kind": "image",
+    "label": "高知県・仁淀川",
+    "used_in": [
+      "C07_K02"
+    ],
+    "commons_title": "File:Niyodo river 02.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File%3ANiyodo_river_02.jpg",
+    "artist": "Reggaeman",
+    "credit": "Own work",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "commercial_use": true,
+    "modification": "縮小・トリミング・色調整（動画は24秒以内に切り出し、音声削除）",
+    "attribution_required": true,
+    "checked_on": "2026-12-11"
+  },
+  {
+    "asset_id": "OT_H01",
+    "file": "media/otter/ot_h01.jpg",
+    "kind": "image",
+    "label": "川原慶賀が描いたカワウソ（江戸時代）",
+    "used_in": [
+      "C02_L04"
+    ],
+    "commons_title": "File:Naturalis Biodiversity Center - RMNH.ART.100 - Lutra lutra whiteleyi - Kawahara Keiga - 1823 - 1829 - Siebold Collection - pencil drawing - water colour.jpeg",
+    "page_url": "https://commons.wikimedia.org/wiki/File%3ANaturalis_Biodiversity_Center_-_RMNH.ART.100_-_Lutra_lutra_whiteleyi_-_Kawahara_Keiga_-_1823_-_1829_-_Siebold_Collection_-_pencil_drawing_-_water_colour.jpeg",
+    "artist": "Kawahara Keiga",
+    "credit": "Naturalis Biodiversity Center",
+    "license": "Public domain",
+    "license_url": "",
+    "commercial_use": true,
+    "modification": "縮小・トリミング・色調整（動画は24秒以内に切り出し、音声削除）",
+    "attribution_required": false,
+    "checked_on": "2026-12-11"
+  },
+  {
+    "asset_id": "OT_H02",
+    "file": "media/otter/ot_h02.jpg",
+    "kind": "image",
+    "label": "石崎融思が描いたカワウソ（江戸時代）",
+    "used_in": [
+      "C06_L03"
+    ],
+    "commons_title": "File:Naturalis Biodiversity Center - RMNH.ART.101 - Lutra lutra whiteleyi - Yūshi Ishizaki - Cock Blomhoff Collection - pencil drawing - water colour.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File%3ANaturalis_Biodiversity_Center_-_RMNH.ART.101_-_Lutra_lutra_whiteleyi_-_Y%C5%ABshi_Ishizaki_-_Cock_Blomhoff_Collection_-_pencil_drawing_-_water_colour.jpg",
+    "artist": "Ishizaki Yūshi",
+    "credit": "Naturalis Biodiversity Center",
+    "license": "Public domain",
+    "license_url": "",
+    "commercial_use": true,
+    "modification": "縮小・トリミング・色調整（動画は24秒以内に切り出し、音声削除）",
+    "attribution_required": false,
+    "checked_on": "2026-12-11"
+  },
+  {
+    "asset_id": "OT_M01",
+    "file": "media/otter/ot_m01.jpg",
+    "kind": "image",
+    "label": "ニホンカワウソの骨格標本（国立科学博物館）",
+    "used_in": [
+      "C06_L01"
+    ],
+    "commons_title": "File:Lutra nippon (skeleton)- National Museum of Nature and Science, Tokyo - DSC07135.JPG",
+    "page_url": "https://commons.wikimedia.org/wiki/File%3ALutra_nippon_%28skeleton%29-_National_Museum_of_Nature_and_Science%2C_Tokyo_-_DSC07135.JPG",
+    "artist": "Daderot",
+    "credit": "Own work",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "commercial_use": true,
+    "modification": "縮小・トリミング・色調整（動画は24秒以内に切り出し、音声削除）",
+    "attribution_required": false,
+    "checked_on": "2026-12-11"
+  },
+  {
+    "asset_id": "OT_M02",
+    "file": "media/otter/ot_m02.jpg",
+    "kind": "image",
+    "label": "ニホンカワウソの骨格標本",
+    "used_in": [
+      "C07_K06"
+    ],
+    "commons_title": "File:Japanese River Otter Skelton.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File%3AJapanese_River_Otter_Skelton.jpg",
+    "artist": "Momotarou2012",
+    "credit": "Own work",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "commercial_use": true,
+    "modification": "縮小・トリミング・色調整（動画は24秒以内に切り出し、音声削除）",
+    "attribution_required": true,
+    "checked_on": "2026-12-11"
+  },
+  {
+    "asset_id": "OT_M03",
+    "file": "media/otter/ot_m03.jpg",
+    "kind": "image",
+    "label": "ニホンカワウソ（標本）",
+    "used_in": [
+      "C06_L04"
+    ],
+    "commons_title": "File:Lutra nippon.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File%3ALutra_nippon.jpg",
+    "artist": "KKPCW",
+    "credit": "Own work",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "commercial_use": true,
+    "modification": "縮小・トリミング・色調整（動画は24秒以内に切り出し、音声削除）",
+    "attribution_required": true,
+    "checked_on": "2026-12-11"
+  },
+  {
+    "asset_id": "OT_D01",
+    "kind": "data",
+    "label": "地図データ（国境・都道府県）",
+    "used_in": [
+      "C01_L01",
+      "C01_L04",
+      "C02_L02",
+      "C05_L06",
+      "C06_L02b"
+    ],
+    "source": "Natural Earth 1:10m Cultural Vectors",
+    "page_url": "https://www.naturalearthdata.com/",
+    "license": "Public domain",
+    "commercial_use": true,
+    "attribution_required": false,
+    "checked_on": "2026-12-11"
+  },
+  {
+    "asset_id": "OT_A01",
+    "kind": "audio",
+    "label": "BGM・環境音・効果音（本作用に自作）",
+    "used_in": [
+      "ALL"
+    ],
+    "source": "projects/otter/scripts/gen_audio_beds.py で生成",
+    "license": "自作（権利者：制作者）",
+    "commercial_use": true,
+    "attribution_required": false,
+    "checked_on": "2026-12-11"
+  },
+  {
+    "asset_id": "OT_N01",
+    "kind": "audio",
+    "label": "ナレーション",
+    "used_in": [
+      "ALL"
+    ],
+    "source": "VOICEVOX 青山龍星（ノーマル）",
+    "page_url": "https://voicevox.hiroshiba.jp/",
+    "license": "VOICEVOX利用規約・青山龍星の利用規約（商用可、クレジット表記「VOICEVOX:青山龍星」）",
+    "commercial_use": true,
+    "attribution_required": true,
+    "checked_on": "2026-12-11"
+  }
+]

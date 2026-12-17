@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <!-- C01_04: 冒頭ロードマップ「この謎を解く2つのカギ」（レイヤー分離：key-card-1 / key-card-2） -->
+  <rect width="1280" height="720" fill="#FAF6EE" />
+  <rect x="24" y="24" width="1232" height="672" rx="24" fill="none" stroke="#2B2B2B" stroke-width="2.5" stroke-opacity="0.14" />
+
+  <!-- 上部見出し -->
+  <text x="640" y="106" text-anchor="middle" font-family="'Noto Sans JP', 'Yu Gothic UI', sans-serif" font-size="38" font-weight="900" fill="#2B2B2B">この謎を解く「2つのカギ」</text>
+
+  <!-- 左カード：カギ① 体の中の仕組み（深緑＋琥珀） -->
+  <g id="key-card-1" transform="translate(88, 166)">
+    <rect x="0" y="0" width="520" height="460" rx="26" fill="#FFFFFF" stroke="#1E5631" stroke-width="5" />
+    <!-- 番号帯 -->
+    <path d="M 0 26 A 26 26 0 0 1 26 0 L 494 0 A 26 26 0 0 1 520 26 L 520 76 L 0 76 Z" fill="#1E5631" />
+    <text x="260" y="49" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="24" font-weight="800" fill="#FAF6EE" letter-spacing="2">KEY 01｜前半（CH02〜06）</text>
+
+    <!-- アイコン：葉＋微生物の共同工場 -->
+    <g transform="translate(260, 206)">
+      <circle cx="0" cy="0" r="82" fill="#1E5631" fill-opacity="0.10" />
+      <!-- 葉シルエット -->
+      <path d="M -52 12 C -52 -32, -8 -54, 24 -46 C 18 -10, -4 26, -52 12 Z" fill="#1E5631" />
+      <!-- 統一微生物ミニアイコン -->
+      <rect x="-8" y="-8" width="76" height="44" rx="22" fill="#E39A3B" stroke="#2B2B2B" stroke-width="4" />
+      <circle cx="14" cy="44" r="18" fill="#E39A3B" stroke="#2B2B2B" stroke-width="4" />
+    </g>
+
+    <text x="260" y="346" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="24" font-weight="700" fill="#1E5631">植物から筋肉を作る</text>
+    <text x="260" y="400" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="38" font-weight="900" fill="#2B2B2B">「体の中の仕組み」</text>
+  </g>
+
+  <!-- 右カード：カギ② エネルギーの限界（寒色グレー） -->
+  <g id="key-card-2" transform="translate(672, 166)">
+    <rect x="0" y="0" width="520" height="460" rx="26" fill="#FFFFFF" stroke="#5B7A99" stroke-width="5" />
+    <!-- 番号帯 -->
+    <path d="M 0 26 A 26 26 0 0 1 26 0 L 494 0 A 26 26 0 0 1 520 26 L 520 76 L 0 76 Z" fill="#5B7A99" />
+    <text x="260" y="49" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="24" font-weight="800" fill="#FAF6EE" letter-spacing="2">KEY 02｜後半（CH07〜09）</text>
+
+    <!-- アイコン：3段エネルギーピラミッド -->
+    <g transform="translate(260, 206)">
+      <circle cx="0" cy="0" r="82" fill="#5B7A99" fill-opacity="0.12" />
+      <!-- 下段（植物：深緑） -->
+      <polygon points="-64,46 64,46 46,12 -46,12" fill="#1E5631" />
+      <!-- 中段（草食：琥珀） -->
+      <polygon points="-42,6 42,6 24,-24 -24,-24" fill="#E39A3B" />
+      <!-- 上段（肉食：寒色グレー） -->
+      <polygon points="-20,-30 20,-30 0,-60" fill="#5B7A99" />
+    </g>
+
+    <text x="260" y="346" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="24" font-weight="700" fill="#5B7A99">巨大な体を支える</text>
+    <text x="260" y="400" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="38" font-weight="900" fill="#2B2B2B">「エネルギーの限界」</text>
+  </g>
+</svg>

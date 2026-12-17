@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <!-- C04_02: ゾウの「量の戦略（1日75〜150kg・消化率約4割）」vs「巨体の維持費と利点」 -->
+  <rect width="1280" height="720" fill="#FAF6EE" />
+  <rect x="24" y="24" width="1232" height="672" rx="24" fill="none" stroke="#2B2B2B" stroke-width="2.5" stroke-opacity="0.14" />
+
+  <text x="640" y="84" text-anchor="middle" font-family="'Noto Sans JP', 'Yu Gothic UI', sans-serif" font-size="34" font-weight="900" fill="#2B2B2B">巨大なゾウの戦略：「圧倒的な量」と「体の利点」</text>
+
+  <!-- 左カード：量の戦略 -->
+  <g id="elephant-volume" transform="translate(64, 134)">
+    <rect x="0" y="0" width="548" height="500" rx="24" fill="#FFFFFF" stroke="#E39A3B" stroke-width="5" />
+    <path d="M 0 24 A 24 24 0 0 1 24 0 L 524 0 A 24 24 0 0 1 548 24 L 548 74 L 0 74 Z" fill="#E39A3B" />
+    <text x="274" y="48" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="24" font-weight="800" fill="#FAF6EE">① 効率より「圧倒的な量」で補う</text>
+
+    <text x="42" y="138" font-family="'Noto Sans JP', sans-serif" font-size="22" font-weight="700" fill="#2B2B2B">1日の植物摂食量（野生ゾウ）</text>
+    <text x="42" y="208" font-family="'Noto Sans JP', sans-serif" font-size="56" font-weight="900" fill="#1E5631">75〜150 <tspan font-size="32">kg / 日</tspan></text>
+    <text x="42" y="242" font-family="'Noto Sans JP', sans-serif" font-size="16" fill="#7A7A7A">※種類・体格・環境により変動（大型雄で300kgの例も）</text>
+
+    <line x1="42" y1="278" x2="506" y2="278" stroke="#2B2B2B" stroke-opacity="0.14" stroke-width="2" />
+
+    <text x="42" y="330" font-family="'Noto Sans JP', sans-serif" font-size="22" font-weight="700" fill="#2B2B2B">乾物消化率の目安</text>
+    <text x="42" y="392" font-family="'Noto Sans JP', sans-serif" font-size="46" font-weight="900" fill="#E39A3B">約 4割 <tspan font-size="22" fill="#2B2B2B">（乾物 30〜45%）</tspan></text>
+    <rect x="42" y="420" width="464" height="28" rx="14" fill="#2B2B2B" fill-opacity="0.10" />
+    <rect x="42" y="420" width="186" height="28" rx="14" fill="#E39A3B" />
+  </g>
+
+  <!-- 右カード：維持費 vs 体重あたりの消費エネルギー -->
+  <g id="elephant-cost-benefit" transform="translate(668, 134)">
+    <rect x="0" y="0" width="548" height="500" rx="24" fill="#FFFFFF" stroke="#1E5631" stroke-width="5" />
+    <path d="M 0 24 A 24 24 0 0 1 24 0 L 524 0 A 24 24 0 0 1 548 24 L 548 74 L 0 74 Z" fill="#1E5631" />
+    <text x="274" y="48" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="24" font-weight="800" fill="#FAF6EE">② 巨体の維持費とエネルギー特性</text>
+
+    <!-- 維持費 -->
+    <rect x="36" y="108" width="476" height="156" rx="18" fill="#5B7A99" fill-opacity="0.10" stroke="#5B7A99" stroke-width="3" />
+    <text x="60" y="148" font-family="'Noto Sans JP', sans-serif" font-size="22" font-weight="800" fill="#5B7A99">大きな維持費（不利な点）</text>
+    <text x="60" y="188" font-family="'Noto Sans JP', sans-serif" font-size="19" fill="#2B2B2B">・必要な食料の総量が膨大になる</text>
+    <text x="60" y="224" font-family="'Noto Sans JP', sans-serif" font-size="19" fill="#2B2B2B">・大量の水や、移動できる広い土地が不可欠</text>
+
+    <!-- 利点 -->
+    <rect x="36" y="294" width="476" height="172" rx="18" fill="#1E5631" fill-opacity="0.10" stroke="#1E5631" stroke-width="3" />
+    <text x="60" y="334" font-family="'Noto Sans JP', sans-serif" font-size="22" font-weight="800" fill="#1E5631">体格による助け（有利な点）</text>
+    <text x="60" y="376" font-family="'Noto Sans JP', sans-serif" font-size="19" font-weight="700" fill="#2B2B2B">・体重1kgあたりのエネルギー必要量が低め</text>
+    <text x="60" y="414" font-family="'Noto Sans JP', sans-serif" font-size="19" fill="#2B2B2B">・豊富だが質の低い植物でも体を維持しやすい</text>
+  </g>
+</svg>

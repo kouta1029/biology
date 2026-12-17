@@ -1,0 +1,100 @@
+================================================================================
+YouTube 公開用メタデータ（第9作：09_ocean_apex_tier）
+※山かっこ（不等号記号）完全不使用・そのままYouTube Studioへコピペ可能
+================================================================================
+
+【本編タイトル案（推奨・1本目：サムネと重複しない好奇心ギャップ特化）】
+海の最強捕食者Tier表｜咬合力1.6tワニもホホジロザメも「A止まり」──全海域を制す単独Sの正体【生態アーカイブ】
+
+【本編タイトル案（A/Bテスト用・2本目）】
+なぜホホジロザメは「S」になれないのか？海の頂点捕食者9種＋史上最大レイドボス 最強Tier表【生態アーカイブ】
+
+【サムネイルA/Bテスト（YouTube「テストと比較」3案）】
+- 案1（主案・チャンネル統一横並び）：ocean-apex-tier-thumb-horizontal-s.png（なぜホホジロザメはAなのか / F→D→C→B→A→S？）
+- 案2（二分割VS対比型）：ocean-apex-tier-thumb-vs.png（ホホジロザメA vs シャチ単独S）
+- 案3（レイドボス特化型）：ocean-apex-tier-thumb-raid.png（史上最大150トン 海の絶対要塞）
+
+================================================================================
+【本編 概要欄（そのままコピペ用・山かっこ不使用）】
+================================================================================
+「海の最強＝ホホジロザメ」──その常識、最新の海洋生態データで厳密に採点すると覆ります。
+
+地球表面の7割を占める海洋捕食者サーバーを、生物固有スペック4軸（狩猟戦術・身体スペック・遊泳機動・知能連携／各100点）とサーバー外因ペナルティ（-1段）で完全格付け！
+咬合力1.6トン超のイリエワニも、冷たい海で高速奇襲を仕掛けるホホジロザメも、素点はS級でありながら決定的な弱点で「Aランク止まり」。
+全海域を制覇し、ただ1種だけ「単独Sランク」に君臨する知能特化の王者と、捕食者格付けの枠外に潜む体長30m・150トン超のランク外レイドボスを実映像とともに徹底解説します。
+
+※進化はポイントを自分で振るのではなく、環境に適応して生き残った形質が結果的に残ったビルドです。
+※シャチがサメを襲う際の「擬死状態」利用の機序については、現在も検証が進められている研究上の仮説として扱っています。
+
+▼ 目次（チャプター）
+00:00 導入・4軸評価ルール（なぜホホジロザメはSではないのか？）
+00:47 [F / D] アオウミガメ（海草食転向）＆ ミノカサゴ（毒棘と大西洋侵略）
+01:55 [C] ウツボ（第二の顎・咽頭顎）＆ 対戦① ＋ オットセイ・アシカ類
+03:07 [B] オニカマス（魚雷級加速）＆ メジロザメ類（電気感覚・淡水適応）
+04:03 中間Tier表＆パッチノート（残る3種は全員「素点S級」）
+04:23 [A] イリエワニ（実測16,400N咬合力・変温動物の壁）
+05:22 [A] ホホジロザメ（部分内温性）＆ A級頂上対決②（ワニ vs サメ）
+06:22 [単独S] 海の絶対王者シャチ（文化伝承・ウェーブウォッシング）＆ 頂上決戦③
+07:36 [別枠] ランク外レイドボス：シロナガスクジラ（30m・150トン超）
+08:16 最終Tier表（全9種＋RAID）＆ 次回予告（猛禽類サーバー）
+
+▼ 採点ルール
+・生物固有スペック4軸（狩猟戦術・身体スペック・遊泳機動・知能連携）各100点の単純平均（S=85.0以上 / A=75.0〜84.9 / B=65.0〜74.9 / C=55.0〜64.9 / D=40.0〜54.9 / F=39.9以下）
+・4軸とは別のサーバー構造ボトルネック（捕食戦線離脱・上位からの被食圧・変温による冷水不可・対群れ相性負け）のみ最終ランクを1段降格
+
+▼ 主な参考文献・一次資料
+・Bjorndal, K. A. (1997). Foraging ecology and nutrition of sea turtles. In The Biology of Sea Turtles.
+・Albins, M. A., & Hixon, M. A. (2008). Invasive Indo-Pacific lionfish Pterois volitans reduce recruitment of Atlantic coral-reef fishes. Marine Ecology Progress Series, 367, 233-238.
+・Mehta, R. S., & Wainwright, P. C. (2007). Raptorial jaws in the throat help moray eels swallow large prey. Nature, 449, 79-82.
+・Erickson, G. M., et al. (2012). Insights into the Ecology and Evolutionary Success of Crocodilians Revealed through Bite-Force and Tooth-Pressure Experimentation. PLOS ONE, 7(3), e31781.
+・Goldman, K. J. (1997). Regulation of body temperature in the white shark, Carcharodon carcharias. Journal of Comparative Physiology B, 167, 423-429.
+・Towner, A. V., et al. (2022). Fear at the top: killer whale predation drives white shark absence at South Africa's largest aggregation site. African Journal of Marine Science, 44(2), 139-152.
+・Pitman, R. L., & Durban, J. W. (2012). Cooperative hunting behavior, prey selectivity and prey handling by pack ice killer whales (Orcinus orca), type B, in Antarctic Peninsula waters. Marine Mammal Science, 28(1), 16-36.
+・Totterdell, J. A., et al. (2022). The first three records of killer whales (Orcinus orca) killing and eating blue whales (Balaenoptera musculus). Marine Mammal Science, 38(3), 1286-1301.
+
+▼ 映像・画像素材クレジット（Wikimedia Commons / 商用利用可・改変あり：トリミング・色調補正・無音化・UI重畳）
+・アオウミガメ (1): File:Green sea turtles (Chelonia mydas) in Hawaii.webm / Author: Piyush Kumar / CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) / https://commons.wikimedia.org/wiki/File:Green_sea_turtles_(Chelonia_mydas)_in_Hawaii.webm
+・アオウミガメ (2): File:Aerial view of a green sea turtle (Chelonia mydas) returning to the ocean after laying eggs at Lady Musgrave Island, Queensland, Australia.webm / Author: Adam Fish / CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) / https://commons.wikimedia.org/wiki/File:Aerial_view_of_a_green_sea_turtle_(Chelonia_mydas)_returning_to_the_ocean_after_laying_eggs_at_Lady_Musgrave_Island,_Queensland,_Australia.webm
+・ミノカサゴ (1-2): File:Red lionfish (Pterois volitans) - Gijon Aquarium - 2015-02-07.webm / Author: Vassia Atanassova - Spiritia / CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) / https://commons.wikimedia.org/wiki/File:Red_lionfish_(Pterois_volitans)_-_Gijon_Aquarium_-_2015-02-07.webm
+・ウツボ (1): File:Leopard moray eel (Enchelycore pardalis).webm / Author: Christopher, Tania and Isabelle Luna / CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) / https://commons.wikimedia.org/wiki/File:Leopard_moray_eel_(Enchelycore_pardalis).webm
+・ウツボ (2): File:Gymnothorax isingteena - spotted moray eel - aug 29 2016.webm / Author: Nesnad / CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) / https://commons.wikimedia.org/wiki/File:Gymnothorax_isingteena_-_spotted_moray_eel_-_aug_29_2016.webm
+・オットセイ・アシカ類 (1-2): File:Fur Seal Pup Following Mom.webm / Author: Katja Schulz / CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) / https://commons.wikimedia.org/wiki/File:Fur_Seal_Pup_Following_Mom.webm
+・オニカマス (1): File:Barracuda (Sphyraena barracuda) im Roten Meer, Ägypten DSCF2870.webm / Author: Kora27 / CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) / https://commons.wikimedia.org/wiki/File:Barracuda_(Sphyraena_barracuda)_im_Roten_Meer,_%C3%84gypten_DSCF2870.webm
+・オニカマス (2): File:Barracuda, Барракуда (Sphyraena barracuda) Great barracuda. DSCF3007.webm / Author: Kora27 / CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) / https://commons.wikimedia.org/wiki/File:Barracuda,_%D0%91%D0%B0%D1%80%D1%80%D0%B0%D0%BA%D1%83%D0%B4%D0%B0_(Sphyraena_barracuda)_Great_barracuda._DSCF3007.webm
+・メジロザメ類 (1): File:Grey reef shark (Carcharhinus amblyrhynchos) near Sipadan.webm / Author: EMMA TOLMIE / CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) / https://commons.wikimedia.org/wiki/File:Grey_reef_shark_(Carcharhinus_amblyrhynchos)_near_Sipadan.webm
+・メジロザメ類 (2): File:A female Carcharhinus leucas at the Shark Reef Marine Reserve, Fiji - pone.0016597.s005.ogv / Author: Brunnschweiler J, Baensch H / CC BY 2.5 (https://creativecommons.org/licenses/by/2.5) / https://commons.wikimedia.org/wiki/File:A_female_Carcharhinus_leucas_at_the_Shark_Reef_Marine_Reserve,_Fiji_-_pone.0016597.s005.ogv
+・イリエワニ (1): File:Feeding a saltwater crocodile (Crocodylus porosus).webm / Author: Fernanda / CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) / https://commons.wikimedia.org/wiki/File:Feeding_a_saltwater_crocodile_(Crocodylus_porosus).webm
+・イリエワニ (2): File:Jumping crocodile adelaide river australia.ogv / Author: Mutante / CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) / https://commons.wikimedia.org/wiki/File:Jumping_crocodile_adelaide_river_australia.ogv
+・ホホジロザメ (1-2): File:Great white shark as seen from a cage.webm / Author: Gremly Media / CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) / https://commons.wikimedia.org/wiki/File:Great_white_shark_as_seen_from_a_cage.webm
+・シャチ (1-2): File:Killer whales swimming in the wild.webm / Author: Fair Projects / CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) / https://commons.wikimedia.org/wiki/File:Killer_whales_swimming_in_the_wild.webm
+・シロナガスクジラ (1-2): File:Antarctic Blue Whales.webm / Author: Blagoj Klincharski / CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) / https://commons.wikimedia.org/wiki/File:Antarctic_Blue_Whales.webm
+
+▼ ナレーション・音響
+・音声：VOICEVOX（青山龍星）
+・BGM・効果音：オリジナル生成（5段階ダイナミックRPG調BGM・UI効果音）
+
+#海洋生物 #ホホジロザメ #シャチ
+
+================================================================================
+【タグ（カンマ区切り・YouTube Studioのタグ欄用）】
+================================================================================
+海洋生物,海の最強生物,Tier表,ティア表,ホホジロザメ,シャチ,イリエワニ,シロナガスクジラ,ウツボ,ミノカサゴ,バラクーダ,生態アーカイブ,動物解説,進化生物学,生き物解説
+
+================================================================================
+【固定コメント案】
+================================================================================
+あなたが「海で最強」だと思う捕食者はどれですか？
+「イリエワニの咬合力最強説」「やっぱりホホジロザメが好き」「シロナガスクジラ規格外すぎる」など、ぜひコメント欄で教えてください！
+次回は空の頂点『猛禽類サーバー 最強Tier表』を予定しています。取り上げてほしい鳥がいればぜひリクエストを！
+
+================================================================================
+【縦型Shorts用 タイトル・概要欄】
+================================================================================
+タイトル：なぜ海の最強ホホジロザメは「S」ではなく「Aランク」止まりなのか？ #Shorts #海洋生物 #シャチ
+概要欄：
+全長6m・部分内温性を備えた海の暗殺者ホホジロザメが、なぜ最強Sランクになれないのか？
+南アフリカで記録されたシャチの組織戦術と、海洋捕食者全9種＋地球史上最大レイドボスの完全Tier表は、関連動画（本編）からご覧ください！
+音声：VOICEVOX（青山龍星）
+映像素材（改変あり：トリミング・色調補正・無音化・UI重畳）：
+・ホホジロザメ：File:Great white shark as seen from a cage.webm / Author: Gremly Media / CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) / https://commons.wikimedia.org/wiki/File:Great_white_shark_as_seen_from_a_cage.webm
+・シャチ：File:Killer whales swimming in the wild.webm / Author: Fair Projects / CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) / https://commons.wikimedia.org/wiki/File:Killer_whales_swimming_in_the_wild.webm

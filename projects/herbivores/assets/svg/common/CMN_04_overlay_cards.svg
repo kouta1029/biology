@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 460" width="1100" height="460">
+  <!-- CMN_04: 実写オーバーレイ用 半透明カード3サイズ（明度ショック防止） -->
+  <defs>
+    <filter id="ov-shadow" x="-5%" y="-10%" width="110%" height="125%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000000" flood-opacity="0.24" />
+    </filter>
+  </defs>
+
+  <!-- ① 小：数字強調カード（例：約 6,000 kg） -->
+  <g id="overlay-number-card" transform="translate(30, 30)" filter="url(#ov-shadow)">
+    <rect x="0" y="0" width="340" height="130" rx="16" fill="#FAF6EE" fill-opacity="0.90" stroke="#2B2B2B" stroke-width="2" stroke-opacity="0.14" />
+    <rect x="0" y="18" width="8" height="94" rx="4" fill="#1E5631" />
+    <text x="28" y="46" font-family="'Noto Sans JP', 'Yu Gothic UI', sans-serif" font-size="18" font-weight="700" fill="#1E5631">アフリカゾウ（雄）</text>
+    <text x="28" y="102" font-family="'Noto Sans JP', 'Yu Gothic UI', sans-serif" font-size="46" font-weight="800" fill="#2B2B2B">約 6,000 <tspan font-size="26" font-weight="700">kg</tspan></text>
+  </g>
+
+  <!-- ② 中：問い・重要フレーズカード -->
+  <g id="overlay-question-card" transform="translate(410, 30)" filter="url(#ov-shadow)">
+    <rect x="0" y="0" width="650" height="130" rx="18" fill="#FAF6EE" fill-opacity="0.92" stroke="#2B2B2B" stroke-width="2" stroke-opacity="0.14" />
+    <text x="325" y="54" text-anchor="middle" font-family="'Noto Sans JP', 'Yu Gothic UI', sans-serif" font-size="16" font-weight="700" fill="#E39A3B" letter-spacing="2">QUESTION</text>
+    <text x="325" y="96" text-anchor="middle" font-family="'Noto Sans JP', 'Yu Gothic UI', sans-serif" font-size="26" font-weight="800" fill="#2B2B2B">なぜ植物だけで何トンもの筋肉を作れるのか？</text>
+  </g>
+
+  <!-- ③ 細長：科学注釈・条件テロップカード（ナレーションの留保を画面へ逃がす用） -->
+  <g id="overlay-note-card" transform="translate(30, 220)" filter="url(#ov-shadow)">
+    <rect x="0" y="0" width="760" height="64" rx="12" fill="#FAF6EE" fill-opacity="0.88" stroke="#7A7A7A" stroke-width="2" stroke-dasharray="8 6" />
+    <text x="24" y="40" font-family="'Noto Sans JP', 'Yu Gothic UI', sans-serif" font-size="20" font-weight="600" fill="#2B2B2B">※ 野生ゾウの摂食量：約75〜150kg/日（種類・体格・環境により変動）</text>
+  </g>
+
+  <!-- ④ 動物タグ（画面隅用ミニタグ：草食／肉食） -->
+  <g id="overlay-tag-herbivore" transform="translate(30, 330)" filter="url(#ov-shadow)">
+    <rect x="0" y="0" width="210" height="52" rx="26" fill="#1E5631" fill-opacity="0.92" />
+    <text x="105" y="34" text-anchor="middle" font-family="'Noto Sans JP', 'Yu Gothic UI', sans-serif" font-size="22" font-weight="700" fill="#FAF6EE">植物食</text>
+  </g>
+
+  <g id="overlay-tag-carnivore" transform="translate(270, 330)" filter="url(#ov-shadow)">
+    <rect x="0" y="0" width="210" height="52" rx="26" fill="#5B7A99" fill-opacity="0.92" />
+    <text x="105" y="34" text-anchor="middle" font-family="'Noto Sans JP', 'Yu Gothic UI', sans-serif" font-size="22" font-weight="700" fill="#FAF6EE">肉食</text>
+  </g>
+</svg>

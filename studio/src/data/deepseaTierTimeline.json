@@ -1,0 +1,777 @@
+{
+  "project": "deepsea_tier_full",
+  "fps": 30,
+  "total_sec": 786.531,
+  "total_frames": 23596,
+  "chapters": {
+    "C01": {
+      "start_frame": 8,
+      "end_frame": 1053
+    },
+    "C02": {
+      "start_frame": 1091,
+      "end_frame": 3522
+    },
+    "C03": {
+      "start_frame": 3559,
+      "end_frame": 5943
+    },
+    "C04": {
+      "start_frame": 5980,
+      "end_frame": 8458
+    },
+    "C05": {
+      "start_frame": 8496,
+      "end_frame": 10527
+    },
+    "C06": {
+      "start_frame": 10565,
+      "end_frame": 12793
+    },
+    "C07": {
+      "start_frame": 12831,
+      "end_frame": 16042
+    },
+    "C08": {
+      "start_frame": 16079,
+      "end_frame": 19776
+    },
+    "C09": {
+      "start_frame": 19836,
+      "end_frame": 22560
+    },
+    "C10": {
+      "start_frame": 22598,
+      "end_frame": 23560
+    }
+  },
+  "bgm_mute_windows": [
+    {
+      "start_frame": 232,
+      "end_frame": 255,
+      "reason": "turning_point_before_C01_L02"
+    },
+    {
+      "start_frame": 2084,
+      "end_frame": 2107,
+      "reason": "turning_point_before_C02_L04"
+    },
+    {
+      "start_frame": 2871,
+      "end_frame": 2893,
+      "reason": "turning_point_before_C02_L06"
+    },
+    {
+      "start_frame": 4347,
+      "end_frame": 4370,
+      "reason": "turning_point_before_C03_L03"
+    },
+    {
+      "start_frame": 5453,
+      "end_frame": 5476,
+      "reason": "turning_point_before_C03_L06"
+    },
+    {
+      "start_frame": 7235,
+      "end_frame": 7257,
+      "reason": "turning_point_before_C04_L04"
+    },
+    {
+      "start_frame": 7644,
+      "end_frame": 7668,
+      "reason": "turning_point_before_C04_L05"
+    },
+    {
+      "start_frame": 8769,
+      "end_frame": 8784,
+      "reason": "turning_point_before_C05_L02"
+    },
+    {
+      "start_frame": 9492,
+      "end_frame": 9514,
+      "reason": "turning_point_before_C05_L04"
+    },
+    {
+      "start_frame": 11231,
+      "end_frame": 11255,
+      "reason": "turning_point_before_C06_L03"
+    },
+    {
+      "start_frame": 11973,
+      "end_frame": 11994,
+      "reason": "turning_point_before_C06_L05"
+    },
+    {
+      "start_frame": 12411,
+      "end_frame": 12434,
+      "reason": "turning_point_before_C06_L06"
+    },
+    {
+      "start_frame": 14393,
+      "end_frame": 14416,
+      "reason": "turning_point_before_C07_L05"
+    },
+    {
+      "start_frame": 15173,
+      "end_frame": 15195,
+      "reason": "turning_point_before_C07_L07"
+    },
+    {
+      "start_frame": 17075,
+      "end_frame": 17096,
+      "reason": "turning_point_before_C08_L04"
+    },
+    {
+      "start_frame": 17845,
+      "end_frame": 17905,
+      "reason": "climax_bumper_before_C08_L05B"
+    },
+    {
+      "start_frame": 18240,
+      "end_frame": 18264,
+      "reason": "turning_point_before_C08_L06"
+    },
+    {
+      "start_frame": 19327,
+      "end_frame": 19350,
+      "reason": "turning_point_before_C08_L09"
+    },
+    {
+      "start_frame": 19776,
+      "end_frame": 19836,
+      "reason": "climax_bumper_before_C09_L00"
+    },
+    {
+      "start_frame": 20132,
+      "end_frame": 20156,
+      "reason": "turning_point_before_C09_L01"
+    },
+    {
+      "start_frame": 21623,
+      "end_frame": 21646,
+      "reason": "turning_point_before_C09_L05"
+    }
+  ],
+  "lines": [
+    {
+      "id": "C01_L01",
+      "chapter": "C01",
+      "prosody": "HOOK",
+      "start_sec": 0.25,
+      "end_sec": 7.727,
+      "start_frame": 8,
+      "end_frame": 232,
+      "text": "深海サーバーで一番ぶっ壊れな最強ビルドといえば、ダイオウイカやチョウチンアンコウを思い浮かべるかもしれません。"
+    },
+    {
+      "id": "C01_L02",
+      "chapter": "C01",
+      "prosody": "REVEAL",
+      "start_sec": 8.507,
+      "end_sec": 21.478,
+      "start_frame": 255,
+      "end_frame": 644,
+      "text": "ところが今回の環境メタ解析で「Sランク」を単独制覇したのは、牙も毒も持たない数センチの小魚。さらに表層から潜り込んでくるルール違反の侵入者も存在します。"
+    },
+    {
+      "id": "C01_L03",
+      "chapter": "C01",
+      "prosody": "HOOK",
+      "start_sec": 21.858,
+      "end_sec": 35.106,
+      "start_frame": 656,
+      "end_frame": 1053,
+      "text": "今回は「プレイヤーベース・省エネ効率・環境耐性・天敵耐性」の四軸スコアと弱点ペナルティで、深海サーバー九種の生存ビルドを徹底格付けします。"
+    },
+    {
+      "id": "C02_L01",
+      "chapter": "C02",
+      "prosody": "NORMAL",
+      "start_sec": 36.356,
+      "end_sec": 46.927,
+      "start_frame": 1091,
+      "end_frame": 1408,
+      "text": "まずは下位ティアから見ていきましょう。なお前提として、進化はポイントを自分で選んで振るのではなく、環境で結果的に生き残ったビルドの話です。"
+    },
+    {
+      "id": "C02_L02",
+      "chapter": "C02",
+      "prosody": "NORMAL",
+      "start_sec": 47.427,
+      "end_sec": 57.048,
+      "start_frame": 1423,
+      "end_frame": 1711,
+      "text": "最初に登場するのは、見た目のインパクトだけなら伝説級の「デメニギス」。水深六百メートルから八百メートルがスポーン帯です。"
+    },
+    {
+      "id": "C02_L03",
+      "chapter": "C02",
+      "prosody": "NORMAL",
+      "start_sec": 57.548,
+      "end_sec": 69.463,
+      "start_frame": 1726,
+      "end_frame": 2084,
+      "text": "頭の上部が透明なゼリー状のドームになっており、正面の二つの穴は目ではなく鼻の穴。本物の目はドームの中で緑色に光る「管状眼」です。"
+    },
+    {
+      "id": "C02_L04",
+      "chapter": "C02",
+      "prosody": "REVEAL",
+      "start_sec": 70.243,
+      "end_sec": 83.235,
+      "start_frame": 2107,
+      "end_frame": 2497,
+      "text": "二〇〇八年に学術誌コペイアで発表され、翌二〇〇九年に大きな話題となった研究で、デメニギスはこの管状眼を真上から真正面へ回転させて獲物を追うことが判明しました。"
+    },
+    {
+      "id": "C02_L05",
+      "chapter": "C02",
+      "prosody": "NORMAL",
+      "start_sec": 83.735,
+      "end_sec": 95.713,
+      "start_frame": 2512,
+      "end_frame": 2871,
+      "text": "ここでマッチアップ検証。天敵ではなくエサの供給源であるクダクラゲに対し、透明ドームが毒針を防ぐシールドとして機能しているのではないか、という仮説があります。"
+    },
+    {
+      "id": "C02_L06",
+      "chapter": "C02",
+      "prosody": "TENSION",
+      "start_sec": 96.433,
+      "end_sec": 106.545,
+      "start_frame": 2893,
+      "end_frame": 3196,
+      "text": "しかし索敵センサーに全振りした代償は深刻です。泳ぐ力は極めて弱く、深海でひたすらホバリングして待ち続けるしかありません。"
+    },
+    {
+      "id": "C02_L07",
+      "chapter": "C02",
+      "prosody": "NORMAL",
+      "start_sec": 107.045,
+      "end_sec": 117.392,
+      "start_frame": 3211,
+      "end_frame": 3522,
+      "text": "プレイヤーベースも少なく、ニッチすぎる一点特化ビルド。四軸平均は五十二点、最初の配置は「Dランク」です。"
+    },
+    {
+      "id": "C03_L01",
+      "chapter": "C03",
+      "prosody": "REVEAL",
+      "start_sec": 118.642,
+      "end_sec": 132.669,
+      "start_frame": 3559,
+      "end_frame": 3980,
+      "text": "続いて、ネット上で「世界一ブサイクな最弱キャラ」と笑われ、誰もが迷わず「Fランク」へ叩き込むであろうブロブフィッシュ。分類上はニュウドウカジカ属の魚です。"
+    },
+    {
+      "id": "C03_L02",
+      "chapter": "C03",
+      "prosody": "NORMAL",
+      "start_sec": 133.169,
+      "end_sec": 144.891,
+      "start_frame": 3995,
+      "end_frame": 4347,
+      "text": "オーストラリア南東部やタスマニア沖、水深六百メートルから千二百メートルにスポーンします。一見すると戦うことも泳ぐこともできない進化の失敗作に見えます。"
+    },
+    {
+      "id": "C03_L03",
+      "chapter": "C03",
+      "prosody": "REVEAL",
+      "start_sec": 145.671,
+      "end_sec": 159.602,
+      "start_frame": 4370,
+      "end_frame": 4788,
+      "text": "しかし、あのブヨブヨに崩れた顔は本来の姿ではありません。水圧百倍の深海から急に引き揚げられた際に起きる、いわば「ログアウト時の表示バグ」、減圧ダメージの姿なのです。"
+    },
+    {
+      "id": "C03_L04",
+      "chapter": "C03",
+      "prosody": "NORMAL",
+      "start_sec": 160.102,
+      "end_sec": 172.795,
+      "start_frame": 4803,
+      "end_frame": 5184,
+      "text": "水深千メートルの高水圧下では、しっかりした輪郭を持つごく普通のカジカの姿をしています。しかも、高水圧で潰れてしまう浮袋も重い筋肉もすべて捨て去りました。"
+    },
+    {
+      "id": "C03_L05",
+      "chapter": "C03",
+      "prosody": "NORMAL",
+      "start_sec": 173.295,
+      "end_sec": 181.765,
+      "start_frame": 5199,
+      "end_frame": 5453,
+      "text": "海水よりわずかに軽いゼラチン質の体で、ヒレをほとんど動かさず消費電力ほぼゼロで漂い続ける省エネ特化ビルド。"
+    },
+    {
+      "id": "C03_L06",
+      "chapter": "C03",
+      "prosody": "REVEAL",
+      "start_sec": 182.545,
+      "end_sec": 198.086,
+      "start_frame": 5476,
+      "end_frame": 5943,
+      "text": "天敵耐性は低いものの、水圧という最強デバフをそのまま体の支えに変えた逆転設計。四軸平均六十四点、誤解の「Fランク」を撤回し「Cランク」へ昇格させます。"
+    },
+    {
+      "id": "C04_L01",
+      "chapter": "C04",
+      "prosody": "NORMAL",
+      "start_sec": 199.336,
+      "end_sec": 213.757,
+      "start_frame": 5980,
+      "end_frame": 6413,
+      "text": "続いてインド洋の水深二千四百メートルから二千九百メートル。三百度を超える熱水が噴き出す煙突の周辺に暮らす、地球唯一の金属装甲ビルド「スケーリーフット」です。"
+    },
+    {
+      "id": "C04_L02",
+      "chapter": "C04",
+      "prosody": "NORMAL",
+      "start_sec": 214.257,
+      "end_sec": 229.415,
+      "start_frame": 6428,
+      "end_frame": 6882,
+      "text": "殻の外層と足を覆うウロコに硫化鉄という金属鉱物をまとい、深海ガニのハサミすら弾き返す三層構造アーマーを装備。近年の研究では、このウロコが硫黄を解毒する場である可能性も議論されています。"
+    },
+    {
+      "id": "C04_L03",
+      "chapter": "C04",
+      "prosody": "NORMAL",
+      "start_sec": 229.915,
+      "end_sec": 241.168,
+      "start_frame": 6897,
+      "end_frame": 7235,
+      "text": "しかも体内の共生細菌が硫化水素から栄養を自給自足するため、大人になると食事すら不要。防御と環境耐性だけ見れば文句なしのトップクラスです。"
+    },
+    {
+      "id": "C04_L04",
+      "chapter": "C04",
+      "prosody": "TENSION",
+      "start_sec": 241.888,
+      "end_sec": 254.805,
+      "start_frame": 7257,
+      "end_frame": 7644,
+      "text": "しかし、ここで致命的な弱点ペナルティが発動します。既知の生息地はインド洋の熱水噴出域わずか三か所、合計面積はサッカー場二面分ほどしかありません。"
+    },
+    {
+      "id": "C04_L05",
+      "chapter": "C04",
+      "prosody": "REVEAL",
+      "start_sec": 255.585,
+      "end_sec": 268.983,
+      "start_frame": 7668,
+      "end_frame": 8069,
+      "text": "そのため深海鉱物資源の採掘という「サーバー撤去計画」の脅威にさらされ、二〇一九年には熱水生物として初めて国際自然保護連合の絶滅危惧種に指定されました。"
+    },
+    {
+      "id": "C04_L06",
+      "chapter": "C04",
+      "prosody": "NORMAL",
+      "start_sec": 269.483,
+      "end_sec": 281.941,
+      "start_frame": 8084,
+      "end_frame": 8458,
+      "text": "防御力は最高級でも、生息地が狭すぎるBANリスクが致命的。四軸平均七十六点から弱点ペナルティで二段階減点し、「Cランク」と評価します。"
+    },
+    {
+      "id": "C05_L01",
+      "chapter": "C05",
+      "prosody": "NORMAL",
+      "start_sec": 283.191,
+      "end_sec": 292.29,
+      "start_frame": 8496,
+      "end_frame": 8769,
+      "text": "ここから中堅の「Bランク」帯に入ります。まずは深海の顔役、「チョウチンアンコウ亜目」です。"
+    },
+    {
+      "id": "C05_L02",
+      "chapter": "C05",
+      "prosody": "NORMAL",
+      "start_sec": 292.79,
+      "end_sec": 305.601,
+      "start_frame": 8784,
+      "end_frame": 9168,
+      "text": "実はチョウチンアンコウの仲間は十一の科、およそ百六十から百七十種も存在し、水深千メートル以深の漸深層では圧倒的に種数が多い脊椎動物グループなのです。"
+    },
+    {
+      "id": "C05_L03",
+      "chapter": "C05",
+      "prosody": "NORMAL",
+      "start_sec": 306.101,
+      "end_sec": 316.415,
+      "start_frame": 9183,
+      "end_frame": 9492,
+      "text": "頭の発光バクテリアの疑似餌で獲物を引き寄せ、伸縮する巨大胃袋で数週間の絶食を耐え抜く、省エネ待ち伏せの完成形といえます。"
+    },
+    {
+      "id": "C05_L04",
+      "chapter": "C05",
+      "prosody": "TENSION",
+      "start_sec": 317.135,
+      "end_sec": 324.741,
+      "start_frame": 9514,
+      "end_frame": 9742,
+      "text": "しかし、広い暗黒帯では個体密度が極端に低く、オスとメスが出会うこと自体が至難の業です。"
+    },
+    {
+      "id": "C05_L05",
+      "chapter": "C05",
+      "prosody": "NORMAL",
+      "start_sec": 325.241,
+      "end_sec": 339.363,
+      "start_frame": 9757,
+      "end_frame": 10181,
+      "text": "そのため十一科のうち五科、およそ二十三種では、オスがメスに噛みついて血管まで融合する「性的寄生」を進化させましたが、出会えなければ即ゲームオーバーという運ゲーは残ります。"
+    },
+    {
+      "id": "C05_L06",
+      "chapter": "C05",
+      "prosody": "NORMAL",
+      "start_sec": 339.863,
+      "end_sec": 350.914,
+      "start_frame": 10196,
+      "end_frame": 10527,
+      "text": "種としての繁栄は立派ですが、天敵耐性と機動力の低さから四軸平均は七十四点。堅実な中堅「Bランク」に配置します。"
+    },
+    {
+      "id": "C06_L01",
+      "chapter": "C06",
+      "prosody": "NORMAL",
+      "start_sec": 352.164,
+      "end_sec": 361.124,
+      "start_frame": 10565,
+      "end_frame": 10834,
+      "text": "続いて深海の伝説的ボスキャラ「ダイオウイカ」。確認されている最大全長は十二メートルから十三メートルに達します。"
+    },
+    {
+      "id": "C06_L02",
+      "chapter": "C06",
+      "prosody": "NORMAL",
+      "start_sec": 361.624,
+      "end_sec": 374.371,
+      "start_frame": 10849,
+      "end_frame": 11231,
+      "text": "最大の装備は、動物界最大級となる直径およそ二十七センチの巨大な目。さらに体内の塩化アンモニウムで中立浮力を保ち、重い浮袋なしで巨体を浮かべます。"
+    },
+    {
+      "id": "C06_L03",
+      "chapter": "C06",
+      "prosody": "REVEAL",
+      "start_sec": 375.151,
+      "end_sec": 384.921,
+      "start_frame": 11255,
+      "end_frame": 11548,
+      "text": "では、なぜこれほど巨大な目が必要なのか。ここで本動画最大のマッチアップ、「ダイオウイカ対マッコウクジラ」を検証しましょう。"
+    },
+    {
+      "id": "C06_L04",
+      "chapter": "C06",
+      "prosody": "NORMAL",
+      "start_sec": 385.421,
+      "end_sec": 399.085,
+      "start_frame": 11563,
+      "end_frame": 11973,
+      "text": "二〇一二年の研究によれば、直径二十七センチの目は、巨大なマッコウクジラが周囲の発光プランクトンを光らせながら迫る姿を、百二十メートル以上先から検知できるとされています。"
+    },
+    {
+      "id": "C06_L05",
+      "chapter": "C06",
+      "prosody": "TENSION",
+      "start_sec": 399.805,
+      "end_sec": 413.693,
+      "start_frame": 11994,
+      "end_frame": 12411,
+      "text": "つまりあの巨大な目は、戦うためではなく「クジラから逃げるための早期警戒レーダー」なのです。しかも寿命は数年程度と考えられており、議論はあるものの極めて短命です。"
+    },
+    {
+      "id": "C06_L06",
+      "chapter": "C06",
+      "prosody": "REVEAL",
+      "start_sec": 414.473,
+      "end_sec": 426.441,
+      "start_frame": 12434,
+      "end_frame": 12793,
+      "text": "スペックの素点は七十六点とAランク級ですが、最大の天敵に対する相性が絶望的に不利。弱点ペナルティ一段減点で「Bランク」へ落とします。"
+    },
+    {
+      "id": "C07_L01",
+      "chapter": "C07",
+      "prosody": "REVEAL",
+      "start_sec": 427.691,
+      "end_sec": 440.449,
+      "start_frame": 12831,
+      "end_frame": 13213,
+      "text": "ここからは深海サーバーの上位陣、「Aランク」の化け物たちです。まずは東太平洋海膨などの熱水噴出孔に群生する「チューブワーム」の生態系。"
+    },
+    {
+      "id": "C07_L02",
+      "chapter": "C07",
+      "prosody": "NORMAL",
+      "start_sec": 440.949,
+      "end_sec": 452.351,
+      "start_frame": 13228,
+      "end_frame": 13571,
+      "text": "成体になると口も消化管も一切持たず、真っ赤なエラから硫化水素と酸素を吸い込み、体内の共生細菌が化学合成で有機物を生産します。"
+    },
+    {
+      "id": "C07_L03",
+      "chapter": "C07",
+      "prosody": "NORMAL",
+      "start_sec": 452.851,
+      "end_sec": 469.897,
+      "start_frame": 13586,
+      "end_frame": 14097,
+      "text": "太陽光サーバーから完全に独立した「外部電源パッシブ」は反則級ですが、熱水の噴出が止まればコロニーごと全滅するサーバー依存の弱点があるため、四軸平均八十四点の「Aランク」です。"
+    },
+    {
+      "id": "C07_L04",
+      "chapter": "C07",
+      "prosody": "NORMAL",
+      "start_sec": 470.397,
+      "end_sec": 479.762,
+      "start_frame": 14112,
+      "end_frame": 14393,
+      "text": "続くAランクは、水深六千メートルを超える超深海帯を独占する「クサウオ科」、特にシュードリパリス属の魚たちです。"
+    },
+    {
+      "id": "C07_L05",
+      "chapter": "C07",
+      "prosody": "REVEAL",
+      "start_sec": 480.542,
+      "end_sec": 494.238,
+      "start_frame": 14416,
+      "end_frame": 14827,
+      "text": "日本海溝の八千二十二メートルで標本が捕獲され、さらに伊豆・小笠原海溝の八千三百三十六メートルでは未捕獲の幼魚が撮影され、魚類の最深記録を更新しました。"
+    },
+    {
+      "id": "C07_L06",
+      "chapter": "C07",
+      "prosody": "NORMAL",
+      "start_sec": 494.738,
+      "end_sec": 505.778,
+      "start_frame": 14842,
+      "end_frame": 15173,
+      "text": "八百気圧もの水圧下でタンパク質が潰れるのを防ぐ分子装甲「TMAO」を細胞に蓄え、ライバル不在の超深海を支配しています。"
+    },
+    {
+      "id": "C07_L07",
+      "chapter": "C07",
+      "prosody": "TENSION",
+      "start_sec": 506.498,
+      "end_sec": 521.847,
+      "start_frame": 15195,
+      "end_frame": 15655,
+      "text": "ただし、水深八千二百メートルから八千四百メートル付近を超えると、必要なTMAO濃度が高すぎて浸透圧バランスが崩れるという生化学的限界の仮説があり、上限キャップが存在します。"
+    },
+    {
+      "id": "C07_L08",
+      "chapter": "C07",
+      "prosody": "NORMAL",
+      "start_sec": 522.347,
+      "end_sec": 534.731,
+      "start_frame": 15670,
+      "end_frame": 16042,
+      "text": "極限耐性は九十八点と全種トップですが、生息マップの上限と個体数の制約から四軸平均八十四点、堂々の「Aランク」です。"
+    },
+    {
+      "id": "C08_L01",
+      "chapter": "C08",
+      "prosody": "REVEAL",
+      "start_sec": 535.981,
+      "end_sec": 548.461,
+      "start_frame": 16079,
+      "end_frame": 16454,
+      "text": "いよいよ頂上決戦。深海サーバーの覇権を握るのは、体長わずか数センチの二つの小魚グループ、「オニハダカ属」と「ハダカイワシ類」です。"
+    },
+    {
+      "id": "C08_L02",
+      "chapter": "C08",
+      "prosody": "NORMAL",
+      "start_sec": 548.961,
+      "end_sec": 556.001,
+      "start_frame": 16469,
+      "end_frame": 16680,
+      "text": "この二つはよく一括りにされますが、実は戦略が真逆です。マッチアップで比較しましょう。"
+    },
+    {
+      "id": "C08_L03",
+      "chapter": "C08",
+      "prosody": "NORMAL",
+      "start_sec": 556.501,
+      "end_sec": 569.152,
+      "start_frame": 16695,
+      "end_frame": 17075,
+      "text": "まずヨコエソ科の「オニハダカ属」。推定個体数は数百兆から数千兆匹と推定幅は大きいものの、地球上で最も個体数が多い脊椎動物の属とされています。"
+    },
+    {
+      "id": "C08_L04",
+      "chapter": "C08",
+      "prosody": "TENSION",
+      "start_sec": 569.872,
+      "end_sec": 583.195,
+      "start_frame": 17096,
+      "end_frame": 17496,
+      "text": "ただし注意が必要です。オニハダカの成魚は日周鉛直移動をほとんどせず、暗い深海に居座ったまま省エネで数だけを押し切る「定住・受け身型ビルド」なのです。"
+    },
+    {
+      "id": "C08_L05",
+      "chapter": "C08",
+      "prosody": "NORMAL",
+      "start_sec": 583.695,
+      "end_sec": 594.82,
+      "start_frame": 17511,
+      "end_frame": 17845,
+      "text": "プレイヤーベースは九十九点と圧倒的ですが、受け身で天敵耐性が低いため、四軸平均八十三点の「Aランク」にとどまります。"
+    },
+    {
+      "id": "C08_L05B",
+      "chapter": "C08",
+      "prosody": "TENSION",
+      "start_sec": 596.82,
+      "end_sec": 608.009,
+      "start_frame": 17905,
+      "end_frame": 18240,
+      "text": "ここで、空席だった単独「Sランク」の扉がついに開きます。牙も毒も巨体も持たない、深海サーバー真の王者の正体とは。"
+    },
+    {
+      "id": "C08_L06",
+      "chapter": "C08",
+      "prosody": "REVEAL",
+      "start_sec": 608.789,
+      "end_sec": 617.248,
+      "start_frame": 18264,
+      "end_frame": 18517,
+      "text": "そして、全九種の頂点・単独「Sランク」に輝くのが「ハダカイワシ類」です。"
+    },
+    {
+      "id": "C08_L07",
+      "chapter": "C08",
+      "prosody": "NORMAL",
+      "start_sec": 617.748,
+      "end_sec": 632.649,
+      "start_frame": 18532,
+      "end_frame": 18979,
+      "text": "中深層魚類の総バイオマスは数十億トン規模と推定されており、ハダカイワシ類はその主役として、毎晩太陽が沈むと一斉に表層へ浮上する「表層レイド」、日周鉛直移動を実行します。"
+    },
+    {
+      "id": "C08_L08",
+      "chapter": "C08",
+      "prosody": "NORMAL",
+      "start_sec": 633.149,
+      "end_sec": 644.232,
+      "start_frame": 18994,
+      "end_frame": 19327,
+      "text": "さらに腹部の発光器を上から差す微弱な光に合わせる「カウンターイルミネーション」で、下から見上げる捕食者から自分のシルエットを完全消去。"
+    },
+    {
+      "id": "C08_L09",
+      "chapter": "C08",
+      "prosody": "REVEAL",
+      "start_sec": 645.012,
+      "end_sec": 659.199,
+      "start_frame": 19350,
+      "end_frame": 19776,
+      "text": "光学迷彩と毎晩の表層レイドで、捕食者をかわしながら豊富なエサを独占し続ける最強の環境覇者。四軸平均八十八点、文句なしの単独「Sランク」です。"
+    },
+    {
+      "id": "C09_L00",
+      "chapter": "C09",
+      "prosody": "TENSION",
+      "start_sec": 661.199,
+      "end_sec": 671.076,
+      "start_frame": 19836,
+      "end_frame": 20132,
+      "text": "待ってください。深海サーバーに緊急アラートが鳴り響いています。ルールそのものを破壊する、規格外の侵入者が現れました。"
+    },
+    {
+      "id": "C09_L01",
+      "chapter": "C09",
+      "prosody": "REVEAL",
+      "start_sec": 671.856,
+      "end_sec": 683.845,
+      "start_frame": 20156,
+      "end_frame": 20515,
+      "text": "ここで、Tier表の枠外に置かなければならない規格外の存在を紹介します。表層サーバーからの侵入者、レイドボス「マッコウクジラ」です。"
+    },
+    {
+      "id": "C09_L02",
+      "chapter": "C09",
+      "prosody": "NORMAL",
+      "start_sec": 684.345,
+      "end_sec": 695.055,
+      "start_frame": 20530,
+      "end_frame": 20852,
+      "text": "日常の採餌は水深四百メートルから千二百メートルですが、タグ調査では二千メートル超、最大約二時間の潜水も確認されています。"
+    },
+    {
+      "id": "C09_L03",
+      "chapter": "C09",
+      "prosody": "NORMAL",
+      "start_sec": 695.555,
+      "end_sec": 710.168,
+      "start_frame": 20867,
+      "end_frame": 21305,
+      "text": "最大の武器は、水中で最大二百三十六デシベルに達するクリック音ソナー。なお水中デシベルは空気中とは基準が異なるため単純比較はできませんが、生物界最強クラスの探知能力です。"
+    },
+    {
+      "id": "C09_L04",
+      "chapter": "C09",
+      "prosody": "NORMAL",
+      "start_sec": 710.668,
+      "end_sec": 720.759,
+      "start_frame": 21320,
+      "end_frame": 21623,
+      "text": "なお、この音波で獲物を気絶させる「音響兵器説」もありますが、直接証拠は限られており現時点では未確定の仮説です。"
+    },
+    {
+      "id": "C09_L05",
+      "chapter": "C09",
+      "prosody": "REVEAL",
+      "start_sec": 721.539,
+      "end_sec": 735.992,
+      "start_frame": 21646,
+      "end_frame": 22080,
+      "text": "深海の住人ではないのに、表層の豊富な酸素と温血パワーを持ち込んでダイオウイカを狩って帰る遠征プレイヤー。だからランク外の「侵入者・脅威度マックス」として別枠に配置します。"
+    },
+    {
+      "id": "C09_L06",
+      "chapter": "C09",
+      "prosody": "NORMAL",
+      "start_sec": 736.492,
+      "end_sec": 752.012,
+      "start_frame": 22095,
+      "end_frame": 22560,
+      "text": "さらにもう一つ、Tier表の最後に「はてな・データ不足枠」を設けます。深海の大部分はいまだ未探査であり、私たちが知らない真のSランクが闇の奥に潜んでいる可能性を誠実に残しておきます。"
+    },
+    {
+      "id": "C10_L01",
+      "chapter": "C10",
+      "prosody": "FINALE",
+      "start_sec": 753.262,
+      "end_sec": 759.63,
+      "start_frame": 22598,
+      "end_frame": 22789,
+      "text": "これが、四軸スコアと弱点ペナルティで完成した深海サーバーの最終Tier表です。"
+    },
+    {
+      "id": "C10_L02",
+      "chapter": "C10",
+      "prosody": "FINALE",
+      "start_sec": 760.23,
+      "end_sec": 770.31,
+      "start_frame": 22807,
+      "end_frame": 23109,
+      "text": "単独Sランクを制したのは、派手な牙や巨体ではなく、光学迷彩と表層レイドで環境コストを最適化した小さなハダカイワシでした。"
+    },
+    {
+      "id": "C10_L03",
+      "chapter": "C10",
+      "prosody": "FINALE",
+      "start_sec": 770.91,
+      "end_sec": 785.331,
+      "start_frame": 23127,
+      "end_frame": 23560,
+      "text": "あなたは「数の暴力のオニハダカ」はAランクとSランクのどちらだと思いますか？ぜひコメント欄で議論しましょう。次回は「陸上肉食獣サーバーTier表」でお会いしましょう。"
+    }
+  ]
+}

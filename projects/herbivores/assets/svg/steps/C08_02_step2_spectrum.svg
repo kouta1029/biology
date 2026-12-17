@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  
+  <defs>
+    <linearGradient id="diet-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E5631" />
+      <stop offset="50%" stop-color="#E39A3B" />
+      <stop offset="100%" stop-color="#5B7A99" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="720" fill="#FAF6EE" />
+  <rect x="24" y="24" width="1232" height="672" rx="24" fill="none" stroke="#2B2B2B" stroke-width="2.5" stroke-opacity="0.14" />
+
+  <text x="640" y="88" text-anchor="middle" font-family="'Noto Sans JP', 'Yu Gothic UI', sans-serif" font-size="36" font-weight="900" fill="#2B2B2B">「草食」と「肉食」は完全に分かれた箱ではない</text>
+
+  
+  <g id="hippo-report" transform="translate(80, 136)">
+    <rect x="0" y="0" width="1120" height="218" rx="24" fill="#FFFFFF" stroke="#7A7A7A" stroke-width="5" stroke-dasharray="16 12" />
+    <rect x="36" y="28" width="280" height="44" rx="22" fill="#5B7A99" />
+    <text x="176" y="58" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="22" font-weight="800" fill="#FAF6EE">カバの死肉食い報告</text>
+
+    <text x="38" y="126" font-family="'Noto Sans JP', sans-serif" font-size="32" font-weight="900" fill="#2B2B2B">草が主食のカバでも、死肉を食べる例が複数報告</text>
+    <text x="38" y="178" font-family="'Noto Sans JP', sans-serif" font-size="22" font-weight="700" fill="#5B7A99">※ 理由はシカと同じとは断定不可（Dudley et al. 2016）</text>
+  </g>
+
+  
+  <g id="diet-spectrum" transform="translate(80, 392)">
+    <rect x="0" y="0" width="1120" height="252" rx="24" fill="#FFFFFF" stroke="#2B2B2B" stroke-width="4" />
+    <text x="560" y="58" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="26" font-weight="900" fill="#2B2B2B">主な栄養源と、ときどき口にするものは別の話</text>
+
+    
+    <rect x="76" y="96" width="968" height="52" rx="26" fill="url(#diet-grad)" />
+    <text x="76" y="196" font-family="'Noto Sans JP', sans-serif" font-size="28" font-weight="900" fill="#1E5631">植物食（草食）</text>
+    <text x="560" y="196" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="24" font-weight="800" fill="#E39A3B">例外・グラデーション</text>
+    <text x="1044" y="196" text-anchor="end" font-family="'Noto Sans JP', sans-serif" font-size="28" font-weight="900" fill="#5B7A99">動物食（肉食）</text>
+  </g>
+</svg>

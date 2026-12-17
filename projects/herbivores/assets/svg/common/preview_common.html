@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <title>生態アーカイブ｜共通SVGパーツ プレビュー</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 32px;
+      background: #EFEAE0;
+      color: #2B2B2B;
+      font-family: "Noto Sans JP", "Yu Gothic UI", sans-serif;
+    }
+    h1 { margin-top: 0; font-size: 24px; }
+    h2 { margin: 32px 0 12px; font-size: 18px; border-left: 5px solid #1E5631; padding-left: 10px; }
+    .palette { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 24px; }
+    .swatch {
+      background: #FFF;
+      border-radius: 10px;
+      padding: 10px 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+      font-size: 13px;
+    }
+    .dot { width: 22px; height: 22px; border-radius: 50%; border: 1px solid rgba(0,0,0,0.15); }
+    .grid { display: flex; gap: 20px; flex-wrap: wrap; align-items: flex-start; }
+    .box {
+      background: #FAF6EE;
+      border: 1px solid rgba(43,43,43,0.15);
+      border-radius: 14px;
+      padding: 16px;
+      text-align: center;
+    }
+    .box.dark {
+      background: linear-gradient(135deg, #2C3A2F, #3E3B32);
+      color: #FAF6EE;
+    }
+    .label { font-size: 12px; margin-top: 8px; opacity: 0.8; }
+    img { max-width: 100%; height: auto; display: block; margin: 0 auto; }
+  </style>
+</head>
+<body>
+  <h1>生態アーカイブ｜共通ベースSVGパーツ（CMN_01〜05）</h1>
+
+  <div class="palette">
+    <div class="swatch"><span class="dot" style="background:#FAF6EE"></span>背景 #FAF6EE</div>
+    <div class="swatch"><span class="dot" style="background:#2B2B2B"></span>本文 #2B2B2B</div>
+    <div class="swatch"><span class="dot" style="background:#1E5631"></span>植物・タンパク質 #1E5631</div>
+    <div class="swatch"><span class="dot" style="background:#E39A3B"></span>微生物・エネルギー #E39A3B</div>
+    <div class="swatch"><span class="dot" style="background:#5B7A99"></span>肉食・対比 #5B7A99</div>
+    <div class="swatch"><span class="dot" style="background:#7A7A7A"></span>仮説・注釈 #7A7A7A</div>
+  </div>
+
+  <h2>CMN_01｜統一微生物アイコン（4バリエーション）</h2>
+  <div class="grid">
+    <div class="box"><img src="CMN_01a_microbe_coccus.svg" width="150" /><div class="label">01a 球菌（通常）</div></div>
+    <div class="box"><img src="CMN_01b_microbe_bacillus.svg" width="150" /><div class="label">01b 桿菌（主役）</div></div>
+    <div class="box"><img src="CMN_01c_microbe_protozoa.svg" width="150" /><div class="label">01c 原生生物風</div></div>
+    <div class="box"><img src="CMN_01d_microbe_protein.svg" width="150" /><div class="label">01d タンパク質強調版</div></div>
+  </div>
+
+  <h2>CMN_02｜標準矢印セット</h2>
+  <div class="grid">
+    <div class="box"><img src="CMN_02_arrows.svg" width="680" /><div class="label">エネルギー / タンパク質 / 対比 / 仮説 / Uターン</div></div>
+  </div>
+
+  <h2>CMN_03｜消化管・動物図鑑カード共通フレーム</h2>
+  <div class="grid">
+    <div class="box"><img src="CMN_03_digestive_card_frame.svg" width="320" /><div class="label">CH02・04・06・09で蓄積するカード枠</div></div>
+  </div>
+
+  <h2>CMN_04｜実写オーバーレイ用 半透明カード（暗い背景での視認性確認）</h2>
+  <div class="grid">
+    <div class="box dark"><img src="CMN_04_overlay_cards.svg" width="760" /><div class="label">暗い実写映像の上に乗せたときのイメージ</div></div>
+  </div>
+
+  <h2>CMN_05｜章タイトルカードテンプレート（1920×1080）</h2>
+  <div class="grid">
+    <div class="box"><img src="CMN_05_chapter_title_template.svg" width="760" /><div class="label">2秒の章切り替え用テンプレート</div></div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,16 @@
+[PASS] CHK-01 (Gate 1 / AUTO): 収益化NGワード自動スキャン -> 検出=[]
+[PASS] CHK-02 (Gate 2 / AUTO): 広域TTS誤読危険語スキャン -> 辞書未登録候補=[]
+[PASS] CHK-03 (Gate 0 / SUBAGENT): 独立Gate 0監査（企画・感情曲線・削除テスト） -> reports/gate0_planning_audit.md
+[PASS] CHK-04 (Gate 1 / SUBAGENT): 独立Gate 1監査（数値・因果・知識台帳・伏線・反例） -> reports/gate1_script_audit.md
+[PASS] CHK-05 (Gate 2 / SUBAGENT): 独立TTS全行読み仮名監査 -> reports/gate2_tts_reading_audit.md
+[PASS] CHK-06 (Gate 4.5 / AUTO): exceptions.json スキーマ＆タイムスタンプ明記 -> 不備=[]
+[PASS] CHK-07 (Gate 2-4 / AUTO): プロジェクト固有事前検証コマンド -> cmd /c "cd /d C:/Users/akasofukouta/Documents/生態アーカイブ/studio && npx tsc --noEmit"
+[PASS] CHK-08 (Gate 5 / AUTO): 本編MP4存在・SHA-256・ffprobe基本検証 -> duration=614.83s, sha256=aa6482ed79f9, streams=v:1/a:1
+[PASS] CHK-09 (Gate 5 / AUTO): 音量ラウドネス（ebur128 LUFS / True Peak） -> I=-14.7 LUFS (target -15.3..-13.8), TruePeak=-1.1 dBFS (<= -1.0)
+[PASS] CHK-10 (Gate 5 / AUTO): 黒画面・フリーズ・長時間無音検出（black/freeze/silence） -> blacks=0, freezes(>=15.0s)=0, silences(>=4s)=0
+[PASS] CHK-11 (Gate 5 / AUTO): 実MP4代表フレーム抽出（evidence/mp4_verify） -> extracted=12 frames in evidence/mp4_verify
+[PASS] CHK-12 (Gate 5 / SUBAGENT): 独立Gate 5ブラインド無音ストーリー復元監査 -> reports/gate5_blind_silent_review.md
+[PASS] CHK-13 (Gate 6 / AUTO): bug_registry.json 未解決P0/P1＝0件 -> open_p0_p1=[]
+[PASS] CHK-14 (Gate 6 / SUBAGENT): 独立・批判的レビュアー最終承認（VERDICT: PASS + SHA-256一致） -> reports/adversarial_review.md (expected sha12=aa6482ed79f9)
+
+STAGE 'release' PASSED (14/14 checks PASS).

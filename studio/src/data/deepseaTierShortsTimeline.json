@@ -1,0 +1,66 @@
+{
+  "project": "deepsea_tier_shorts",
+  "fps": 30,
+  "total_sec": 43.937,
+  "total_frames": 1318,
+  "chapters": {
+    "S01": {
+      "start_frame": 8,
+      "end_frame": 1282
+    }
+  },
+  "bgm_mute_windows": [
+    {
+      "start_frame": 163,
+      "end_frame": 186,
+      "reason": "turning_point_before_S01_L02"
+    },
+    {
+      "start_frame": 905,
+      "end_frame": 929,
+      "reason": "turning_point_before_S01_L04"
+    }
+  ],
+  "lines": [
+    {
+      "id": "S01_L01",
+      "chapter": "S01",
+      "prosody": "HOOK",
+      "start_sec": 0.25,
+      "end_sec": 5.423,
+      "start_frame": 8,
+      "end_frame": 163,
+      "text": "世界一ブサイクな魚「ブロブフィッシュ」、実はFランクではありません。"
+    },
+    {
+      "id": "S01_L02",
+      "chapter": "S01",
+      "prosody": "REVEAL",
+      "start_sec": 6.203,
+      "end_sec": 17.521,
+      "start_frame": 186,
+      "end_frame": 526,
+      "text": "あの有名なブヨブヨの顔は、水圧百倍の深海から急に引き揚げられた際に起きる、いわば「ログアウト時の表示バグ」、減圧ダメージの姿なのです。"
+    },
+    {
+      "id": "S01_L03",
+      "chapter": "S01",
+      "prosody": "NORMAL",
+      "start_sec": 18.021,
+      "end_sec": 30.181,
+      "start_frame": 541,
+      "end_frame": 905,
+      "text": "本来の水深千メートルでは、しっかりした輪郭を持つ普通の深海魚。しかも浮袋も重い筋肉も捨て、消費電力ほぼゼロで漂う究極の省エネビルドでした。"
+    },
+    {
+      "id": "S01_L04",
+      "chapter": "S01",
+      "prosody": "REVEAL",
+      "start_sec": 30.961,
+      "end_sec": 42.737,
+      "start_frame": 929,
+      "end_frame": 1282,
+      "text": "水圧デバフを味方に変えた逆転設計。誤解のFランクからCランクへ昇格です。本編では深海サーバー九種の最強Tier表を完全格付けしています。"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "project_name": "09_ocean_apex_tier",
+  "script_path": "projects/ocean_apex_tier/script/narration_v1_voicevox.txt",
+  "full_mp4": "studio/out/ocean-apex-tier-final-master.mp4",
+  "custom_pre_render_cmd": "cmd /c \"cd studio && npx tsc --noEmit\"",
+  "lufs_min": -15.3,
+  "lufs_max": -13.8,
+  "true_peak_max": -1.0,
+  "freeze_min_sec": 15.0,
+  "silence_min_sec": 4.0,
+  "ng_words": [
+    "殺害", "自殺", "虐殺", "グロテスク", "血みどろ", "惨殺",
+    "必ず儲かる", "絶対治る", "癌が消える", "100%効果"
+  ],
+  "tts_risky_patterns": [
+    ["深海(?!魚|の|で|に|へ|から|を|という|と)", "OpenJTalkフカウミ誤読"],
+    ["Tier表", "英字Tier表"],
+    ["(?<![ァ-ヴー])Tier(?![ァ-ヴー])", "英字Tier"],
+    ["\\b[SABCDFR]ランク\\b", "英字ランク"],
+    ["海洋", "かいよう誤読防止"],
+    ["捕食者", "ほしょくしゃ誤読防止"],
+    ["咬合力", "こうごうりょく誤読防止"],
+    ["咽頭顎", "いんとうがく誤読防止"],
+    ["変温", "へんおん誤読防止"],
+    ["内温", "ないおん誤読防止"],
+    ["四軸", "よんじく誤読防止"],
+    ["現生", "げんせい誤読防止"],
+    ["濾過", "ろか誤読防止"],
+    ["塩類腺", "えんるいせん誤読防止"],
+    ["奇網", "きもう誤読防止"],
+    ["擬死", "ぎし誤読防止"]
+  ]
+}

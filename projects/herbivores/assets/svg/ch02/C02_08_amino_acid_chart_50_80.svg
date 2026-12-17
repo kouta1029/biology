@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420">
+  <!-- C02_08: 決定的な数字ボード「吸収アミノ酸の 50〜80% が微生物由来」（F1照合済み） -->
+  <rect x="16" y="16" width="888" height="388" rx="24" fill="#FAF6EE" stroke="#2B2B2B" stroke-width="3" />
+
+  <!-- 左側：ドーナツゲージ（50〜80%レンジ可視化） -->
+  <g transform="translate(200, 210)">
+    <!-- ベースリング（100%） -->
+    <circle cx="0" cy="0" r="118" fill="none" stroke="#2B2B2B" stroke-opacity="0.12" stroke-width="34" />
+    <!-- 50%確実レンジ（深緑） -->
+    <circle cx="0" cy="0" r="118" fill="none" stroke="#1E5631" stroke-width="34"
+            stroke-dasharray="371 742" transform="rotate(-90)" />
+    <!-- 50〜80%の変動幅（琥珀：微生物由来の上限レンジ） -->
+    <circle cx="0" cy="0" r="118" fill="none" stroke="#E39A3B" stroke-width="34"
+            stroke-dasharray="222 742" stroke-dashoffset="-371" transform="rotate(-90)" />
+    <!-- 中央数字 -->
+    <text x="0" y="-8" text-anchor="middle" font-family="'Noto Sans JP', 'Yu Gothic UI', sans-serif" font-size="44" font-weight="800" fill="#1E5631">50〜80<tspan font-size="26">%</tspan></text>
+    <text x="0" y="28" text-anchor="middle" font-family="'Noto Sans JP', 'Yu Gothic UI', sans-serif" font-size="18" font-weight="700" fill="#2B2B2B">微生物由来</text>
+  </g>
+
+  <!-- 右側：説明テキスト＆出典 -->
+  <g transform="translate(380, 118)">
+    <rect x="0" y="0" width="236" height="36" rx="18" fill="#1E5631" />
+    <text x="118" y="24" text-anchor="middle" font-family="'Noto Sans JP', 'Yu Gothic UI', sans-serif" font-size="16" font-weight="700" fill="#FAF6EE">ウシのタンパク質源</text>
+
+    <text x="0" y="88" font-family="'Noto Sans JP', 'Yu Gothic UI', sans-serif" font-size="34" font-weight="800" fill="#2B2B2B">小腸で吸収するアミノ酸の</text>
+    <text x="0" y="138" font-family="'Noto Sans JP', 'Yu Gothic UI', sans-serif" font-size="38" font-weight="800" fill="#1E5631">半分以上が微生物から</text>
+
+    <!-- 凡例 -->
+    <circle cx="10" cy="186" r="8" fill="#1E5631" />
+    <text x="26" y="192" font-family="'Noto Sans JP', sans-serif" font-size="16" fill="#2B2B2B">50%（下限目安）</text>
+    <circle cx="190" cy="186" r="8" fill="#E39A3B" />
+    <text x="206" y="192" font-family="'Noto Sans JP', sans-serif" font-size="16" fill="#2B2B2B">〜80%（条件により変動）</text>
+
+    <text x="0" y="242" font-family="'Noto Sans JP', sans-serif" font-size="15" fill="#7A7A7A">出典：Bach et al. (2005) / AFRC (1992) は50〜75%</text>
+  </g>
+</svg>

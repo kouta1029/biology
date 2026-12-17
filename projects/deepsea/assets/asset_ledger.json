@@ -1,0 +1,52 @@
+[
+  {
+    "wikimedia_title": "File:CBNMS Blob Sculpin (49050198258).jpg",
+    "author": "National Marine Sanctuaries",
+    "license": "CC BY 2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:CBNMS_Blob_Sculpin_(49050198258).jpg",
+    "width": 1920,
+    "height": 1080,
+    "local_file": "projects/deepsea/assets/raw_footage/real_blob_sculpin_underwater.jpg",
+    "species_jp": "ブロブスカルピン（深海での本来の姿）"
+  },
+  {
+    "wikimedia_title": "File:Psyphrcomp.jpg",
+    "author": "Alaska Fisheries Science Center, NOAA Fisheries",
+    "license": "Public domain",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Psyphrcomp.jpg",
+    "width": 971,
+    "height": 1064,
+    "local_file": "projects/deepsea/assets/raw_footage/real_blob_comparison.jpg",
+    "species_jp": "ブロブスカルピン（減圧後の姿）"
+  },
+  {
+    "wikimedia_title": "File:Snailfish and cusk eels.jpg",
+    "author": "OldMateWA",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Snailfish_and_cusk_eels.jpg",
+    "width": 1920,
+    "height": 1080,
+    "local_file": "projects/deepsea/assets/raw_footage/real_snailfish_deep_live.jpg",
+    "species_jp": "シンカイクサウオ（超深海ライブ撮影）"
+  },
+  {
+    "wikimedia_title": "File:Barreleye-fish GoK.jpg",
+    "author": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Barreleye-fish_GoK.jpg",
+    "width": 4000,
+    "height": 3000,
+    "local_file": "projects/deepsea/assets/raw_footage/real_barreleye.jpg",
+    "species_jp": "デメニギス（透明な頭部ドーム）"
+  },
+  {
+    "wikimedia_title": "File:Alicella gigantea Japan Trench 2022.jpg",
+    "author": "Hadal Zone",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Alicella_gigantea_Japan_Trench_2022.jpg",
+    "width": 5756,
+    "height": 3574,
+    "local_file": "projects/deepsea/assets/raw_footage/real_hadal_amphipod.jpg",
+    "species_jp": "超深海ヨコエビ（日本海溝2022）"
+  }
+]

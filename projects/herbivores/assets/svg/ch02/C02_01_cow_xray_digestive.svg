@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600">
+  <!-- C02_01: ウシ横向きシルエット＋4つの胃＆小腸（X線透視用・レイヤー分離） -->
+
+  <!-- レイヤー1: ウシの外枠シルエット（X線透視時は opacity を下げて使用） -->
+  <g id="cow-silhouette">
+    <path d="M 118 228
+             C 104 222, 92 232, 86 248
+             C 76 272, 72 296, 86 308
+             C 102 320, 126 312, 148 304
+             L 196 296
+             C 214 336, 224 388, 228 456
+             L 230 538 L 266 538 L 274 446
+             C 286 442, 304 442, 314 446
+             L 320 538 L 354 538 L 356 432
+             C 430 444, 540 446, 636 426
+             L 648 538 L 682 538 L 690 434
+             L 716 428 L 732 538 L 768 538
+             L 764 382
+             C 786 350, 798 306, 794 258
+             C 790 218, 764 188, 720 180
+             C 620 162, 460 156, 336 168
+             C 282 174, 240 164, 204 176
+             C 178 184, 158 198, 146 212
+             C 138 196, 126 184, 114 180
+             C 118 194, 122 208, 118 228 Z"
+          fill="#2B2B2B" fill-opacity="0.14" stroke="#2B2B2B" stroke-width="5" stroke-linejoin="round" />
+    <!-- 尻尾 -->
+    <path d="M 792 246 C 824 274, 836 336, 824 398" fill="none" stroke="#2B2B2B" stroke-width="6" stroke-linecap="round" opacity="0.55" />
+    <!-- 角（控えめ） -->
+    <path d="M 148 202 C 154 178, 174 166, 188 172" fill="none" stroke="#2B2B2B" stroke-width="6" stroke-linecap="round" opacity="0.6" />
+  </g>
+
+  <!-- レイヤー2: 口〜食道（反芻の往復経路） -->
+  <g id="esophagus">
+    <path d="M 102 288 C 160 282, 242 266, 338 264" fill="none" stroke="#1E5631" stroke-width="10" stroke-linecap="round" stroke-opacity="0.7" />
+  </g>
+
+  <!-- レイヤー3: 第1胃・ルーメン（メイン発光ターゲット：琥珀 #E39A3B） -->
+  <g id="rumen-chamber">
+    <!-- 柔らかい発光ハロー -->
+    <ellipse cx="458" cy="296" rx="134" ry="86" fill="#E39A3B" fill-opacity="0.22" />
+    <!-- ルーメン本体 -->
+    <path d="M 342 266
+             C 344 222, 412 206, 488 214
+             C 558 222, 590 258, 582 308
+             C 574 358, 514 382, 444 378
+             C 374 374, 338 334, 342 266 Z"
+          fill="#E39A3B" fill-opacity="0.88" stroke="#2B2B2B" stroke-width="5" />
+    <!-- ルーメンラベル -->
+    <text x="462" y="290" text-anchor="middle" font-family="'Noto Sans JP', 'Yu Gothic UI', sans-serif" font-size="24" font-weight="800" fill="#FAF6EE">第1胃</text>
+    <text x="462" y="320" text-anchor="middle" font-family="'Noto Sans JP', 'Yu Gothic UI', sans-serif" font-size="20" font-weight="700" fill="#FAF6EE">（ルーメン）</text>
+  </g>
+
+  <!-- レイヤー4: 第2〜4胃（網胃・重弁胃・第四胃） -->
+  <g id="other-stomachs">
+    <!-- 第2胃（網胃） -->
+    <circle cx="348" cy="340" r="30" fill="#FAF6EE" stroke="#2B2B2B" stroke-width="4" />
+    <text x="348" y="346" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="14" font-weight="700" fill="#2B2B2B">第2</text>
+    <!-- 第3胃（重弁胃） -->
+    <circle cx="404" cy="378" r="28" fill="#FAF6EE" stroke="#2B2B2B" stroke-width="4" />
+    <text x="404" y="384" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="14" font-weight="700" fill="#2B2B2B">第3</text>
+    <!-- 第4胃（本来の胃） -->
+    <ellipse cx="474" cy="396" rx="44" ry="26" fill="#FAF6EE" stroke="#2B2B2B" stroke-width="4" />
+    <text x="474" y="402" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="15" font-weight="700" fill="#2B2B2B">第4胃</text>
+  </g>
+
+  <!-- レイヤー5: 小腸（タンパク質・アミノ酸吸収エリア：深緑 #1E5631） -->
+  <g id="small-intestine">
+    <path d="M 518 394
+             C 562 394, 594 374, 610 342
+             C 626 310, 654 316, 652 346
+             C 650 376, 678 386, 694 352
+             C 710 318, 738 320, 742 292"
+          fill="none" stroke="#1E5631" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
+    <!-- 小腸ラベル -->
+    <rect x="616" y="242" width="128" height="36" rx="18" fill="#1E5631" />
+    <text x="680" y="266" text-anchor="middle" font-family="'Noto Sans JP', 'Yu Gothic UI', sans-serif" font-size="18" font-weight="700" fill="#FAF6EE">小腸で吸収</text>
+  </g>
+</svg>
