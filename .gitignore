@@ -65,3 +65,6 @@ $RECYCLE.BIN/
 
 # Voice synthesis caches (regenerable)
 **/wav_cache_*/
+
+# Brown bear raw footage and cut segments (fetched by fetch_media.py)
+projects/*/assets/raw/
