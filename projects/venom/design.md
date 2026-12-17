@@ -1,4 +1,5 @@
 # 企画設計書：『なぜ「弱者」ほど最強の猛毒を持つのか？』 (v2.0)
+> 適用方針: 旧方針 v1（ドキュメンタリー型）。この回の修正だけに使い、新作の雛形にしない。→ [docs/policy/README.md](../../docs/policy/README.md)
 
 プロジェクト: 生態アーカイブ (Ecological Archive) — シリーズ第2弾  
 確定サムネイル: [thumbnail_venom_trio.png](assets/thumbnail_venom_trio.png)  

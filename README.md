@@ -2,7 +2,9 @@
 
 『植物だけで6トンに』をはじめとする科学ドキュメンタリー映像を、高品質な3D科学CGと実写合成で制作するためのクラウド専用制作システムです。
 
-設計仕様の正本は [design.md](file:///c:/Users/akasofukouta/Documents/生態アーカイブ/design.md) に準拠します。
+技術基盤の正本は [design.md](design.md)、チャンネル方針（新作）の正本は [docs/policy/channel-policy-v2.md](docs/policy/channel-policy-v2.md) です。
+
+> **作業前に [docs/policy/README.md](docs/policy/README.md) を読んでください。** 新方針 v2.0（ゲーム攻略型）と旧方針 v1（ドキュメンタリー型）のどちらがその回に効くかを決めています。新作はすべて v2.0 です。
 
 ---
 
@@ -22,6 +24,8 @@
 ├── config/                 # Blenderバージョン定義、環境設定
 │   └── blender_version.json
 ├── docs/                   # 仕様書・品質ルール・データ契約
+│   ├── policy/             # チャンネル方針（README.md＝適用範囲、channel-policy-v2.md＝新作の正本）
+│   └── legacy/             # 旧方針 v1 の資料（旧作の修正専用。新作には使わない）
 ├── notebooks/              # Google Colab用レンダリングノートブック
 │   └── render.ipynb
 ├── src/                    # 再利用可能ソースコード
