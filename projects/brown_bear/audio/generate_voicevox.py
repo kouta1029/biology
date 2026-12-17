@@ -1,0 +1,192 @@
+"""
+VOICEVOX ナレーション生成（ブロックごとwav＋連結wav＋タイムラインJSON/SRT）
+プロジェクト: 生態アーカイブ 10_brown_bear（ヒグマは本当に「陸上最強のタンク」か？）
+話者: 玄野武宏・ノーマル（/speakers から名前で解決。見つからなければ id=11）
+前提: VOICEVOXエンジンが http://127.0.0.1:50021 で起動済み
+実行: python projects/brown_bear/audio/generate_voicevox.py [v0_1]  （リポジトリ直下から）
+入力: script/narration_<VER>_voicevox.txt（読み補正済み）と _display.txt（字幕用）
+出力: audio/lines/*.wav, audio/narration_brown_bear_full_<VER>.wav（gitに入れない）,
+      timeline/timeline_<VER>.json, timeline/subtitles_<VER>.srt
+"""
+
+import json
+import os
+import re
+import sys
+import urllib.parse
+import urllib.request
+import wave
+
+VOICEVOX_URL = "http://127.0.0.1:50021"
+SPEAKER_NAME = "玄野武宏"
+STYLE_NAME = "ノーマル"
+FALLBACK_SPEAKER_ID = 11
+SPEED_SCALE = 1.0          # 10分尺に収めるため標準速度
+FPS = 30
+GAP_BETWEEN_LINES_SEC = 0.45
+GAP_BETWEEN_CHAPTERS_SEC = 1.15
+TURN_PAUSE_SEC = 0.75      # 転換点の前の間（AGENTS.md: 0.65〜0.85秒）
+TURN_WORDS = ("だが", "ところが", "ただし", "しかし", "では、")
+TURN_BLOCKS = {"B30", "B36"}
+
+# 6部構成: ①導入 ②PHY ③HNT ④MOB/INT ⑤対戦 ⑥判定
+CHAPTERS = [("P1", 1, 4), ("P2", 5, 9), ("P3", 10, 19), ("P4", 20, 24), ("P5", 25, 33), ("P6", 34, 38)]
+
+BASE = "projects/brown_bear"
+VER = sys.argv[1] if len(sys.argv) > 1 else "v0_1"
+DISPLAY_TXT = f"{BASE}/script/narration_{VER}_display.txt"
+VOICEVOX_TXT = f"{BASE}/script/narration_{VER}_voicevox.txt"
+LINES_DIR = f"{BASE}/audio/lines"
+FULL_WAV = f"{BASE}/audio/narration_brown_bear_full_{VER}.wav"
+TIMELINE_JSON = f"{BASE}/timeline/timeline_{VER}.json"
+SRT_OUT = f"{BASE}/timeline/subtitles_{VER}.srt"
+
+
+def parse_blocks(path):
+    blocks, cur_id, cur = [], None, []
+    with open(path, encoding="utf-8") as f:
+        for raw in f:
+            line = raw.strip()
+            if not line or line.startswith("#"):
+                continue
+            m = re.match(r"^\[(B\d\d)\]$", line)
+            if m:
+                if cur_id:
+                    blocks.append((cur_id, "".join(cur)))
+                cur_id, cur = m.group(1), []
+            else:
+                cur.append(line)
+    if cur_id:
+        blocks.append((cur_id, "".join(cur)))
+    return blocks
+
+
+def chapter_of(bid):
+    n = int(bid[1:])
+    for name, a, b in CHAPTERS:
+        if a <= n <= b:
+            return name
+    return "P?"
+
+
+def get_json(path, method="GET", data=None):
+    req = urllib.request.Request(f"{VOICEVOX_URL}{path}", data=data, method=method,
+                                 headers={"Content-Type": "application/json"} if data else {})
+    with urllib.request.urlopen(req, timeout=180) as r:
+        return r.read()
+
+
+def resolve_speaker():
+    try:
+        for sp in json.loads(get_json("/speakers").decode("utf-8")):
+            if sp.get("name") == SPEAKER_NAME:
+                for st in sp.get("styles", []):
+                    if st.get("name") == STYLE_NAME:
+                        return st["id"]
+    except Exception as e:  # noqa: BLE001
+        print("speakers lookup failed:", e)
+    return FALLBACK_SPEAKER_ID
+
+
+def synth(text, out_wav, speaker):
+    query = json.loads(get_json("/audio_query?" + urllib.parse.urlencode({"text": text, "speaker": speaker}),
+                                method="POST").decode("utf-8"))
+    query["speedScale"] = SPEED_SCALE
+    query["volumeScale"] = 1.05
+    query["prePhonemeLength"] = 0.08
+    query["postPhonemeLength"] = 0.10
+    data = get_json("/synthesis?" + urllib.parse.urlencode({"speaker": speaker}), method="POST",
+                    data=json.dumps(query).encode("utf-8"))
+    with open(out_wav, "wb") as f:
+        f.write(data)
+    with wave.open(out_wav, "rb") as w:
+        return w.getnframes() / float(w.getframerate()), query["kana"]
+
+
+def srt_time(sec):
+    ms = int(round(sec * 1000))
+    return f"{ms // 3600000:02d}:{ms % 3600000 // 60000:02d}:{ms % 60000 // 1000:02d},{ms % 1000:03d}"
+
+
+def split_sentences(text):
+    parts = [p for p in re.split(r"(?<=[。？！])", text) if p.strip()]
+    return parts or [text]
+
+
+def main():
+    disp = parse_blocks(DISPLAY_TXT)
+    vv = dict(parse_blocks(VOICEVOX_TXT))
+    missing = [b for b, _ in disp if b not in vv]
+    if missing or len(vv) != len(disp):
+        sys.exit(f"display/voicevox のブロックが一致しません: {missing}")
+    for d in (LINES_DIR, os.path.dirname(TIMELINE_JSON)):
+        os.makedirs(d, exist_ok=True)
+
+    print("VOICEVOX Engine", get_json("/version").decode().strip(), "/ blocks:", len(disp))
+    speaker = resolve_speaker()
+    print("speaker id:", speaker)
+
+    records, pcm, params, cur, prev_ch = [], [], None, 0.30, None
+    for i, (bid, text) in enumerate(disp, 1):
+        ch = chapter_of(bid)
+        vtext = vv[bid]
+        if prev_ch is not None:
+            cur += GAP_BETWEEN_CHAPTERS_SEC if ch != prev_ch else GAP_BETWEEN_LINES_SEC
+            if bid in TURN_BLOCKS or vtext.startswith(TURN_WORDS):
+                cur += TURN_PAUSE_SEC - GAP_BETWEEN_LINES_SEC if ch == prev_ch else 0
+        prev_ch = ch
+        out = os.path.join(LINES_DIR, f"{bid}.wav")
+        dur, kana = synth(vtext, out, speaker)
+        print(f"[{i:02d}/{len(disp)}] {bid}: {dur:.2f}s")
+        with wave.open(out, "rb") as w:
+            params = params or w.getparams()
+            sw, nc, sr = w.getsampwidth(), w.getnchannels(), w.getframerate()
+            have = sum(len(c) for c in pcm) // (sw * nc)
+            need = int(round(cur * sr))
+            if need > have:
+                pcm.append(b"\x00" * ((need - have) * sw * nc))
+            pcm.append(w.readframes(w.getnframes()))
+        st, en = round(cur, 3), round(cur + dur, 3)
+        records.append({"id": bid, "chapter": ch, "start_sec": st, "end_sec": en,
+                        "start_frame": int(round(st * FPS)), "end_frame": int(round(en * FPS)),
+                        "duration_sec": round(dur, 3), "text": text, "voicevox_text": vtext, "kana": kana})
+        cur += dur
+
+    total = round(cur + 1.20, 3)
+    sw, nc, sr = params.sampwidth, params.nchannels, params.framerate
+    have = sum(len(c) for c in pcm) // (sw * nc)
+    end = int(round(total * sr))
+    if end > have:
+        pcm.append(b"\x00" * ((end - have) * sw * nc))
+    with wave.open(FULL_WAV, "wb") as out:
+        out.setparams(params)
+        out.writeframes(b"".join(pcm))
+
+    chapters = {}
+    for r in records:
+        c = chapters.setdefault(r["chapter"], {"start_frame": r["start_frame"], "end_frame": r["end_frame"]})
+        c["end_frame"] = r["end_frame"]
+    tl = {"project": "brown_bear", "version": VER, "speaker": f"{SPEAKER_NAME}・{STYLE_NAME} ({speaker})",
+          "speed_scale": SPEED_SCALE, "fps": FPS, "total_sec": total, "total_frames": int(round(total * FPS)),
+          "chapters": chapters, "lines": records}
+    with open(TIMELINE_JSON, "w", encoding="utf-8") as f:
+        json.dump(tl, f, ensure_ascii=False, indent=2)
+
+    # 字幕は文ごとに分け、ブロック内の時間を文字数で按分する
+    n = 0
+    with open(SRT_OUT, "w", encoding="utf-8") as f:
+        for r in records:
+            sents = split_sentences(r["text"])
+            total_chars = sum(len(s) for s in sents)
+            t = r["start_sec"]
+            for s in sents:
+                d = (r["end_sec"] - r["start_sec"]) * len(s) / total_chars
+                n += 1
+                f.write(f"{n}\n{srt_time(t)} --> {srt_time(t + d)}\n{s}\n\n")
+                t += d
+    print(f"DONE total {total:.2f}s")
+    print(json.dumps({k: round((v['end_frame'] - v['start_frame']) / FPS, 1) for k, v in chapters.items()}))
+
+
+if __name__ == "__main__":
+    main()

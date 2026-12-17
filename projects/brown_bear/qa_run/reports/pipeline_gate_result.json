@@ -1,0 +1,48 @@
+{
+  "stage": "pre-audio",
+  "project": "ecological-archive-10-brown-bear",
+  "items": [
+    {
+      "id": "CHK-01",
+      "kind": "AUTO",
+      "gate": "Gate 1",
+      "title": "収益化NGワード自動スキャン",
+      "status": "PASS",
+      "note": "検出=[]"
+    },
+    {
+      "id": "CHK-02",
+      "kind": "AUTO",
+      "gate": "Gate 2",
+      "title": "広域TTS誤読危険語スキャン",
+      "status": "PASS",
+      "note": "辞書未登録候補=[]"
+    },
+    {
+      "id": "CHK-03",
+      "kind": "SUBAGENT",
+      "gate": "Gate 0",
+      "title": "独立Gate 0監査（企画・感情曲線・削除テスト）",
+      "status": "FAIL",
+      "note": "missing: reports/gate0_planning_audit.md"
+    },
+    {
+      "id": "CHK-04",
+      "kind": "SUBAGENT",
+      "gate": "Gate 1",
+      "title": "独立Gate 1監査（数値・因果・知識台帳・伏線・反例）",
+      "status": "FAIL",
+      "note": "missing: reports/gate1_script_audit.md"
+    },
+    {
+      "id": "CHK-05",
+      "kind": "SUBAGENT",
+      "gate": "Gate 2",
+      "title": "独立TTS全行読み仮名監査",
+      "status": "FAIL",
+      "note": "missing: reports/gate2_tts_reading_audit.md"
+    }
+  ],
+  "full_mp4": null,
+  "short_mp4": null
+}
