@@ -4,7 +4,7 @@
 python3 - "$1" "$2" <<'PY'
 import json,subprocess,sys,os
 root,out=sys.argv[1],sys.argv[2]; os.makedirs(out+'/f',exist_ok=True)
-C=json.load(open('edit/cutlist_v0_2.json'))
+C=json.load(open('edit/cutlist_final.json'))
 def path(src):
     b=src.split('/')[-1]
     return f"{root}/footage/proxy/{b}" if src.startswith('media/') else f"{root}/assets/raw_footage_proxy/{b}"

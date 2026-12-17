@@ -113,7 +113,7 @@
    "cuts": [
     {
      "clip": "nps11",
-     "in_sec": 64,
+     "in_sec": 432,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 31.159,
@@ -122,7 +122,7 @@
     },
     {
      "clip": "nps11",
-     "in_sec": 432,
+     "in_sec": 436.5,
      "dur_sec": 2.1,
      "rate": 1.0,
      "start_sec": 35.159,
@@ -201,7 +201,7 @@
     },
     {
      "clip": "nps11",
-     "in_sec": 434.6,
+     "in_sec": 439.1,
      "dur_sec": 3.84,
      "rate": 1.0,
      "start_sec": 63.373,
@@ -218,7 +218,7 @@
    "cuts": [
     {
      "clip": "nps11",
-     "in_sec": 438.94,
+     "in_sec": 446,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 67.653,
@@ -273,7 +273,7 @@
     },
     {
      "clip": "cx16",
-     "in_sec": 0,
+     "in_sec": 5,
      "dur_sec": 19.78,
      "rate": 1.0,
      "panel": 2,
@@ -300,7 +300,7 @@
     },
     {
      "clip": "nps11",
-     "in_sec": 446,
+     "in_sec": 550,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 105.889,
@@ -318,7 +318,7 @@
     },
     {
      "clip": "nps11",
-     "in_sec": 550,
+     "in_sec": 22.7,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 113.889,
@@ -387,13 +387,13 @@
      "credit": "U.S. National Park Service / NPS-hosted; no explicit statement (federal work presumed PD; confirm credit before use)"
     },
     {
-     "clip": "nps07",
-     "in_sec": 8,
+     "clip": "cx04",
+     "in_sec": 23.37,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 140.065,
-     "src": "media/nps07.mp4",
-     "credit": "U.S. National Park Service / NPS-hosted; no explicit statement (federal work presumed PD; confirm credit before use)"
+     "src": "raw_footage_proxy/Grizzly_bears_Ursus_arctos_in_Alaska_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / CC BY 3.0（Commons APIで確認済）"
     },
     {
      "clip": "cx03",
@@ -413,13 +413,13 @@
    "component": "DietChart",
    "cuts": [
     {
-     "clip": "nps07",
-     "in_sec": 12.5,
+     "clip": "cx03",
+     "in_sec": 9.73,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 149.231,
-     "src": "media/nps07.mp4",
-     "credit": "U.S. National Park Service / NPS-hosted; no explicit statement (federal work presumed PD; confirm credit before use)"
+     "src": "raw_footage_proxy/Grizzly_bear_and_her_cubs_eating_grass_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / CC BY 3.0（Commons APIで確認済）"
     },
     {
      "clip": "cx02",
@@ -432,7 +432,7 @@
     },
     {
      "clip": "nps11",
-     "in_sec": 22.7,
+     "in_sec": 30,
      "dur_sec": 5.05,
      "rate": 1.0,
      "start_sec": 157.231,
@@ -449,7 +449,7 @@
    "cuts": [
     {
      "clip": "cx03",
-     "in_sec": 9.73,
+     "in_sec": 14.23,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 162.716,
@@ -467,7 +467,7 @@
     },
     {
      "clip": "cx03",
-     "in_sec": 14.23,
+     "in_sec": 18.73,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 170.716,
@@ -519,13 +519,13 @@
      "credit": "Wikimedia Commons（kota がダウンロード提供） / Public domain"
     },
     {
-     "clip": "cx06",
-     "in_sec": 0,
+     "clip": "cx02",
+     "in_sec": 16.5,
      "dur_sec": 4.55,
      "rate": 1.0,
      "start_sec": 190.633,
-     "src": "raw_footage_proxy/Grizbear512stream_720p.mp4",
-     "credit": "Wikimedia Commons（kota がダウンロード提供） / 未確認（Commonsページの Licensing 要確認）"
+     "src": "raw_footage_proxy/Brown_bear_fishing_for_salmon_--_Crescent_Lake_Alaska_-_August_2015_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / CC BY-SA 2.0（Commons APIで確認済）"
     }
    ]
   },
@@ -545,13 +545,13 @@
      "credit": "Wikimedia Commons（kota がダウンロード提供） / Public domain"
     },
     {
-     "clip": "cx06",
-     "in_sec": 2.0,
+     "clip": "cx02",
+     "in_sec": 21.0,
      "dur_sec": 4.0,
      "rate": 1.0,
      "start_sec": 199.628,
-     "src": "raw_footage_proxy/Grizbear512stream_720p.mp4",
-     "credit": "Wikimedia Commons（kota がダウンロード提供） / 未確認（Commonsページの Licensing 要確認）"
+     "src": "raw_footage_proxy/Brown_bear_fishing_for_salmon_--_Crescent_Lake_Alaska_-_August_2015_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / CC BY-SA 2.0（Commons APIで確認済）"
     },
     {
      "clip": "cx22",
@@ -678,7 +678,7 @@
    "cuts": [
     {
      "clip": "cx03",
-     "in_sec": 18.73,
+     "in_sec": 23.23,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 248.308,
@@ -696,7 +696,7 @@
     },
     {
      "clip": "cx03",
-     "in_sec": 23.23,
+     "in_sec": 27.73,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 256.308,
@@ -722,7 +722,7 @@
    "cuts": [
     {
      "clip": "nps11",
-     "in_sec": 30,
+     "in_sec": 432,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 263.137,
@@ -731,7 +731,7 @@
     },
     {
      "clip": "cx04",
-     "in_sec": 23.37,
+     "in_sec": 27.87,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 267.137,
@@ -740,7 +740,7 @@
     },
     {
      "clip": "nps11",
-     "in_sec": 64,
+     "in_sec": 436.5,
      "dur_sec": 1.68,
      "rate": 1.0,
      "start_sec": 271.137,
@@ -783,7 +783,7 @@
     },
     {
      "clip": "cx03",
-     "in_sec": 27.73,
+     "in_sec": 32.23,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 283.799,
@@ -810,7 +810,7 @@
     },
     {
      "clip": "cx03",
-     "in_sec": 32.23,
+     "in_sec": 36.73,
      "dur_sec": 4.72,
      "rate": 1.0,
      "start_sec": 295.799,
@@ -844,13 +844,13 @@
      "credit": "U.S. National Park Service / NPS-hosted; no explicit statement (federal work presumed PD; confirm credit before use)"
     },
     {
-     "clip": "nps07",
-     "in_sec": 17.0,
+     "clip": "cx04",
+     "in_sec": 32.37,
      "dur_sec": 5,
      "rate": 1.0,
      "start_sec": 311.254,
-     "src": "media/nps07.mp4",
-     "credit": "U.S. National Park Service / NPS-hosted; no explicit statement (federal work presumed PD; confirm credit before use)"
+     "src": "raw_footage_proxy/Grizzly_bears_Ursus_arctos_in_Alaska_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / CC BY 3.0（Commons APIで確認済）"
     },
     {
      "clip": "cx01",
@@ -889,7 +889,7 @@
    "cuts": [
     {
      "clip": "cx03",
-     "in_sec": 37.44,
+     "in_sec": 41.94,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 331.637,
@@ -907,7 +907,7 @@
     },
     {
      "clip": "cx03",
-     "in_sec": 41.94,
+     "in_sec": 46.44,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 339.637,
@@ -925,7 +925,7 @@
     },
     {
      "clip": "cx03",
-     "in_sec": 46.44,
+     "in_sec": 50.94,
      "dur_sec": 2.37,
      "rate": 1.0,
      "start_sec": 347.637,
@@ -961,13 +961,13 @@
      "credit": "U.S. National Park Service / NPS-hosted; no explicit statement (federal work presumed PD; confirm credit before use)"
     },
     {
-     "clip": "nps07",
-     "in_sec": 22.5,
+     "clip": "nps09",
+     "in_sec": 64,
      "dur_sec": 18.44,
      "rate": 1.0,
      "panel": 2,
      "start_sec": 350.445,
-     "src": "media/nps07.mp4",
+     "src": "media/nps09.mp4",
      "credit": "U.S. National Park Service / NPS-hosted; no explicit statement (federal work presumed PD; confirm credit before use)"
     }
    ]
@@ -980,7 +980,7 @@
    "cuts": [
     {
      "clip": "cx04",
-     "in_sec": 27.87,
+     "in_sec": 37.87,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 370.037,
@@ -1006,7 +1006,7 @@
    "cuts": [
     {
      "clip": "cx04",
-     "in_sec": 32.37,
+     "in_sec": 42.37,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 377.605,
@@ -1024,7 +1024,7 @@
     },
     {
      "clip": "cx04",
-     "in_sec": 36.87,
+     "in_sec": 46.87,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 385.605,
@@ -1094,7 +1094,7 @@
    "cuts": [
     {
      "clip": "cx04",
-     "in_sec": 41.37,
+     "in_sec": 51.37,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 410.136,
@@ -1121,7 +1121,7 @@
     },
     {
      "clip": "cx04",
-     "in_sec": 45.87,
+     "in_sec": 55.87,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 422.136,
@@ -1236,7 +1236,7 @@
     },
     {
      "clip": "nps11",
-     "in_sec": 432,
+     "in_sec": 438.68,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 462.883,
@@ -1245,7 +1245,7 @@
     },
     {
      "clip": "cx04",
-     "in_sec": 50.37,
+     "in_sec": 60.37,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 466.883,
@@ -1263,7 +1263,7 @@
     },
     {
      "clip": "nps11",
-     "in_sec": 436.5,
+     "in_sec": 446,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 474.883,
@@ -1272,7 +1272,7 @@
     },
     {
      "clip": "cx04",
-     "in_sec": 54.87,
+     "in_sec": 0.7,
      "dur_sec": 4.35,
      "rate": 1.0,
      "start_sec": 478.883,
@@ -1298,7 +1298,7 @@
     },
     {
      "clip": "cx04",
-     "in_sec": 59.72,
+     "in_sec": 5.55,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 487.985,
@@ -1316,7 +1316,7 @@
     },
     {
      "clip": "cx04",
-     "in_sec": 0.7,
+     "in_sec": 10.05,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 495.985,
@@ -1334,7 +1334,7 @@
     },
     {
      "clip": "cx04",
-     "in_sec": 5.2,
+     "in_sec": 14.55,
      "dur_sec": 4.56,
      "rate": 1.0,
      "start_sec": 503.985,
@@ -1451,7 +1451,7 @@
     },
     {
      "clip": "cx04",
-     "in_sec": 10.26,
+     "in_sec": 19.62,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 553.367,
@@ -1460,7 +1460,7 @@
     },
     {
      "clip": "nps11",
-     "in_sec": 446,
+     "in_sec": 550,
      "dur_sec": 3.19,
      "rate": 1.0,
      "start_sec": 557.367,
@@ -1477,7 +1477,7 @@
    "cuts": [
     {
      "clip": "nps11",
-     "in_sec": 550,
+     "in_sec": 22.7,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 562.556,
@@ -1495,7 +1495,7 @@
     },
     {
      "clip": "cx04",
-     "in_sec": 14.76,
+     "in_sec": 24.12,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 570.556,
@@ -1530,7 +1530,7 @@
     },
     {
      "clip": "cx03",
-     "in_sec": 49.31,
+     "in_sec": 53.81,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 584.545,
@@ -1556,7 +1556,7 @@
    "cuts": [
     {
      "clip": "nps11",
-     "in_sec": 64,
+     "in_sec": 432,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 591.527,
@@ -1583,7 +1583,7 @@
     },
     {
      "clip": "nps11",
-     "in_sec": 432,
+     "in_sec": 436.5,
      "dur_sec": 2.41,
      "rate": 1.0,
      "start_sec": 603.527,
