@@ -1,0 +1,1617 @@
+{
+ "version": "v0_2",
+ "fps": 30,
+ "total_sec": 607.737,
+ "blocks": [
+  {
+   "id": "B01",
+   "start_sec": 0.3,
+   "end_sec": 9.932,
+   "component": "QuickCut+HudStamp",
+   "cuts": [
+    {
+     "clip": "nps11",
+     "in_sec": 22,
+     "dur_sec": 2.5,
+     "rate": 1.0,
+     "start_sec": 0.3,
+     "src": "media/nps11.mp4",
+     "credit": "U.S. National Park Service / NPS-hosted; no explicit statement (federal work presumed PD; confirm credit before use)"
+    },
+    {
+     "clip": "cx02",
+     "in_sec": 0,
+     "dur_sec": 2.5,
+     "rate": 1.0,
+     "start_sec": 2.8,
+     "src": "raw_footage_proxy/Brown_bear_fishing_for_salmon_--_Crescent_Lake_Alaska_-_August_2015_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / CC BY-SA 2.0（Commons APIで確認済）"
+    },
+    {
+     "clip": "cx04",
+     "in_sec": 0,
+     "dur_sec": 2.5,
+     "rate": 1.0,
+     "start_sec": 5.3,
+     "src": "raw_footage_proxy/Grizzly_bears_Ursus_arctos_in_Alaska_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / CC BY 3.0（Commons APIで確認済）"
+    },
+    {
+     "clip": "nps05",
+     "in_sec": 6,
+     "dur_sec": 2.13,
+     "rate": 1.0,
+     "start_sec": 7.8,
+     "src": "media/nps05.mp4",
+     "credit": "U.S. National Park Service / NPS-hosted; no explicit statement (federal work presumed PD; confirm credit before use)"
+    }
+   ]
+  },
+  {
+   "id": "B02",
+   "start_sec": 10.682,
+   "end_sec": 23.439,
+   "component": "FloatingHudVideoScene",
+   "cuts": [
+    {
+     "clip": "cx01",
+     "in_sec": 0,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 10.682,
+     "src": "raw_footage_proxy/Brown_Bear_Ursus_arctos_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / Public domain（Commons APIで確認済）"
+    },
+    {
+     "clip": "nps10",
+     "in_sec": 40,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 14.682,
+     "src": "media/nps10.mp4",
+     "credit": "U.S. National Park Service / NPS-hosted; no explicit statement (federal work presumed PD; confirm credit before use)"
+    },
+    {
+     "clip": "cx01",
+     "in_sec": 4.5,
+     "dur_sec": 4.76,
+     "rate": 1.0,
+     "start_sec": 18.682,
+     "src": "raw_footage_proxy/Brown_Bear_Ursus_arctos_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / Public domain（Commons APIで確認済）"
+    }
+   ]
+  },
+  {
+   "id": "B03",
+   "start_sec": 23.889,
+   "end_sec": 32.924,
+   "component": "MysterySilhouette",
+   "cuts": [
+    {
+     "clip": "nps02",
+     "in_sec": 0,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 23.889,
+     "src": "media/nps02.mp4",
+     "credit": "U.S. National Park Service / Public domain (NPS, page states Copyright Info: Public domain)"
+    },
+    {
+     "clip": "nps11",
+     "in_sec": 30,
+     "dur_sec": 5.04,
+     "rate": 1.0,
+     "start_sec": 27.889,
+     "src": "media/nps11.mp4",
+     "credit": "U.S. National Park Service / NPS-hosted; no explicit statement (federal work presumed PD; confirm credit before use)"
+    }
+   ]
+  },
+  {
+   "id": "B04",
+   "start_sec": 33.374,
+   "end_sec": 39.838,
+   "component": "TitleOverVideo",
+   "cuts": [
+    {
+     "clip": "nps11",
+     "in_sec": 64,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 33.374,
+     "src": "media/nps11.mp4",
+     "credit": "U.S. National Park Service / NPS-hosted; no explicit statement (federal work presumed PD; confirm credit before use)"
+    },
+    {
+     "clip": "nps11",
+     "in_sec": 432,
+     "dur_sec": 2.46,
+     "rate": 1.0,
+     "start_sec": 37.374,
+     "src": "media/nps11.mp4",
+     "credit": "U.S. National Park Service / NPS-hosted; no explicit statement (federal work presumed PD; confirm credit before use)"
+    }
+   ]
+  },
+  {
+   "id": "B05",
+   "start_sec": 40.988,
+   "end_sec": 57.852,
+   "component": "TierRulesCard",
+   "cuts": [
+    {
+     "clip": "cx01",
+     "in_sec": 9.76,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 40.988,
+     "src": "raw_footage_proxy/Brown_Bear_Ursus_arctos_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / Public domain（Commons APIで確認済）"
+    },
+    {
+     "clip": "nps10",
+     "in_sec": 48,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 44.988,
+     "src": "media/nps10.mp4",
+     "credit": "U.S. National Park Service / NPS-hosted; no explicit statement (federal work presumed PD; confirm credit before use)"
+    },
+    {
+     "clip": "cx01",
+     "in_sec": 14.26,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 48.988,
+     "src": "raw_footage_proxy/Brown_Bear_Ursus_arctos_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / Public domain（Commons APIで確認済）"
+    },
+    {
+     "clip": "nps10",
+     "in_sec": 40.7,
+     "dur_sec": 4.86,
+     "rate": 1.0,
+     "start_sec": 52.988,
+     "src": "media/nps10.mp4",
+     "credit": "U.S. National Park Service / NPS-hosted; no explicit statement (federal work presumed PD; confirm credit before use)"
+    }
+   ]
+  },
+  {
+   "id": "B06",
+   "start_sec": 58.302,
+   "end_sec": 70.334,
+   "component": "OverlayStatusHud",
+   "cuts": [
+    {
+     "clip": "cx02",
+     "in_sec": 8.0,
+     "dur_sec": 4.0,
+     "rate": 0.5,
+     "start_sec": 58.302,
+     "src": "raw_footage_proxy/Brown_bear_fishing_for_salmon_--_Crescent_Lake_Alaska_-_August_2015_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / CC BY-SA 2.0（Commons APIで確認済）"
+    },
+    {
+     "clip": "cx02",
+     "in_sec": 3.0,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 62.302,
+     "src": "raw_footage_proxy/Brown_bear_fishing_for_salmon_--_Crescent_Lake_Alaska_-_August_2015_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / CC BY-SA 2.0（Commons APIで確認済）"
+    },
+    {
+     "clip": "nps11",
+     "in_sec": 434.96,
+     "dur_sec": 4.03,
+     "rate": 1.0,
+     "start_sec": 66.302,
+     "src": "media/nps11.mp4",
+     "credit": "U.S. National Park Service / NPS-hosted; no explicit statement (federal work presumed PD; confirm credit before use)"
+    }
+   ]
+  },
+  {
+   "id": "B07",
+   "start_sec": 70.784,
+   "end_sec": 84.32,
+   "component": "OverlayStatusHud",
+   "cuts": [
+    {
+     "clip": "nps11",
+     "in_sec": 439.5,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 70.784,
+     "src": "media/nps11.mp4",
+     "credit": "U.S. National Park Service / NPS-hosted; no explicit statement (federal work presumed PD; confirm credit before use)"
+    },
+    {
+     "clip": "cx02",
+     "in_sec": 7.5,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 74.784,
+     "src": "raw_footage_proxy/Brown_bear_fishing_for_salmon_--_Crescent_Lake_Alaska_-_August_2015_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / CC BY-SA 2.0（Commons APIで確認済）"
+    },
+    {
+     "clip": "cx04",
+     "in_sec": 3.0,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 78.784,
+     "src": "raw_footage_proxy/Grizzly_bears_Ursus_arctos_in_Alaska_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / CC BY 3.0（Commons APIで確認済）"
+    },
+    {
+     "clip": "nps11",
+     "in_sec": 446,
+     "dur_sec": 1.54,
+     "rate": 1.0,
+     "start_sec": 82.784,
+     "src": "media/nps11.mp4",
+     "credit": "U.S. National Park Service / NPS-hosted; no explicit statement (federal work presumed PD; confirm credit before use)"
+    }
+   ]
+  },
+  {
+   "id": "B08",
+   "start_sec": 85.07,
+   "end_sec": 105.689,
+   "component": "MultiVideoCompare",
+   "cuts": [
+    {
+     "clip": "cx01",
+     "in_sec": 18.76,
+     "dur_sec": 20.62,
+     "rate": 1.0,
+     "panel": 0,
+     "start_sec": 85.07,
+     "src": "raw_footage_proxy/Brown_Bear_Ursus_arctos_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / Public domain（Commons APIで確認済）"
+    },
+    {
+     "clip": "cx14",
+     "in_sec": 0,
+     "dur_sec": 20.62,
+     "rate": 1.0,
+     "panel": 1,
+     "start_sec": 85.07,
+     "src": "raw_footage_proxy/2017-10-01_AT_Wien_13_Hietzing_Tiergarten_Sch_nbrunn_Panthera_tigris_altaica_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / CC BY-SA 2.0"
+    },
+    {
+     "clip": "cx16",
+     "in_sec": 0,
+     "dur_sec": 20.62,
+     "rate": 1.0,
+     "panel": 2,
+     "start_sec": 85.07,
+     "src": "raw_footage_proxy/Die_Lebensr_ume_der_L_wen_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / CC BY 4.0"
+    }
+   ]
+  },
+  {
+   "id": "B09",
+   "start_sec": 106.139,
+   "end_sec": 127.611,
+   "component": "OverlayStatusHud(hideFinalTier)",
+   "cuts": [
+    {
+     "clip": "cx04",
+     "in_sec": 7.5,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 106.139,
+     "src": "raw_footage_proxy/Grizzly_bears_Ursus_arctos_in_Alaska_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / CC BY 3.0（Commons APIで確認済）"
+    },
+    {
+     "clip": "nps11",
+     "in_sec": 550,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 110.139,
+     "src": "media/nps11.mp4",
+     "credit": "U.S. National Park Service / NPS-hosted; no explicit statement (federal work presumed PD; confirm credit before use)"
+    },
+    {
+     "clip": "cx04",
+     "in_sec": 12.0,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 114.139,
+     "src": "raw_footage_proxy/Grizzly_bears_Ursus_arctos_in_Alaska_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / CC BY 3.0（Commons APIで確認済）"
+    },
+    {
+     "clip": "nps11",
+     "in_sec": 22.7,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 118.139,
+     "src": "media/nps11.mp4",
+     "credit": "U.S. National Park Service / NPS-hosted; no explicit statement (federal work presumed PD; confirm credit before use)"
+    },
+    {
+     "clip": "cx04",
+     "in_sec": 16.5,
+     "dur_sec": 5.47,
+     "rate": 1.0,
+     "start_sec": 122.139,
+     "src": "raw_footage_proxy/Grizzly_bears_Ursus_arctos_in_Alaska_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / CC BY 3.0（Commons APIで確認済）"
+    }
+   ]
+  },
+  {
+   "id": "B10",
+   "start_sec": 128.761,
+   "end_sec": 136.419,
+   "component": "SkillSlots",
+   "cuts": [
+    {
+     "clip": "nps10",
+     "in_sec": 48,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 128.761,
+     "src": "media/nps10.mp4",
+     "credit": "U.S. National Park Service / NPS-hosted; no explicit statement (federal work presumed PD; confirm credit before use)"
+    },
+    {
+     "clip": "cx01",
+     "in_sec": 0.7,
+     "dur_sec": 3.66,
+     "rate": 1.0,
+     "start_sec": 132.761,
+     "src": "raw_footage_proxy/Brown_Bear_Ursus_arctos_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / Public domain（Commons APIで確認済）"
+    }
+   ]
+  },
+  {
+   "id": "B11",
+   "start_sec": 136.869,
+   "end_sec": 153.883,
+   "component": "SkillPopup",
+   "cuts": [
+    {
+     "clip": "cx03",
+     "in_sec": 0,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 136.869,
+     "src": "raw_footage_proxy/Grizzly_bear_and_her_cubs_eating_grass_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / CC BY 3.0（Commons APIで確認済）"
+    },
+    {
+     "clip": "nps09",
+     "in_sec": 48,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 140.869,
+     "src": "media/nps09.mp4",
+     "credit": "U.S. National Park Service / NPS-hosted; no explicit statement (federal work presumed PD; confirm credit before use)"
+    },
+    {
+     "clip": "nps07",
+     "in_sec": 8,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 144.869,
+     "src": "media/nps07.mp4",
+     "credit": "U.S. National Park Service / NPS-hosted; no explicit statement (federal work presumed PD; confirm credit before use)"
+    },
+    {
+     "clip": "cx03",
+     "in_sec": 4.5,
+     "dur_sec": 5.01,
+     "rate": 1.0,
+     "start_sec": 148.869,
+     "src": "raw_footage_proxy/Grizzly_bear_and_her_cubs_eating_grass_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / CC BY 3.0（Commons APIで確認済）"
+    }
+   ]
+  },
+  {
+   "id": "B12",
+   "start_sec": 154.333,
+   "end_sec": 167.687,
+   "component": "DietChart",
+   "cuts": [
+    {
+     "clip": "nps07",
+     "in_sec": 12.5,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 154.333,
+     "src": "media/nps07.mp4",
+     "credit": "U.S. National Park Service / NPS-hosted; no explicit statement (federal work presumed PD; confirm credit before use)"
+    },
+    {
+     "clip": "cx02",
+     "in_sec": 12.0,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 158.333,
+     "src": "raw_footage_proxy/Brown_bear_fishing_for_salmon_--_Crescent_Lake_Alaska_-_August_2015_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / CC BY-SA 2.0（Commons APIで確認済）"
+    },
+    {
+     "clip": "nps11",
+     "in_sec": 30,
+     "dur_sec": 5.35,
+     "rate": 1.0,
+     "start_sec": 162.333,
+     "src": "media/nps11.mp4",
+     "credit": "U.S. National Park Service / NPS-hosted; no explicit statement (federal work presumed PD; confirm credit before use)"
+    }
+   ]
+  },
+  {
+   "id": "B13",
+   "start_sec": 168.137,
+   "end_sec": 183.849,
+   "component": "VideoOnly",
+   "cuts": [
+    {
+     "clip": "cx03",
+     "in_sec": 10.01,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 168.137,
+     "src": "raw_footage_proxy/Grizzly_bear_and_her_cubs_eating_grass_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / CC BY 3.0（Commons APIで確認済）"
+    },
+    {
+     "clip": "nps09",
+     "in_sec": 52.5,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 172.137,
+     "src": "media/nps09.mp4",
+     "credit": "U.S. National Park Service / NPS-hosted; no explicit statement (federal work presumed PD; confirm credit before use)"
+    },
+    {
+     "clip": "cx03",
+     "in_sec": 14.51,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 176.137,
+     "src": "raw_footage_proxy/Grizzly_bear_and_her_cubs_eating_grass_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / CC BY 3.0（Commons APIで確認済）"
+    },
+    {
+     "clip": "nps09",
+     "in_sec": 57.0,
+     "dur_sec": 3.71,
+     "rate": 1.0,
+     "start_sec": 180.137,
+     "src": "media/nps09.mp4",
+     "credit": "U.S. National Park Service / NPS-hosted; no explicit statement (federal work presumed PD; confirm credit before use)"
+    }
+   ]
+  },
+  {
+   "id": "B14",
+   "start_sec": 184.299,
+   "end_sec": 201.313,
+   "component": "SkillPopup+PinP",
+   "cuts": [
+    {
+     "clip": "cx22",
+     "in_sec": 115.0,
+     "dur_sec": 4.0,
+     "rate": 1.0,
+     "start_sec": 184.299,
+     "src": "raw_footage_proxy/Wolf_b-roll_footage_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / Public domain"
+    },
+    {
+     "clip": "cx22",
+     "in_sec": 125.0,
+     "dur_sec": 4.0,
+     "rate": 1.0,
+     "start_sec": 188.299,
+     "src": "raw_footage_proxy/Wolf_b-roll_footage_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / Public domain"
+    },
+    {
+     "clip": "cx22",
+     "in_sec": 0,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 192.299,
+     "src": "raw_footage_proxy/Wolf_b-roll_footage_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / Public domain"
+    },
+    {
+     "clip": "cx06",
+     "in_sec": 0,
+     "dur_sec": 5.01,
+     "rate": 1.0,
+     "start_sec": 196.299,
+     "src": "raw_footage_proxy/Grizbear512stream_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / 未確認（Commonsページの Licensing 要確認）"
+    }
+   ]
+  },
+  {
+   "id": "B15",
+   "start_sec": 201.763,
+   "end_sec": 213.667,
+   "component": "MultiVideoCompare(仕留める側/奪う側)",
+   "cuts": [
+    {
+     "clip": "cx22",
+     "in_sec": 135.0,
+     "dur_sec": 4.0,
+     "rate": 1.0,
+     "start_sec": 201.763,
+     "src": "raw_footage_proxy/Wolf_b-roll_footage_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / Public domain"
+    },
+    {
+     "clip": "cx06",
+     "in_sec": 2.0,
+     "dur_sec": 4.0,
+     "rate": 1.0,
+     "start_sec": 205.763,
+     "src": "raw_footage_proxy/Grizbear512stream_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / 未確認（Commonsページの Licensing 要確認）"
+    },
+    {
+     "clip": "cx22",
+     "in_sec": 60,
+     "dur_sec": 3.9,
+     "rate": 1.0,
+     "start_sec": 209.763,
+     "src": "raw_footage_proxy/Wolf_b-roll_footage_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / Public domain"
+    }
+   ]
+  },
+  {
+   "id": "B16",
+   "start_sec": 214.117,
+   "end_sec": 231.151,
+   "component": "SkillPopup+BedRestHud",
+   "cuts": [
+    {
+     "clip": "nps05",
+     "in_sec": 8.63,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 214.117,
+     "src": "media/nps05.mp4",
+     "credit": "U.S. National Park Service / NPS-hosted; no explicit statement (federal work presumed PD; confirm credit before use)"
+    },
+    {
+     "clip": "nps01",
+     "in_sec": 2,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 218.117,
+     "src": "media/nps01.mp4",
+     "credit": "U.S. National Park Service / Public domain (NPS, page states Copyright Info: Public domain)"
+    },
+    {
+     "clip": "nps05",
+     "in_sec": 13.13,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 222.117,
+     "src": "media/nps05.mp4",
+     "credit": "U.S. National Park Service / NPS-hosted; no explicit statement (federal work presumed PD; confirm credit before use)"
+    },
+    {
+     "clip": "nps01",
+     "in_sec": 6.5,
+     "dur_sec": 5.03,
+     "rate": 1.0,
+     "start_sec": 226.117,
+     "src": "media/nps01.mp4",
+     "credit": "U.S. National Park Service / Public domain (NPS, page states Copyright Info: Public domain)"
+    }
+   ]
+  },
+  {
+   "id": "B17",
+   "start_sec": 231.601,
+   "end_sec": 254.876,
+   "component": "SpeciesLabel",
+   "cuts": [
+    {
+     "clip": "nps01",
+     "in_sec": 12.03,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 231.601,
+     "src": "media/nps01.mp4",
+     "credit": "U.S. National Park Service / Public domain (NPS, page states Copyright Info: Public domain)"
+    },
+    {
+     "clip": "nps05",
+     "in_sec": 17.63,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 235.601,
+     "src": "media/nps05.mp4",
+     "credit": "U.S. National Park Service / NPS-hosted; no explicit statement (federal work presumed PD; confirm credit before use)"
+    },
+    {
+     "clip": "nps01",
+     "in_sec": 16.53,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 239.601,
+     "src": "media/nps01.mp4",
+     "credit": "U.S. National Park Service / Public domain (NPS, page states Copyright Info: Public domain)"
+    },
+    {
+     "clip": "nps05",
+     "in_sec": 22.13,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 243.601,
+     "src": "media/nps05.mp4",
+     "credit": "U.S. National Park Service / NPS-hosted; no explicit statement (federal work presumed PD; confirm credit before use)"
+    },
+    {
+     "clip": "nps01",
+     "in_sec": 21.03,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 247.601,
+     "src": "media/nps01.mp4",
+     "credit": "U.S. National Park Service / Public domain (NPS, page states Copyright Info: Public domain)"
+    },
+    {
+     "clip": "nps05",
+     "in_sec": 26.63,
+     "dur_sec": 3.28,
+     "rate": 1.0,
+     "start_sec": 251.601,
+     "src": "media/nps05.mp4",
+     "credit": "U.S. National Park Service / NPS-hosted; no explicit statement (federal work presumed PD; confirm credit before use)"
+    }
+   ]
+  },
+  {
+   "id": "B18",
+   "start_sec": 255.326,
+   "end_sec": 270.035,
+   "component": "VideoOnly",
+   "cuts": [
+    {
+     "clip": "cx03",
+     "in_sec": 19.01,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 255.326,
+     "src": "raw_footage_proxy/Grizzly_bear_and_her_cubs_eating_grass_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / CC BY 3.0（Commons APIで確認済）"
+    },
+    {
+     "clip": "nps09",
+     "in_sec": 64,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 259.326,
+     "src": "media/nps09.mp4",
+     "credit": "U.S. National Park Service / NPS-hosted; no explicit statement (federal work presumed PD; confirm credit before use)"
+    },
+    {
+     "clip": "cx03",
+     "in_sec": 23.51,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 263.326,
+     "src": "raw_footage_proxy/Grizzly_bear_and_her_cubs_eating_grass_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / CC BY 3.0（Commons APIで確認済）"
+    },
+    {
+     "clip": "nps09",
+     "in_sec": 68.5,
+     "dur_sec": 2.71,
+     "rate": 1.0,
+     "start_sec": 267.326,
+     "src": "media/nps09.mp4",
+     "credit": "U.S. National Park Service / NPS-hosted; no explicit statement (federal work presumed PD; confirm credit before use)"
+    }
+   ]
+  },
+  {
+   "id": "B19",
+   "start_sec": 270.485,
+   "end_sec": 280.299,
+   "component": "SkillCards3",
+   "cuts": [
+    {
+     "clip": "nps11",
+     "in_sec": 64,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 270.485,
+     "src": "media/nps11.mp4",
+     "credit": "U.S. National Park Service / NPS-hosted; no explicit statement (federal work presumed PD; confirm credit before use)"
+    },
+    {
+     "clip": "cx04",
+     "in_sec": 22.47,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 274.485,
+     "src": "raw_footage_proxy/Grizzly_bears_Ursus_arctos_in_Alaska_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / CC BY 3.0（Commons APIで確認済）"
+    },
+    {
+     "clip": "nps11",
+     "in_sec": 432,
+     "dur_sec": 1.81,
+     "rate": 1.0,
+     "start_sec": 278.485,
+     "src": "media/nps11.mp4",
+     "credit": "U.S. National Park Service / NPS-hosted; no explicit statement (federal work presumed PD; confirm credit before use)"
+    }
+   ]
+  },
+  {
+   "id": "B20",
+   "start_sec": 281.449,
+   "end_sec": 287.017,
+   "component": "BottleneckBadge",
+   "cuts": [
+    {
+     "clip": "nps10",
+     "in_sec": 40.7,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 281.449,
+     "src": "media/nps10.mp4",
+     "credit": "U.S. National Park Service / NPS-hosted; no explicit statement (federal work presumed PD; confirm credit before use)"
+    },
+    {
+     "clip": "cx01",
+     "in_sec": 4.86,
+     "dur_sec": 1.57,
+     "rate": 1.0,
+     "start_sec": 285.449,
+     "src": "raw_footage_proxy/Brown_Bear_Ursus_arctos_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / Public domain（Commons APIで確認済）"
+    }
+   ]
+  },
+  {
+   "id": "B21",
+   "start_sec": 287.467,
+   "end_sec": 308.661,
+   "component": "PatchNotesCard(NERF)",
+   "cuts": [
+    {
+     "clip": "cx01",
+     "in_sec": 6.93,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 287.467,
+     "src": "raw_footage_proxy/Brown_Bear_Ursus_arctos_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / Public domain（Commons APIで確認済）"
+    },
+    {
+     "clip": "cx03",
+     "in_sec": 28.01,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 291.467,
+     "src": "raw_footage_proxy/Grizzly_bear_and_her_cubs_eating_grass_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / CC BY 3.0（Commons APIで確認済）"
+    },
+    {
+     "clip": "nps10",
+     "in_sec": 48,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 295.467,
+     "src": "media/nps10.mp4",
+     "credit": "U.S. National Park Service / NPS-hosted; no explicit statement (federal work presumed PD; confirm credit before use)"
+    },
+    {
+     "clip": "cx01",
+     "in_sec": 11.43,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 299.467,
+     "src": "raw_footage_proxy/Brown_Bear_Ursus_arctos_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / Public domain（Commons APIで確認済）"
+    },
+    {
+     "clip": "cx03",
+     "in_sec": 32.51,
+     "dur_sec": 5.19,
+     "rate": 1.0,
+     "start_sec": 303.467,
+     "src": "raw_footage_proxy/Grizzly_bear_and_her_cubs_eating_grass_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / CC BY 3.0（Commons APIで確認済）"
+    }
+   ]
+  },
+  {
+   "id": "B22",
+   "start_sec": 309.111,
+   "end_sec": 337.229,
+   "component": "VideoOnly(数字テロップのみ)",
+   "cuts": [
+    {
+     "clip": "nps02",
+     "in_sec": 4.5,
+     "dur_sec": 5,
+     "rate": 1.0,
+     "start_sec": 309.111,
+     "src": "media/nps02.mp4",
+     "credit": "U.S. National Park Service / Public domain (NPS, page states Copyright Info: Public domain)"
+    },
+    {
+     "clip": "nps09",
+     "in_sec": 114,
+     "dur_sec": 5,
+     "rate": 1.0,
+     "start_sec": 314.111,
+     "src": "media/nps09.mp4",
+     "credit": "U.S. National Park Service / NPS-hosted; no explicit statement (federal work presumed PD; confirm credit before use)"
+    },
+    {
+     "clip": "nps07",
+     "in_sec": 17.0,
+     "dur_sec": 5,
+     "rate": 1.0,
+     "start_sec": 319.111,
+     "src": "media/nps07.mp4",
+     "credit": "U.S. National Park Service / NPS-hosted; no explicit statement (federal work presumed PD; confirm credit before use)"
+    },
+    {
+     "clip": "cx01",
+     "in_sec": 15.93,
+     "dur_sec": 5,
+     "rate": 1.0,
+     "start_sec": 324.111,
+     "src": "raw_footage_proxy/Brown_Bear_Ursus_arctos_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / Public domain（Commons APIで確認済）"
+    },
+    {
+     "clip": "nps02",
+     "in_sec": 10.0,
+     "dur_sec": 5,
+     "rate": 1.0,
+     "start_sec": 329.111,
+     "src": "media/nps02.mp4",
+     "credit": "U.S. National Park Service / Public domain (NPS, page states Copyright Info: Public domain)"
+    },
+    {
+     "clip": "nps09",
+     "in_sec": 248,
+     "dur_sec": 3.12,
+     "rate": 1.0,
+     "start_sec": 334.111,
+     "src": "media/nps09.mp4",
+     "credit": "U.S. National Park Service / NPS-hosted; no explicit statement (federal work presumed PD; confirm credit before use)"
+    }
+   ]
+  },
+  {
+   "id": "B23",
+   "start_sec": 337.679,
+   "end_sec": 355.001,
+   "component": "VideoOnly",
+   "cuts": [
+    {
+     "clip": "cx03",
+     "in_sec": 38.21,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 337.679,
+     "src": "raw_footage_proxy/Grizzly_bear_and_her_cubs_eating_grass_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / CC BY 3.0（Commons APIで確認済）"
+    },
+    {
+     "clip": "nps09",
+     "in_sec": 251.62,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 341.679,
+     "src": "media/nps09.mp4",
+     "credit": "U.S. National Park Service / NPS-hosted; no explicit statement (federal work presumed PD; confirm credit before use)"
+    },
+    {
+     "clip": "cx03",
+     "in_sec": 42.71,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 345.679,
+     "src": "raw_footage_proxy/Grizzly_bear_and_her_cubs_eating_grass_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / CC BY 3.0（Commons APIで確認済）"
+    },
+    {
+     "clip": "nps09",
+     "in_sec": 256.12,
+     "dur_sec": 5.32,
+     "rate": 1.0,
+     "start_sec": 349.679,
+     "src": "media/nps09.mp4",
+     "credit": "U.S. National Park Service / NPS-hosted; no explicit statement (federal work presumed PD; confirm credit before use)"
+    }
+   ]
+  },
+  {
+   "id": "B24",
+   "start_sec": 355.451,
+   "end_sec": 374.278,
+   "component": "MultiVideoCompare",
+   "cuts": [
+    {
+     "clip": "cx02",
+     "in_sec": 0.7,
+     "dur_sec": 18.83,
+     "rate": 1.0,
+     "panel": 0,
+     "start_sec": 355.451,
+     "src": "raw_footage_proxy/Brown_bear_fishing_for_salmon_--_Crescent_Lake_Alaska_-_August_2015_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / CC BY-SA 2.0（Commons APIで確認済）"
+    },
+    {
+     "clip": "nps10",
+     "in_sec": 48,
+     "dur_sec": 18.83,
+     "rate": 1.0,
+     "panel": 1,
+     "start_sec": 355.451,
+     "src": "media/nps10.mp4",
+     "credit": "U.S. National Park Service / NPS-hosted; no explicit statement (federal work presumed PD; confirm credit before use)"
+    },
+    {
+     "clip": "nps07",
+     "in_sec": 22.5,
+     "dur_sec": 18.83,
+     "rate": 1.0,
+     "panel": 2,
+     "start_sec": 355.451,
+     "src": "media/nps07.mp4",
+     "credit": "U.S. National Park Service / NPS-hosted; no explicit statement (federal work presumed PD; confirm credit before use)"
+    }
+   ]
+  },
+  {
+   "id": "B25",
+   "start_sec": 375.428,
+   "end_sec": 381.892,
+   "component": "MatchupTeaser",
+   "cuts": [
+    {
+     "clip": "cx04",
+     "in_sec": 26.97,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 375.428,
+     "src": "raw_footage_proxy/Grizzly_bears_Ursus_arctos_in_Alaska_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / CC BY 3.0（Commons APIで確認済）"
+    },
+    {
+     "clip": "cx22",
+     "in_sec": 64.4,
+     "dur_sec": 2.46,
+     "rate": 1.0,
+     "start_sec": 379.428,
+     "src": "raw_footage_proxy/Wolf_b-roll_footage_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / Public domain"
+    }
+   ]
+  },
+  {
+   "id": "B26",
+   "start_sec": 382.342,
+   "end_sec": 398.865,
+   "component": "MatchupCard",
+   "cuts": [
+    {
+     "clip": "cx04",
+     "in_sec": 31.47,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 382.342,
+     "src": "raw_footage_proxy/Grizzly_bears_Ursus_arctos_in_Alaska_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / CC BY 3.0（Commons APIで確認済）"
+    },
+    {
+     "clip": "cx22",
+     "in_sec": 67.37,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 386.342,
+     "src": "raw_footage_proxy/Wolf_b-roll_footage_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / Public domain"
+    },
+    {
+     "clip": "cx04",
+     "in_sec": 35.97,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 390.342,
+     "src": "raw_footage_proxy/Grizzly_bears_Ursus_arctos_in_Alaska_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / CC BY 3.0（Commons APIで確認済）"
+    },
+    {
+     "clip": "cx22",
+     "in_sec": 71.87,
+     "dur_sec": 4.52,
+     "rate": 1.0,
+     "start_sec": 394.342,
+     "src": "raw_footage_proxy/Wolf_b-roll_footage_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / Public domain"
+    }
+   ]
+  },
+  {
+   "id": "B27",
+   "start_sec": 399.315,
+   "end_sec": 414.248,
+   "component": "VideoOnly",
+   "cuts": [
+    {
+     "clip": "cx22",
+     "in_sec": 76.89,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 399.315,
+     "src": "raw_footage_proxy/Wolf_b-roll_footage_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / Public domain"
+    },
+    {
+     "clip": "nps19",
+     "in_sec": 0,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 403.315,
+     "src": "media/nps19.mp4",
+     "credit": "U.S. National Park Service / Public domain (NPS, page states Copyright Info: Public domain)"
+    },
+    {
+     "clip": "nps20",
+     "in_sec": 0,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 407.315,
+     "src": "media/nps20.mp4",
+     "credit": "U.S. National Park Service / Public domain (NPS, page states Copyright Info: Public domain)"
+    },
+    {
+     "clip": "cx22",
+     "in_sec": 81.39,
+     "dur_sec": 2.93,
+     "rate": 1.0,
+     "start_sec": 411.315,
+     "src": "raw_footage_proxy/Wolf_b-roll_footage_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / Public domain"
+    }
+   ]
+  },
+  {
+   "id": "B28",
+   "start_sec": 414.698,
+   "end_sec": 438.709,
+   "component": "MatchupCard",
+   "cuts": [
+    {
+     "clip": "cx04",
+     "in_sec": 40.47,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 414.698,
+     "src": "raw_footage_proxy/Grizzly_bears_Ursus_arctos_in_Alaska_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / CC BY 3.0（Commons APIで確認済）"
+    },
+    {
+     "clip": "cx10",
+     "in_sec": 0,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 418.698,
+     "src": "raw_footage_proxy/Polar_Bear_Lunch_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / CC BY 2.0"
+    },
+    {
+     "clip": "cx12",
+     "in_sec": 0,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 422.698,
+     "src": "raw_footage_proxy/Polar_bears_in_Alaska_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / CC BY 3.0"
+    },
+    {
+     "clip": "cx04",
+     "in_sec": 44.97,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 426.698,
+     "src": "raw_footage_proxy/Grizzly_bears_Ursus_arctos_in_Alaska_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / CC BY 3.0（Commons APIで確認済）"
+    },
+    {
+     "clip": "cx10",
+     "in_sec": 4.5,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 430.698,
+     "src": "raw_footage_proxy/Polar_Bear_Lunch_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / CC BY 2.0"
+    },
+    {
+     "clip": "cx12",
+     "in_sec": 4.5,
+     "dur_sec": 4.01,
+     "rate": 1.0,
+     "start_sec": 434.698,
+     "src": "raw_footage_proxy/Polar_bears_in_Alaska_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / CC BY 3.0"
+    }
+   ]
+  },
+  {
+   "id": "B29",
+   "start_sec": 439.159,
+   "end_sec": 456.108,
+   "component": "RoleTeaser",
+   "cuts": [
+    {
+     "clip": "cx05",
+     "in_sec": 0,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 439.159,
+     "src": "raw_footage_proxy/Brown_bears_play_fighting_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / Public domain（Commons APIで確認済）"
+    },
+    {
+     "clip": "cx10",
+     "in_sec": 9.0,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 443.159,
+     "src": "raw_footage_proxy/Polar_Bear_Lunch_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / CC BY 2.0"
+    },
+    {
+     "clip": "cx05",
+     "in_sec": 4.5,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 447.159,
+     "src": "raw_footage_proxy/Brown_bears_play_fighting_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / Public domain（Commons APIで確認済）"
+    },
+    {
+     "clip": "cx10",
+     "in_sec": 13.5,
+     "dur_sec": 4.95,
+     "rate": 1.0,
+     "start_sec": 451.159,
+     "src": "raw_footage_proxy/Polar_Bear_Lunch_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "id": "B30",
+   "start_sec": 456.858,
+   "end_sec": 462.298,
+   "component": "SilhouetteReveal",
+   "cuts": [
+    {
+     "clip": "cx13",
+     "in_sec": 21.0,
+     "dur_sec": 3.0,
+     "rate": 0.5,
+     "start_sec": 456.858,
+     "src": "raw_footage_proxy/Releasing_a_Siberian_tiger_in_Russia_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / CC BY 3.0"
+    },
+    {
+     "clip": "cx13",
+     "in_sec": 0,
+     "dur_sec": 5.44,
+     "rate": 1.0,
+     "panel": 0,
+     "start_sec": 456.858,
+     "src": "raw_footage_proxy/Releasing_a_Siberian_tiger_in_Russia_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / CC BY 3.0"
+    }
+   ]
+  },
+  {
+   "id": "B31",
+   "start_sec": 462.748,
+   "end_sec": 487.548,
+   "component": "MatchupCard",
+   "cuts": [
+    {
+     "clip": "cx13",
+     "in_sec": 0.7,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 462.748,
+     "src": "raw_footage_proxy/Releasing_a_Siberian_tiger_in_Russia_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / CC BY 3.0"
+    },
+    {
+     "clip": "nps11",
+     "in_sec": 434.31,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 466.748,
+     "src": "media/nps11.mp4",
+     "credit": "U.S. National Park Service / NPS-hosted; no explicit statement (federal work presumed PD; confirm credit before use)"
+    },
+    {
+     "clip": "cx04",
+     "in_sec": 49.47,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 470.748,
+     "src": "raw_footage_proxy/Grizzly_bears_Ursus_arctos_in_Alaska_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / CC BY 3.0（Commons APIで確認済）"
+    },
+    {
+     "clip": "cx13",
+     "in_sec": 0.7,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 474.748,
+     "src": "raw_footage_proxy/Releasing_a_Siberian_tiger_in_Russia_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / CC BY 3.0"
+    },
+    {
+     "clip": "nps11",
+     "in_sec": 438.81,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 478.748,
+     "src": "media/nps11.mp4",
+     "credit": "U.S. National Park Service / NPS-hosted; no explicit statement (federal work presumed PD; confirm credit before use)"
+    },
+    {
+     "clip": "cx04",
+     "in_sec": 53.97,
+     "dur_sec": 4.8,
+     "rate": 1.0,
+     "start_sec": 482.748,
+     "src": "raw_footage_proxy/Grizzly_bears_Ursus_arctos_in_Alaska_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / CC BY 3.0（Commons APIで確認済）"
+    }
+   ]
+  },
+  {
+   "id": "B32",
+   "start_sec": 488.298,
+   "end_sec": 511.583,
+   "component": "MatchupCard+Telop",
+   "cuts": [
+    {
+     "clip": "cx13",
+     "in_sec": 0.7,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 488.298,
+     "src": "raw_footage_proxy/Releasing_a_Siberian_tiger_in_Russia_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / CC BY 3.0"
+    },
+    {
+     "clip": "cx04",
+     "in_sec": 59.27,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 492.298,
+     "src": "raw_footage_proxy/Grizzly_bears_Ursus_arctos_in_Alaska_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / CC BY 3.0（Commons APIで確認済）"
+    },
+    {
+     "clip": "cx13",
+     "in_sec": 0.7,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 496.298,
+     "src": "raw_footage_proxy/Releasing_a_Siberian_tiger_in_Russia_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / CC BY 3.0"
+    },
+    {
+     "clip": "cx04",
+     "in_sec": 0.7,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 500.298,
+     "src": "raw_footage_proxy/Grizzly_bears_Ursus_arctos_in_Alaska_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / CC BY 3.0（Commons APIで確認済）"
+    },
+    {
+     "clip": "cx13",
+     "in_sec": 0.7,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 504.298,
+     "src": "raw_footage_proxy/Releasing_a_Siberian_tiger_in_Russia_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / CC BY 3.0"
+    },
+    {
+     "clip": "cx04",
+     "in_sec": 5.2,
+     "dur_sec": 3.29,
+     "rate": 1.0,
+     "start_sec": 508.298,
+     "src": "raw_footage_proxy/Grizzly_bears_Ursus_arctos_in_Alaska_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / CC BY 3.0（Commons APIで確認済）"
+    }
+   ]
+  },
+  {
+   "id": "B33",
+   "start_sec": 512.033,
+   "end_sec": 530.049,
+   "component": "ConditionBar",
+   "cuts": [
+    {
+     "clip": "cx05",
+     "in_sec": 9.0,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 512.033,
+     "src": "raw_footage_proxy/Brown_bears_play_fighting_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / Public domain（Commons APIで確認済）"
+    },
+    {
+     "clip": "cx13",
+     "in_sec": 0.7,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 516.033,
+     "src": "raw_footage_proxy/Releasing_a_Siberian_tiger_in_Russia_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / CC BY 3.0"
+    },
+    {
+     "clip": "cx05",
+     "in_sec": 13.5,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 520.033,
+     "src": "raw_footage_proxy/Brown_bears_play_fighting_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / Public domain（Commons APIで確認済）"
+    },
+    {
+     "clip": "cx13",
+     "in_sec": 0.7,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 524.033,
+     "src": "raw_footage_proxy/Releasing_a_Siberian_tiger_in_Russia_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / CC BY 3.0"
+    },
+    {
+     "clip": "cx05",
+     "in_sec": 18.0,
+     "dur_sec": 2.02,
+     "rate": 1.0,
+     "start_sec": 528.033,
+     "src": "raw_footage_proxy/Brown_bears_play_fighting_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / Public domain（Commons APIで確認済）"
+    }
+   ]
+  },
+  {
+   "id": "B34",
+   "start_sec": 531.199,
+   "end_sec": 551.402,
+   "component": "MultiVideoCompare+WeightBar",
+   "cuts": [
+    {
+     "clip": "cx01",
+     "in_sec": 0.7,
+     "dur_sec": 20.2,
+     "rate": 1.0,
+     "panel": 0,
+     "start_sec": 531.199,
+     "src": "raw_footage_proxy/Brown_Bear_Ursus_arctos_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / Public domain（Commons APIで確認済）"
+    },
+    {
+     "clip": "cx20",
+     "in_sec": 0,
+     "dur_sec": 20.2,
+     "rate": 1.0,
+     "panel": 1,
+     "start_sec": 531.199,
+     "src": "raw_footage_proxy/Hippos_in_the_Hluhluwe-Umfolozi_Game_Reserve_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / CC BY-SA 3.0（Commons APIで確認済）"
+    },
+    {
+     "clip": "cx19",
+     "in_sec": 0,
+     "dur_sec": 20.2,
+     "rate": 1.0,
+     "panel": 2,
+     "start_sec": 531.199,
+     "src": "raw_footage_proxy/Elephants_Mana_Pools_National_Park_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / CC BY 3.0"
+    }
+   ]
+  },
+  {
+   "id": "B35",
+   "start_sec": 551.852,
+   "end_sec": 562.689,
+   "component": "RoleVerdictCard",
+   "cuts": [
+    {
+     "clip": "cx05",
+     "in_sec": 20.52,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 551.852,
+     "src": "raw_footage_proxy/Brown_bears_play_fighting_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / Public domain（Commons APIで確認済）"
+    },
+    {
+     "clip": "cx04",
+     "in_sec": 8.99,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 555.852,
+     "src": "raw_footage_proxy/Grizzly_bears_Ursus_arctos_in_Alaska_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / CC BY 3.0（Commons APIで確認済）"
+    },
+    {
+     "clip": "nps11",
+     "in_sec": 446,
+     "dur_sec": 2.84,
+     "rate": 1.0,
+     "start_sec": 559.852,
+     "src": "media/nps11.mp4",
+     "credit": "U.S. National Park Service / NPS-hosted; no explicit statement (federal work presumed PD; confirm credit before use)"
+    }
+   ]
+  },
+  {
+   "id": "B36",
+   "start_sec": 563.439,
+   "end_sec": 581.637,
+   "component": "TierBoardScene",
+   "cuts": [
+    {
+     "clip": "nps11",
+     "in_sec": 550,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 563.439,
+     "src": "media/nps11.mp4",
+     "credit": "U.S. National Park Service / NPS-hosted; no explicit statement (federal work presumed PD; confirm credit before use)"
+    },
+    {
+     "clip": "cx01",
+     "in_sec": 21.4,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 567.439,
+     "src": "raw_footage_proxy/Brown_Bear_Ursus_arctos_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / Public domain（Commons APIで確認済）"
+    },
+    {
+     "clip": "cx04",
+     "in_sec": 13.49,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 571.439,
+     "src": "raw_footage_proxy/Grizzly_bears_Ursus_arctos_in_Alaska_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / CC BY 3.0（Commons APIで確認済）"
+    },
+    {
+     "clip": "nps11",
+     "in_sec": 22.7,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 575.439,
+     "src": "media/nps11.mp4",
+     "credit": "U.S. National Park Service / NPS-hosted; no explicit statement (federal work presumed PD; confirm credit before use)"
+    },
+    {
+     "clip": "cx01",
+     "in_sec": 25.9,
+     "dur_sec": 2.2,
+     "rate": 1.0,
+     "start_sec": 579.439,
+     "src": "raw_footage_proxy/Brown_Bear_Ursus_arctos_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / Public domain（Commons APIで確認済）"
+    }
+   ]
+  },
+  {
+   "id": "B37",
+   "start_sec": 582.087,
+   "end_sec": 592.145,
+   "component": "PatchNotesCard",
+   "cuts": [
+    {
+     "clip": "nps05",
+     "in_sec": 30.41,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 582.087,
+     "src": "media/nps05.mp4",
+     "credit": "U.S. National Park Service / NPS-hosted; no explicit statement (federal work presumed PD; confirm credit before use)"
+    },
+    {
+     "clip": "cx03",
+     "in_sec": 47.21,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 586.087,
+     "src": "raw_footage_proxy/Grizzly_bear_and_her_cubs_eating_grass_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / CC BY 3.0（Commons APIで確認済）"
+    },
+    {
+     "clip": "nps05",
+     "in_sec": 34.91,
+     "dur_sec": 2.06,
+     "rate": 1.0,
+     "start_sec": 590.087,
+     "src": "media/nps05.mp4",
+     "credit": "U.S. National Park Service / NPS-hosted; no explicit statement (federal work presumed PD; confirm credit before use)"
+    }
+   ]
+  },
+  {
+   "id": "B38",
+   "start_sec": 592.595,
+   "end_sec": 606.537,
+   "component": "NextEpisodeSilhouette",
+   "cuts": [
+    {
+     "clip": "nps11",
+     "in_sec": 30,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 592.595,
+     "src": "media/nps11.mp4",
+     "credit": "U.S. National Park Service / NPS-hosted; no explicit statement (federal work presumed PD; confirm credit before use)"
+    },
+    {
+     "clip": "cx02",
+     "in_sec": 20.03,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 596.595,
+     "src": "raw_footage_proxy/Brown_bear_fishing_for_salmon_--_Crescent_Lake_Alaska_-_August_2015_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / CC BY-SA 2.0（Commons APIで確認済）"
+    },
+    {
+     "clip": "cx13",
+     "in_sec": 0.7,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 600.595,
+     "src": "raw_footage_proxy/Releasing_a_Siberian_tiger_in_Russia_720p.mp4",
+     "credit": "Wikimedia Commons（kota がダウンロード提供） / CC BY 3.0"
+    },
+    {
+     "clip": "nps11",
+     "in_sec": 64,
+     "dur_sec": 1.94,
+     "rate": 1.0,
+     "start_sec": 604.595,
+     "src": "media/nps11.mp4",
+     "credit": "U.S. National Park Service / NPS-hosted; no explicit statement (federal work presumed PD; confirm credit before use)"
+    }
+   ]
+  }
+ ]
+}
