@@ -209,7 +209,7 @@ const SCENES: Record<string, React.FC> = {
     return (
       <MultiVideoCompare frame={f} title="体重あたりの咬合力（BFQ）" caption="数字が大きいほど、体格の割に噛む力が強い"
         source="出典：Christiansen & Wroe 2007・Ecology 88:347"
-        cells={b.cuts.map((c, j) => ({ label: labels[j], videoSrc: seg("B08", j), credit: shortCredit(c), videoLoopFrames: segFrames(c), value: vals[j], valueText: `BFQ ${vals[j]}`, highlight: j === 0, appearFrame: 20 + j * 25 }))} />
+        cells={b.cuts.map((c, j) => ({ label: labels[j], videoSrc: seg("B08", j), credit: shortCredit(c), videoLoopFrames: segFrames(c), value: vals[j], valueText: `BFQ ${vals[j]}`, highlight: j === 0, appearFrame: j * 6 }))} />
     );
   },
   B09: () => <StatusBlock bid="B09" highlight="INT" withScore source="※進化はポイントを自分で振るのではなく、結果として残ったビルド" />,
@@ -250,7 +250,7 @@ const SCENES: Record<string, React.FC> = {
     return (
       <MultiVideoCompare frame={f} title="弱点3：維持コスト" caption="肉を多く食べる地域ほどメスが重い（相関 r=0.87）"
         source="出典：Hilderbrand et al. 1999・Can. J. Zool."
-        cells={b.cuts.map((c, j) => ({ label: labels[j] ?? "", videoSrc: seg("B24", j), credit: shortCredit(c), videoLoopFrames: segFrames(c), highlight: j === 0, appearFrame: 15 + j * 20 }))} />
+        cells={b.cuts.map((c, j) => ({ label: labels[j] ?? "", videoSrc: seg("B24", j), credit: shortCredit(c), videoLoopFrames: segFrames(c), highlight: j === 0, appearFrame: j * 6 }))} />
     );
   },
   B25: () => <VideoBlock bid="B25">{(f) => <Telop f={f} tag="実測マッチアップ" title="野外データで3番勝負" lines={[{ t: "1戦目 ハイイロオオカミ", at: 40 }, { t: "2戦目 ホッキョクグマ", at: 70 }, { t: "3戦目 ？？？", at: 100, color: "#FB7185" }]} />}</VideoBlock>,
@@ -273,7 +273,7 @@ const SCENES: Record<string, React.FC> = {
     const vals = [635, 1546, 6000];
     return (
       <MultiVideoCompare frame={f} title="本物の陸上タンクと体重比較" caption="カバとゾウは、このサーバーではレイドボス枠" source="出典：米国魚類野生生物局ほか（設計書 §9 #13）" maxValue={6000}
-        cells={b.cuts.map((c, j) => ({ label: labels[j], videoSrc: seg("B34", j), credit: shortCredit(c), videoLoopFrames: segFrames(c), value: vals[j], valueText: `${vals[j].toLocaleString()} kg`, highlight: j === 0, appearFrame: 20 + j * 40 }))} />
+        cells={b.cuts.map((c, j) => ({ label: labels[j], videoSrc: seg("B34", j), credit: shortCredit(c), videoLoopFrames: segFrames(c), value: vals[j], valueText: `${vals[j].toLocaleString()} kg`, highlight: j === 0, appearFrame: j * 6 }))} />
     );
   },
   B35: () => {
