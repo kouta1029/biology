@@ -1,0 +1,48 @@
+﻿# args: ffmpeg -hide_banner -nostats -i out/brown-bear-final-master-ln.mp4 -map 0:a -af ebur128=peak=true:framelog=quiet -f null -
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'out/brown-bear-final-master-ln.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf63.1.102
+    comment         : Made with Remotion 4.0.548
+  Duration: 00:10:08.00, start: 0.000000, bitrate: 7727 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt470bg/unknown/unknown, progressive), 1920x1080 [SAR 1:1 DAR 16:9], 7526 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+      encoder         : Lavc63.1.102 libx264
+    Side data:
+      ICC Profile: (456 bytes)
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 193 kb/s (default)
+    Metadata:
+      handler_name    : SoundHandler
+Stream mapping:
+  Stream #0:1 -> #0:0 (aac (native) -> pcm_s16le (native))
+Press [q] to stop, [?] for help
+Output #0, null, to 'pipe:':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    comment         : Made with Remotion 4.0.548
+    encoder         : Lavf63.1.102
+  Stream #0:0(und): Audio: pcm_s16le, 48000 Hz, stereo, s16, 1536 kb/s (default)
+    Metadata:
+      encoder         : Lavc63.1.102 pcm_s16le
+      handler_name    : SoundHandler
+[Parsed_ebur128_0 @ 0000015bd70a2ec0] Summary:
+System.Management.Automation.RemoteException
+  Integrated loudness:
+    I:         -14.7 LUFS
+    Threshold: -24.8 LUFS
+System.Management.Automation.RemoteException
+  Loudness range:
+    LRA:         3.1 LU
+    Threshold: -34.8 LUFS
+    LRA low:   -16.5 LUFS
+    LRA high:  -13.3 LUFS
+System.Management.Automation.RemoteException
+  True peak:
+    Peak:       -1.6 dBFS
+[out#0/null @ 0000015bd4e6bd00] video:0KiB audio:113988KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+size=N/A time=00:10:08.00 bitrate=N/A speed= 246x elapsed=0:00:02.47    
