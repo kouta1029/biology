@@ -23,8 +23,11 @@ SEGS = {
     "cx01": [(0, 40)], "cx02": [(0, 29)], "cx03": [(0, 80), (135, 187)], "cx04": [(0, 65)], "cx05": [(0, 121)],
     "cx10": [(18, 26), (36, 44)], "cx12": [(0, 9)], "cx13": [(0, 5)], "cx16": [(5, 19)],
     "cx19": [(0, 150)], "cx20": [(0, 48)],
-    "cx22": [(0, 4), (60, 90), (96, 110), (114, 190), (192, 236)],
-    "cx30": [(0.3, 89.2)],  # 米国魚類野生生物局・7ショット（干潟・砂の崖・杭のそば）
+    "cx22": [(0, 4), (60, 90), (96, 110), (114, 190), (192, 205), (208.5, 236)],  # 205〜208 は雪だけ
+    "cx30": [(0.3, 89.2)],
+    # USGS Northern Divide Bear Project のセンサーカメラ（パブリックドメイン）。文字画面と、エルクの死骸の赤い肉が見える us01 27〜38秒は除外
+    "us01": [(43.5, 53.5), (60.5, 296)], "us02": [(1, 168)], "us03": [(1, 136)], "us04": [(1, 85)],
+    "us05": [(1, 49)], "us06": [(0.5, 26.5)], "us07": [(0.5, 29.5)],  # 米国魚類野生生物局・7ショット（干潟・砂の崖・杭のそば）
 }
 # nps09/nps10/nps11 は権利未確認（NPSページに「公共ドメインとみなすべきでない」、撮影者名なし）のため除外
 # nps05 はページで公共ドメインを確認できないため不使用（同撮影者の nps01 は確認済み）
@@ -45,39 +48,39 @@ PLAN = {
     "B03": (["nps02", "cx05"], "MysterySilhouette", 4),
     "B04": (["cx02", "cx01", "cx30"], "TitleOverVideo", 4),
     "B05": (["cx01", "nps01", "cx30"], "TierRulesCard", 4),
-    "B06": (["cx02", "cx04"], "OverlayStatusHud", 4),
+    "B06": (["cx02", "cx04", "us05"], "OverlayStatusHud", 4),
     "B07": (["cx04", "cx02", "cx01", "cx30"], "OverlayStatusHud", 4),
-    "B08": (["cx01", "cx13", "cx16"], "MultiVideoCompare", 0),
-    "B09": (["cx04", "cx01", "cx30"], "OverlayStatusHud(hideFinalTier)", 4),
+    "B08": (["us06", "cx13", "cx16"], "MultiVideoCompare", 0),
+    "B09": (["cx04", "cx01", "cx30", "us06"], "OverlayStatusHud(hideFinalTier)", 4),
     "B10": (["cx05", "cx01", "cx30"], "SkillSlots", 4),
-    "B11": (["cx03", "cx01", "cx04", "cx30"], "SkillPopup", 4),
-    "B12": (["cx03", "cx02", "cx05"], "DietChart", 4),
-    "B13": (["cx03", "cx04", "cx30"], "VideoOnly", 4),
-    "B14": (["cx22", "cx04"], "SkillPopup+PinP", 4),
+    "B11": (["cx03", "cx01", "cx04", "cx30", "us03"], "SkillPopup", 4),
+    "B12": (["cx03", "cx02", "cx05", "us02"], "DietChart", 4),
+    "B13": (["cx03", "cx04", "cx30", "us04"], "VideoOnly", 4),
+    "B14": (["cx22", "cx04", "us01"], "SkillPopup+PinP", 4),
     "B15": (["cx22", "cx02"], "MultiVideoCompare(仕留める側/奪う側)", 4),
     "B16": (["nps01", "cx03"], "SkillPopup+BedRestHud", 4),
-    "B17": (["nps01", "cx01", "cx03", "cx30"], "SpeciesLabel", 4),
-    "B18": (["cx03", "nps02"], "VideoOnly", 4),
-    "B19": (["cx04", "cx02", "cx03", "cx30"], "SkillCards3", 4),
+    "B17": (["nps01", "cx01", "cx03", "cx30", "us05"], "SpeciesLabel", 4),
+    "B18": (["cx03", "nps02", "us02"], "VideoOnly", 4),
+    "B19": (["cx04", "cx02", "cx03", "cx30", "us03", "us06"], "SkillCards3", 4),
     "B20": (["cx05", "cx01", "cx30"], "BottleneckBadge", 4),
-    "B21": (["cx01", "cx03", "nps01", "cx30"], "PatchNotesCard(NERF)", 4),
+    "B21": (["cx01", "cx03", "nps01", "cx30", "us04"], "PatchNotesCard(NERF)", 4),
     "B22": (["nps02", "cx05", "cx04", "cx01", "cx30"], "VideoOnly(数字テロップのみ)", 5),
-    "B23": (["cx03", "cx05", "cx30"], "VideoOnly", 4),
-    "B24": (["cx02", "nps01", "cx04"], "MultiVideoCompare", 0),
-    "B25": (["cx04", "cx22", "cx12"], "MatchupTeaser", 4),
-    "B26": (["cx04", "cx22", "cx30"], "MatchupCard", 4),
-    "B27": (["cx22", "nps19", "nps20"], "VideoOnly", 4),
-    "B28": (["cx02", "cx04", "cx30"], "MatchupCard", 4),
-    "B29": (["cx05", "cx12", "cx30"], "RoleTeaser", 4),
+    "B23": (["cx03", "cx05", "cx30", "us02"], "VideoOnly", 4),
+    "B24": (["cx04", "us04", "cx30"], "MultiVideoCompare", 0),
+    "B25": (["cx04", "cx22", "cx12", "us01"], "MatchupTeaser", 4),
+    "B26": (["cx22", "us01", "cx30"], "MatchupCard", 4),
+    "B27": (["cx22", "nps19", "nps20", "us01"], "VideoOnly", 4),
+    "B28": (["cx02", "cx04", "cx30", "us06"], "MatchupCard", 4),
+    "B29": (["cx05", "cx12", "cx30", "us04", "us02"], "RoleTeaser", 4),
     "B30": ([], "SilhouetteReveal", 0),
-    "B31": (["cx04", "cx05", "cx03", "cx30"], "MatchupCard", 4),
-    "B32": (["cx04", "cx05", "cx03", "cx30", "cx02"], "MatchupCard+Telop", 4),
-    "B33": (["cx05", "cx04", "cx03", "cx30", "cx02"], "ConditionBar", 4),
+    "B31": (["cx04", "cx05", "cx03", "cx30", "us07", "us02", "us03"], "MatchupCard", 4),
+    "B32": (["cx04", "cx05", "cx03", "cx30", "cx02", "us02", "us04", "us03"], "MatchupCard+Telop", 4),
+    "B33": (["cx05", "cx04", "cx03", "cx30", "cx02", "us03", "us02", "us04", "us07"], "ConditionBar", 4),
     "B34": (["cx03", "cx20", "cx19"], "MultiVideoCompare+WeightBar", 0),
     "B35": (["cx05"], "RoleVerdictCard", 0),
     "B36": (["cx03", "cx05"], "TierBoardScene", 0),
-    "B37": (["cx03", "cx30", "cx05", "cx02", "cx04"], "PatchNotesCard", 4),
-    "B38": (["cx02", "cx04", "cx01", "cx03", "cx30", "cx05"], "NextEpisodeSilhouette", 4),
+    "B37": (["cx03", "cx30", "cx05", "cx02", "cx04", "us05", "us03", "us04", "us02"], "PatchNotesCard", 4),
+    "B38": (["cx02", "cx04", "cx01", "cx03", "cx30", "cx05", "us07", "us06"], "NextEpisodeSilhouette", 4),
 }
 CREDIT = {
     "cx01": "映像：USFWS/NCTC（パブリックドメイン）", "cx02": "映像：Mike's Birds / CC BY-SA 2.0", "cx03": "映像：Jussy / CC BY 3.0",
@@ -85,6 +88,7 @@ CREDIT = {
     "cx10": "映像：Anita Ritenour / CC BY 2.0", "cx12": "映像：Kiliii Yuyan / CC BY 3.0", "cx13": "映像：WWF Tigers / CC BY 3.0",
     "cx16": "映像：ZDF/Tango Film, Pelorus Jack Films / CC BY 4.0", "cx19": "映像：Lennart Hessel / CC BY 3.0",
     "cx20": "映像：Amada44 / CC BY-SA 3.0", "cx22": "映像：Yellowstone National Park（パブリックドメイン）",
+    **{f"us0{i}": "映像：USGS Northern Divide Bear Project（パブリックドメイン）" for i in range(1, 8)},
     "cx30": "映像：USFWS/NCTC（パブリックドメイン）",
     **{k: "映像：NPS / Neal Herbert（パブリックドメイン）" for k in ("nps01", "nps02", "nps05", "nps19", "nps20")},
 }
@@ -115,12 +119,15 @@ for (_bid, _c), _st in RESERVED.items():
 
 _VI = np.load(os.path.join(BASE, "edit", "visual_index.npz")) if os.path.exists(os.path.join(BASE, "edit", "visual_index.npz")) else None
 _VN = {}
+BGSUB = {f"us0{i}" for i in range(1, 8)}
 SIM_T = 0.70  # これ以上なら「同じ画に見える」（2fps・32x18 の相関。レビューで同じ画と指摘された組は 0.729〜0.996）
 
 
 def _vn(cid):
     if cid not in _VN:
         a = _VI[cid].reshape(len(_VI[cid]), -1).astype(float)
+        if cid in BGSUB:  # 固定のセンサーカメラは背景が画面の大半なので、背景（中央値）を引いて動物の位置と姿勢で比べる
+            a = a - np.median(a, 0)
         a -= a.mean(1, keepdims=True); a /= a.std(1, keepdims=True) + 1e-6
         _VN[cid] = a
     return _VN[cid]
@@ -131,15 +138,17 @@ SIM_NEAR = 0.55
 
 
 # 固定カメラの長回しで、画の相関は低くても同じ場面に見える区間（雪の川辺でオオカミが死骸を囲む場面）
-SCENE = {"cx22": [(140, 190)]}
+SCENE = {"cx22": [(114, 190)], "cx03": [(38, 55)]}  # cx03：親子が並ぶ長回し
 # 固定カメラで背景が同じ素材は、相関が低めでも同じ画に見える（レビューで 0.677〜0.684 の組が同じ画と指摘）
-SIM_T_CLIP = {"cx05": 0.60}
+SIM_T_CLIP = {"cx05": 0.60, **{f"us0{i}": 0.60 for i in range(1, 8)}}  # センサーカメラも固定カメラ
 
 
 def similar(cid, a, b, x, y):
     if a < y and x < b:
         return True
-    if any(s <= a and b <= e and s <= x and y <= e for s, e in SCENE.get(cid, [])) and a <= y + NEAR and x <= b + NEAR:
+    if a <= y + 2 and x <= b + 2:  # 動きのあるショットの続き（0.66秒差で同じ画と指摘）は相関によらず同じ画
+        return True
+    if any(s <= a and b <= e and s <= x and y <= e for s, e in SCENE.get(cid, [])):  # 同じ長回しの場面は時刻が離れていても同じ画
         return True
     v = vsim(cid, a, b, x, y)
     return v >= SIM_T_CLIP.get(cid, SIM_T) or (a <= y + NEAR and x <= b + NEAR and v >= SIM_NEAR)
@@ -158,7 +167,7 @@ def vsim(cid, a, b, x, y):
     return float(max(C.max(1).mean(), C.max(0).mean()))  # 両方向（片方の一部だけが同じ画でも拾う）
 
 
-NOSTRONG = {"nps01", "cx03", "cx30"}  # 動物が画面の一部を横切る/小さい素材（強い寄りで外れた）
+NOSTRONG = {"nps01", "cx03", "cx30", "cx04", "cx02", "cx05", *(f"us0{i}" for i in range(1, 8))}  # 動物が画面の一部を横切る/小さい素材（強い寄りで外れた）
 ZOOMED = {"cx05", "nps02"}  # コンポジション側で拡大済みの遠景素材（ZOOM）
 FOCUS_HALF = 0.5 / 1.9  # 1.9倍の寄りで見える範囲の半分
 
@@ -193,7 +202,7 @@ def take(cid, dur, peek=False):
             hits = [1 for x, y in occ if similar(cid, pos, e, x, y)]
             score = dur * len(hits)
             if (cid in NOSTRONG and len(hits) >= 2) or len(hits) >= 3:  # 4回目以降は見せ方が尽きる
-                score += 1000  # 3回目は強い寄りになるが、この素材は寄ると動物が外れやすいので避ける
+                score += 1_000_000  # 3回目は強い寄りになるが、この素材は寄ると動物が外れやすいので避ける
             span = max(x for x, y in segs[-1:]) + 1000
             dist = (pos - cur) if pos >= cur else (pos - cur + span)
             key = (round(score, 2), dist)
@@ -254,10 +263,12 @@ for k, ln in enumerate(_lines):
         if c["clip"] not in NOFLIP:
             # 重なる既出の画と違う見せ方を選ぶ。向き（反転の有無）が既出と違うものを優先し、
             # 両方の向きが出ていれば強い拡大（1.9倍・見える範囲が既出の半分未満）にする
+            if c["clip"] in NOSTRONG:  # 寄ると動物が外れる・画が甘い素材は強い寄りにしない（同じ画の既出だけを見て向きを変える）
+                taken = hard
             flips = {FLIP[x % 6] for x in taken}
-            cands = [x for x in range(6) if x not in taken]
+            cands = [x for x in range(6) if x not in taken and not (c["clip"] in NOSTRONG and x >= 4)]
             pref = [x for x in cands if FLIP[x] not in flips] if len(flips) < 2 else [x for x in cands if x >= 4]
-            if not pref and len(flips) == 2:
+            if not pref and len(flips) == 2 and c["clip"] not in NOSTRONG:
                 # 強い寄りが近い時刻で出ていても、同じ画（hard）でなければ、反転・小さな寄り（2・3）より強い寄りを選ぶ
                 pref = [x for x in (4, 5) if x not in hard]
             v = (pref or cands or [0])[0] if taken else 0
