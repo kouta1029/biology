@@ -67,7 +67,8 @@ def main() -> int:
             if not raw.exists():
                 print(f"{cid}: download {url}")
                 download(url, raw)
-            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw), "-an", "-vf", VF,
+            vf = ledger.get(cid, {}).get("proxy_vf", VF)  # 画素が正方形でない素材などは台帳で個別に指定
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw), "-an", "-vf", vf,
                             "-c:v", "libx264", "-crf", "23", "-preset", "veryfast", str(dst)], check=True)
             print(f"{cid}: ok ({dst.stat().st_size // 1024} KB)")
         except Exception as e:  # noqa: BLE001
