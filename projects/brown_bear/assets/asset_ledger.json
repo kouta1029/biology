@@ -1076,5 +1076,28 @@
   ],
   "usable_sec_est": 60,
   "license_checked": "2026-12-17 Commonsファイルページで作者・ライセンスを確認"
+ },
+ {
+  "id": "cx30",
+  "species": "Ursus arctos",
+  "type": "video_proxy_720p30",
+  "proxy_file": "raw/proxy/cx30.mp4",
+  "title": "File:Brown bears (Ursus arctos).ogv",
+  "source": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Brown_bears_(Ursus_arctos).ogv",
+  "license": "Public domain（米国政府著作物）",
+  "artist": "U.S. Fish and Wildlife Service National Conservation Training Center",
+  "commercial_ok": true,
+  "qc_grade": "B",
+  "label_ja": "海岸の干潟・砂の崖・流木のそばのヒグマ（アラスカ、フィルム素材）",
+  "qc_note_ja": "7ショット：0-20.8 干潟を歩く（遠景）, 20.8-32.5 砂の崖, 32.5-40.5 顔の寄り, 40.5-54.5 砂の崖, 54.5-61.8 杭に立ち上がる, 61.8-73.2 2頭の寄り, 73.2-89.4 杭のそば。原本は 1920x1072・SAR 67:90（表示 4:3）なので 16:9 に上下を切ってプロキシ化",
+  "proxy_vf": "scale=1429:1072,setsar=1,crop=1429:804,scale=1280:720,setsar=1,fps=30,format=yuv420p",
+  "behaviors": [
+   "walk",
+   "forage",
+   "social"
+  ],
+  "usable_sec_est": 85,
+  "license_checked": "2026-12-18 Commonsファイルページで作者・ライセンス（PD、出典 digitalmedia.fws.gov）を確認"
  }
 ]

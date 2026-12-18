@@ -6,6 +6,7 @@
 in点は目安。edit/contact/ のコマ画像で目視確認し、必要なら SEEDS を直して再生成する。
 """
 import json, os, sys
+import numpy as np
 BASE = os.path.join(os.path.dirname(__file__), "..")
 _TLP = sys.argv[1] if len(sys.argv) > 1 else (f"{BASE}/timeline/timeline_final.json" if os.path.exists(f"{BASE}/timeline/timeline_final.json") else f"{BASE}/timeline/timeline_v0_2.json")
 TL = json.load(open(_TLP))
@@ -23,6 +24,7 @@ SEGS = {
     "cx10": [(18, 26), (36, 44)], "cx12": [(0, 9), (15, 19)], "cx13": [(0, 5)], "cx16": [(5, 19)],
     "cx19": [(0, 150)], "cx20": [(0, 48)],
     "cx22": [(0, 4), (60, 90), (96, 110), (114, 190), (192, 236)],
+    "cx30": [(0.3, 89.2)],  # 米国魚類野生生物局・7ショット（干潟・砂の崖・杭のそば）
 }
 # nps09/nps10/nps11 は権利未確認（NPSページに「公共ドメインとみなすべきでない」、撮影者名なし）のため除外
 # nps05 はページで公共ドメインを確認できないため不使用（同撮影者の nps01 は確認済み）
@@ -38,44 +40,44 @@ FIXED = {
 }
 # ブロック → 使う素材（優先順）と画面部品
 PLAN = {
-    "B01": (["cx01", "cx02", "cx04", "nps01", "cx03"], "QuickCut+HudStamp", 2.5),
-    "B02": (["cx01", "nps01"], "FloatingHudVideoScene", 4),
+    "B01": (["cx01", "cx02", "cx04", "nps01", "cx03", "cx30"], "QuickCut+HudStamp", 2.5),
+    "B02": (["cx01", "nps01", "cx30"], "FloatingHudVideoScene", 4),
     "B03": (["nps02", "cx05"], "MysterySilhouette", 4),
-    "B04": (["cx02", "cx01"], "TitleOverVideo", 4),
-    "B05": (["cx01", "nps01"], "TierRulesCard", 4),
+    "B04": (["cx02", "cx01", "cx30"], "TitleOverVideo", 4),
+    "B05": (["cx01", "nps01", "cx30"], "TierRulesCard", 4),
     "B06": (["cx02", "cx04"], "OverlayStatusHud", 4),
-    "B07": (["cx04", "cx02", "cx01"], "OverlayStatusHud", 4),
+    "B07": (["cx04", "cx02", "cx01", "cx30"], "OverlayStatusHud", 4),
     "B08": (["cx01", "cx13", "cx16"], "MultiVideoCompare", 0),
-    "B09": (["cx04", "cx01"], "OverlayStatusHud(hideFinalTier)", 4),
-    "B10": (["cx05", "cx01"], "SkillSlots", 4),
-    "B11": (["cx03", "cx01", "cx04"], "SkillPopup", 4),
+    "B09": (["cx04", "cx01", "cx30"], "OverlayStatusHud(hideFinalTier)", 4),
+    "B10": (["cx05", "cx01", "cx30"], "SkillSlots", 4),
+    "B11": (["cx03", "cx01", "cx04", "cx30"], "SkillPopup", 4),
     "B12": (["cx03", "cx02", "cx05"], "DietChart", 4),
-    "B13": (["cx03", "cx04"], "VideoOnly", 4),
+    "B13": (["cx03", "cx04", "cx30"], "VideoOnly", 4),
     "B14": (["cx22", "cx04"], "SkillPopup+PinP", 4),
     "B15": (["cx22", "cx02"], "MultiVideoCompare(仕留める側/奪う側)", 4),
     "B16": (["nps01", "cx03"], "SkillPopup+BedRestHud", 4),
-    "B17": (["nps01", "cx01", "cx03"], "SpeciesLabel", 4),
+    "B17": (["nps01", "cx01", "cx03", "cx30"], "SpeciesLabel", 4),
     "B18": (["cx03", "nps02"], "VideoOnly", 4),
-    "B19": (["cx04", "cx02", "cx03"], "SkillCards3", 4),
-    "B20": (["cx05", "cx01"], "BottleneckBadge", 4),
-    "B21": (["cx01", "cx03", "nps01"], "PatchNotesCard(NERF)", 4),
-    "B22": (["nps02", "cx05", "cx04", "cx01"], "VideoOnly(数字テロップのみ)", 5),
-    "B23": (["cx03", "cx05"], "VideoOnly", 4),
+    "B19": (["cx04", "cx02", "cx03", "cx30"], "SkillCards3", 4),
+    "B20": (["cx05", "cx01", "cx30"], "BottleneckBadge", 4),
+    "B21": (["cx01", "cx03", "nps01", "cx30"], "PatchNotesCard(NERF)", 4),
+    "B22": (["nps02", "cx05", "cx04", "cx01", "cx30"], "VideoOnly(数字テロップのみ)", 5),
+    "B23": (["cx03", "cx05", "cx30"], "VideoOnly", 4),
     "B24": (["cx02", "nps01", "cx04"], "MultiVideoCompare", 0),
     "B25": (["cx04", "cx22", "cx12"], "MatchupTeaser", 4),
-    "B26": (["cx04", "cx22"], "MatchupCard", 4),
+    "B26": (["cx04", "cx22", "cx30"], "MatchupCard", 4),
     "B27": (["cx22", "nps19", "nps20"], "VideoOnly", 4),
-    "B28": (["cx02", "cx04", "nps01"], "MatchupCard", 4),
-    "B29": (["cx05", "cx12"], "RoleTeaser", 4),
+    "B28": (["cx02", "cx04", "cx30"], "MatchupCard", 4),
+    "B29": (["cx05", "cx12", "cx30"], "RoleTeaser", 4),
     "B30": ([], "SilhouetteReveal", 0),
-    "B31": (["cx04", "cx05", "cx03"], "MatchupCard", 4),
-    "B32": (["cx04", "cx05", "cx03"], "MatchupCard+Telop", 4),
-    "B33": (["cx05", "cx04", "cx03"], "ConditionBar", 4),
+    "B31": (["cx04", "cx05", "cx03", "cx30"], "MatchupCard", 4),
+    "B32": (["cx04", "cx05", "cx03", "cx30"], "MatchupCard+Telop", 4),
+    "B33": (["cx05", "cx04", "cx03", "cx30"], "ConditionBar", 4),
     "B34": (["cx03", "cx20", "cx19"], "MultiVideoCompare+WeightBar", 0),
     "B35": (["cx05"], "RoleVerdictCard", 0),
     "B36": (["cx03", "cx05"], "TierBoardScene", 0),
-    "B37": (["cx03", "nps01"], "PatchNotesCard", 4),
-    "B38": (["cx02", "cx04", "cx01", "cx03", "nps01"], "NextEpisodeSilhouette", 4),
+    "B37": (["cx03", "nps01", "cx30"], "PatchNotesCard", 4),
+    "B38": (["cx02", "cx04", "cx01", "cx03", "nps01", "cx30"], "NextEpisodeSilhouette", 4),
 }
 CREDIT = {
     "cx01": "映像：USFWS/NCTC（パブリックドメイン）", "cx02": "映像：Mike's Birds / CC BY-SA 2.0", "cx03": "映像：Jussy / CC BY 3.0",
@@ -83,6 +85,7 @@ CREDIT = {
     "cx10": "映像：Anita Ritenour / CC BY 2.0", "cx12": "映像：Kiliii Yuyan / CC BY 3.0", "cx13": "映像：WWF Tigers / CC BY 3.0",
     "cx16": "映像：ZDF/Tango Film, Pelorus Jack Films / CC BY 4.0", "cx19": "映像：Lennart Hessel / CC BY 3.0",
     "cx20": "映像：Amada44 / CC BY-SA 3.0", "cx22": "映像：Yellowstone National Park（パブリックドメイン）",
+    "cx30": "映像：USFWS/NCTC（パブリックドメイン）",
     **{k: "映像：NPS / Neal Herbert（パブリックドメイン）" for k in ("nps01", "nps02", "nps05", "nps19", "nps20")},
 }
 # 比較画面などの枠（向きを変えられない）は、各素材の使用可能区間の末尾を先に確保し、全画面のカットとは重ならないようにする
@@ -110,6 +113,31 @@ for (_bid, _c), _st in RESERVED.items():
     _d = (_lns[_k + 1]["start_sec"] if _k + 1 < len(_lns) else TL["total_sec"]) - _lns[_k]["start_sec"]
     OCC.setdefault(_c, []).append((_st, _st + _d))
 
+_VI = np.load(os.path.join(BASE, "edit", "visual_index.npz")) if os.path.exists(os.path.join(BASE, "edit", "visual_index.npz")) else None
+_VN = {}
+SIM_T = 0.75  # これ以上なら「同じ画に見える」（2fps・32x18 の相関。cx04/nps01 の長回しで確かめた値）
+
+
+def _vn(cid):
+    if cid not in _VN:
+        a = _VI[cid].reshape(len(_VI[cid]), -1).astype(float)
+        a -= a.mean(1, keepdims=True); a /= a.std(1, keepdims=True) + 1e-6
+        _VN[cid] = a
+    return _VN[cid]
+
+
+def vsim(cid, a, b, x, y):
+    """区間 [a,b] の各コマが、区間 [x,y] のどれかのコマとどれだけ似ているか（平均）。索引が無ければ区間の重なりで代用"""
+    if _VI is None or cid not in _VI.files:
+        return 1.0 if (a < y and x < b) else 0.0
+    n = _vn(cid)
+    A = n[int(a * 2):max(int(b * 2), int(a * 2) + 1)]
+    B = n[int(x * 2):max(int(y * 2), int(x * 2) + 1)]
+    if len(A) == 0 or len(B) == 0:
+        return 0.0
+    return float((A @ B.T / A.shape[1]).max(1).mean())
+
+
 def take(cid, dur, peek=False):
     """いちばん使われていない位置を選ぶ（同じ区間の再使用を最小に）。同点なら前回の続きに近い位置"""
     segs, occ, cur = SEGS[cid], OCC.setdefault(cid, []), cursor[cid]
@@ -118,7 +146,7 @@ def take(cid, dur, peek=False):
         pos = a
         while True:
             e = pos + dur
-            score = sum(max(0.0, min(e, y) - max(pos, x)) for x, y in occ)
+            score = sum(dur for x, y in occ if (pos < y and x < e) or vsim(cid, pos, e, x, y) >= SIM_T)
             span = max(x for x, y in segs[-1:]) + 1000
             dist = (pos - cur) if pos >= cur else (pos - cur + span)
             key = (round(score, 2), dist)
@@ -172,7 +200,7 @@ for k, ln in enumerate(_lines):
     for ci, c in enumerate(cuts):
         a, b_ = c["in_sec"], c["in_sec"] + c["dur_sec"] * c["rate"]
         prev = USED.setdefault(c["clip"], [])
-        taken = {v for x, y, v in prev if a < y and x < b_}
+        taken = {v for x, y, v in prev if (a < y and x < b_) or vsim(c["clip"], a, b_, x, y) >= SIM_T}  # 区間が違っても同じ画に見えるものを含む
         v = 0
         fixed_orient = "panel" in c or (comp.split("(")[0] == "OverlayStatusHud" and ci == 0) or (comp == "MatchupCard" and ci <= 1)
         if c["clip"] not in NOFLIP:
