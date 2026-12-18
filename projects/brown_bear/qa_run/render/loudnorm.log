@@ -6,8 +6,8 @@ Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'C:\Users\akasofukouta\Documents\生態�
     compatible_brands: isomiso2avc1mp41
     encoder         : Lavf61.7.100
     comment         : Made with Remotion 4.0.548
-  Duration: 00:10:07.94, start: 0.000000, bitrate: 7106 kb/s
-  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuvj420p(pc, bt470bg/unknown/unknown, progressive), 1920x1080 [SAR 1:1 DAR 16:9], 6780 kb/s, 30 fps, 30 tbr, 90k tbn (default)
+  Duration: 00:10:07.94, start: 0.000000, bitrate: 7218 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuvj420p(pc, bt470bg/unknown/unknown, progressive), 1920x1080 [SAR 1:1 DAR 16:9], 6892 kb/s, 30 fps, 30 tbr, 90k tbn (default)
     Metadata:
       handler_name    : VideoHandler
     Side data:
@@ -29,7 +29,7 @@ Output #0, null, to 'pipe:':
     Metadata:
       encoder         : Lavc63.1.102 pcm_s16le
       handler_name    : SoundHandler
-[Parsed_loudnorm_0 @ 00000173c7c21b80] 
+[Parsed_loudnorm_0 @ 000001ca37a715c0] 
 {
 	"input_i" : "-23.60",
 	"input_tp" : "-4.51",
@@ -42,8 +42,8 @@ Output #0, null, to 'pipe:':
 	"normalization_type" : "dynamic",
 	"target_offset" : "0.54"
 }
-[out#0/null @ 00000173c5e38980] video:0KiB audio:455952KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
-size=N/A time=00:10:08.00 bitrate=N/A speed=40.4x elapsed=0:00:15.05    
+[out#0/null @ 000001ca37a085c0] video:0KiB audio:455952KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+size=N/A time=00:10:08.00 bitrate=N/A speed=40.3x elapsed=0:00:15.10    
 
 # pass2 args: ffmpeg -y -i C:\Users\akasofukouta\Documents\生態アーカイブ\.claude\worktrees\distracted-kalam-c6eb43\studio\out\brown-bear-final-master.mp4 -map 0:v -map 0:a -c:v libx264 -crf 16 -preset medium -pix_fmt yuv420p -color_range tv -af loudnorm=I=-14.5:TP=-2.0:LRA=11:measured_I=-23.60:measured_TP=-4.51:measured_LRA=4.10:measured_thresh=-33.72:offset=0.54:linear=true:print_format=json -ar 48000 -c:a aac -b:a 192k -movflags +faststart C:\Users\akasofukouta\Documents\生態アーカイブ\.claude\worktrees\distracted-kalam-c6eb43\studio\out\brown-bear-final-master-ln.mp4
 Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'C:\Users\akasofukouta\Documents\生態アーカイブ\.claude\worktrees\distracted-kalam-c6eb43\studio\out\brown-bear-final-master.mp4':
@@ -53,8 +53,8 @@ Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'C:\Users\akasofukouta\Documents\生態�
     compatible_brands: isomiso2avc1mp41
     encoder         : Lavf61.7.100
     comment         : Made with Remotion 4.0.548
-  Duration: 00:10:07.94, start: 0.000000, bitrate: 7106 kb/s
-  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuvj420p(pc, bt470bg/unknown/unknown, progressive), 1920x1080 [SAR 1:1 DAR 16:9], 6780 kb/s, 30 fps, 30 tbr, 90k tbn (default)
+  Duration: 00:10:07.94, start: 0.000000, bitrate: 7218 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuvj420p(pc, bt470bg/unknown/unknown, progressive), 1920x1080 [SAR 1:1 DAR 16:9], 6892 kb/s, 30 fps, 30 tbr, 90k tbn (default)
     Metadata:
       handler_name    : VideoHandler
     Side data:
@@ -66,11 +66,11 @@ Stream mapping:
   Stream #0:0 -> #0:0 (h264 (native) -> h264 (libx264))
   Stream #0:1 -> #0:1 (aac (native) -> aac (native))
 Press [q] to stop, [?] for help
-[swscaler @ 000001d40d90c280] deprecated pixel format used, make sure you did set range correctly
-[libx264 @ 000001d405a0eb40] using SAR=1/1
-[libx264 @ 000001d405a0eb40] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2
-[libx264 @ 000001d405a0eb40] profile High, level 4.0, 4:2:0, 8-bit
-[libx264 @ 000001d405a0eb40] 264 - core 165 r3223 0480cb0 - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=18 lookahead_threads=3 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=2 keyint=250 keyint_min=25 scenecut=40 intra_refresh=0 rc_lookahead=40 rc=crf mbtree=1 crf=16.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 ip_ratio=1.40 aq=1:1.00
+[swscaler @ 000002b2ebd75000] deprecated pixel format used, make sure you did set range correctly
+[libx264 @ 000002b2e6dc5940] using SAR=1/1
+[libx264 @ 000002b2e6dc5940] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2
+[libx264 @ 000002b2e6dc5940] profile High, level 4.0, 4:2:0, 8-bit
+[libx264 @ 000002b2e6dc5940] 264 - core 165 r3223 0480cb0 - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=18 lookahead_threads=3 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=2 keyint=250 keyint_min=25 scenecut=40 intra_refresh=0 rc_lookahead=40 rc=crf mbtree=1 crf=16.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 ip_ratio=1.40 aq=1:1.00
 Output #0, mp4, to 'C:\Users\akasofukouta\Documents\生態アーカイブ\.claude\worktrees\distracted-kalam-c6eb43\studio\out\brown-bear-final-master-ln.mp4':
   Metadata:
     major_brand     : isom
@@ -89,7 +89,7 @@ Output #0, mp4, to 'C:\Users\akasofukouta\Documents\生態アーカイブ\.claud
     Metadata:
       encoder         : Lavc63.1.102 aac
       handler_name    : SoundHandler
-[Parsed_loudnorm_0 @ 000001d407e1ee80] 
+[Parsed_loudnorm_0 @ 000002b2e6b40fc0] 
 {
 	"input_i" : "-23.60",
 	"input_tp" : "-4.51",
@@ -102,25 +102,25 @@ Output #0, mp4, to 'C:\Users\akasofukouta\Documents\生態アーカイブ\.claud
 	"normalization_type" : "dynamic",
 	"target_offset" : "0.18"
 }
-[mp4 @ 000001d407969e80] Starting second pass: moving the moov atom to the beginning of the file
-[out#0/mp4 @ 000001d405a04140] video:550756KiB audio:14342KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.115437%
-frame=18238 fps= 51 q=-1.0 Lsize=  565750KiB time=00:10:08.00 bitrate=7622.7kbits/s speed=1.69x elapsed=0:05:59.24    
-[libx264 @ 000001d405a0eb40] frame I:94    Avg QP:11.73  size:208703
-[libx264 @ 000001d405a0eb40] frame P:5861  Avg QP:15.26  size: 60641
-[libx264 @ 000001d405a0eb40] frame B:12283 Avg QP:18.36  size: 15382
-[libx264 @ 000001d405a0eb40] consecutive B-frames:  2.8% 20.5%  5.0% 71.7%
-[libx264 @ 000001d405a0eb40] mb I  I16..4: 13.5% 71.1% 15.3%
-[libx264 @ 000001d405a0eb40] mb P  I16..4:  3.2% 18.3%  2.8%  P16..4: 27.0% 19.0%  9.5%  0.0%  0.0%    skip:20.3%
-[libx264 @ 000001d405a0eb40] mb B  I16..4:  0.5%  2.2%  0.3%  B16..8: 28.1%  7.4%  1.5%  direct: 3.8%  skip:56.2%  L0:44.8% L1:45.2% BI:10.0%
-[libx264 @ 000001d405a0eb40] 8x8 transform intra:74.6% inter:72.9%
-[libx264 @ 000001d405a0eb40] coded y,uvDC,uvAC intra: 65.3% 60.7% 19.1% inter: 17.8% 17.6% 0.9%
-[libx264 @ 000001d405a0eb40] i16 v,h,dc,p: 25% 40%  7% 28%
-[libx264 @ 000001d405a0eb40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 23% 29% 15%  4%  6%  6%  6%  5%  6%
-[libx264 @ 000001d405a0eb40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 27% 33% 12%  4%  6%  5%  6%  4%  4%
-[libx264 @ 000001d405a0eb40] i8c dc,h,v,p: 52% 26% 17%  6%
-[libx264 @ 000001d405a0eb40] Weighted P-Frames: Y:1.6% UV:0.4%
-[libx264 @ 000001d405a0eb40] ref P L0: 66.5% 12.8% 15.9%  4.7%  0.0%
-[libx264 @ 000001d405a0eb40] ref B L0: 89.3%  9.0%  1.7%
-[libx264 @ 000001d405a0eb40] ref B L1: 97.7%  2.3%
-[libx264 @ 000001d405a0eb40] kb/s:7421.52
-[aac @ 000001d405fbb340] Qavg: 1380.892
+[mp4 @ 000002b2e6f0bbc0] Starting second pass: moving the moov atom to the beginning of the file
+[out#0/mp4 @ 000002b2e4fcef80] video:558552KiB audio:14342KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.114004%
+frame=18238 fps= 51 q=-1.0 Lsize=  573547KiB time=00:10:08.00 bitrate=7727.8kbits/s speed=1.69x elapsed=0:06:00.29    
+[libx264 @ 000002b2e6dc5940] frame I:92    Avg QP:11.83  size:214721
+[libx264 @ 000002b2e6dc5940] frame P:5778  Avg QP:15.29  size: 61722
+[libx264 @ 000002b2e6dc5940] frame B:12368 Avg QP:18.40  size: 15813
+[libx264 @ 000002b2e6dc5940] consecutive B-frames:  2.4% 20.2%  4.2% 73.2%
+[libx264 @ 000002b2e6dc5940] mb I  I16..4: 13.3% 71.9% 14.8%
+[libx264 @ 000002b2e6dc5940] mb P  I16..4:  3.3% 18.6%  2.8%  P16..4: 27.2% 19.2%  9.7%  0.0%  0.0%    skip:19.2%
+[libx264 @ 000002b2e6dc5940] mb B  I16..4:  0.5%  2.2%  0.3%  B16..8: 28.0%  7.5%  1.5%  direct: 3.9%  skip:56.1%  L0:44.5% L1:45.2% BI:10.3%
+[libx264 @ 000002b2e6dc5940] 8x8 transform intra:74.4% inter:72.9%
+[libx264 @ 000002b2e6dc5940] coded y,uvDC,uvAC intra: 65.3% 59.6% 18.5% inter: 18.0% 17.5% 0.9%
+[libx264 @ 000002b2e6dc5940] i16 v,h,dc,p: 24% 40%  7% 29%
+[libx264 @ 000002b2e6dc5940] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 22% 30% 15%  4%  5%  5%  7%  5%  6%
+[libx264 @ 000002b2e6dc5940] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 26% 35% 11%  4%  6%  5%  6%  3%  4%
+[libx264 @ 000002b2e6dc5940] i8c dc,h,v,p: 52% 26% 16%  6%
+[libx264 @ 000002b2e6dc5940] Weighted P-Frames: Y:1.5% UV:0.4%
+[libx264 @ 000002b2e6dc5940] ref P L0: 66.0% 12.7% 16.4%  4.8%  0.0%
+[libx264 @ 000002b2e6dc5940] ref B L0: 89.2%  9.0%  1.7%
+[libx264 @ 000002b2e6dc5940] ref B L1: 97.6%  2.4%
+[libx264 @ 000002b2e6dc5940] kb/s:7526.57
+[aac @ 000002b2e6aa64c0] Qavg: 1380.892
