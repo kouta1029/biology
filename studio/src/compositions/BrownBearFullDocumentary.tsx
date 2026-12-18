@@ -81,8 +81,8 @@ const SFX: { from: number; file: string; vol: number }[] = [
 const fadeIn = (f: number, start = 0, len = 10) => interpolate(f, [start, start + len], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
 
 /** ブロックの実映像カットを順に流す（カット間はハードカット） */
-const CutReel: React.FC<{ block: (typeof BLOCKS)[number] }> = ({ block }) => {
-  const cuts = block.cuts.filter((c) => c.panel === undefined);
+const CutReel: React.FC<{ block: (typeof BLOCKS)[number]; exclude?: string }> = ({ block, exclude }) => {
+  const cuts = block.cuts.filter((c) => c.panel === undefined && !(exclude && c.clip === exclude));
   const starts = cuts.map((c) => Math.round((c.start_sec - block.start_sec) * FPS));
   return (
     <AbsoluteFill style={{ backgroundColor: "#000" }}>
@@ -329,12 +329,23 @@ const StatusBlock: React.FC<{ bid: string; highlight: string; withScore?: boolea
 
 const BEAR_SIDE = { name: "ヒグマ", roleTag: "ブルーザー", color: "#F59E0B", weapon: "体格・キル泥棒" };
 
+const MATCHUP_CARD_FRAMES = 150;
+const STATIC_FOE = ["cx12", "cx13"];
 const Matchup: React.FC<{ bid: string; foe: string; foeClip: string; foeTag: string; foeWeapon: string; verdict: string; source: string; adv: ["WIN" | "LOSE" | "EVEN", "WIN" | "LOSE" | "EVEN"] }> = ({ bid, foe, foeClip, foeTag, foeWeapon, verdict, source, adv }) => {
   const f = useCurrentFrame();
   const b = BY_ID[bid];
   const bearIdx = Math.max(0, b.cuts.findIndex((c) => !c.clip.startsWith(foeClip)));
   const foeIdx = Math.max(0, b.cuts.findIndex((c) => c.clip.startsWith(foeClip)));
   const credits = Array.from(new Set([b.cuts[bearIdx].credit, b.cuts[foeIdx].credit]));
+  // 対戦カードは冒頭5秒だけ。以降は実映像の全画面に戻す（UI枠だけの静止を避ける）。動きの少ない相手素材は全画面では使わない
+  if (f >= MATCHUP_CARD_FRAMES) {
+    return (
+      <AbsoluteFill>
+        <CutReel block={b} exclude={STATIC_FOE.includes(foeClip) ? foeClip : undefined} />
+        <Telop f={f - MATCHUP_CARD_FRAMES} tag="実測マッチアップ" title={`ヒグマ vs ${foe}`} lines={[{ t: verdict, at: 6, color: "#FACC15" }]} source={source} />
+      </AbsoluteFill>
+    );
+  }
   return (
     <AbsoluteFill>
     <MatchupCard frame={f} durationInFrames={b.dur} title={`ヒグマ vs ${foe}`} subtitle={`野外で観察されたデータ｜${source}`} verdictText={verdict}
