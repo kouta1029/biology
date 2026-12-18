@@ -22,14 +22,14 @@ import cutlist from "../data/brownBearCutlist.json";
  */
 
 interface Line { id: string; chapter: string; start_frame: number; end_frame: number; text: string }
-interface Cut { clip: string; in_sec: number; dur_sec: number; rate: number; start_sec: number; credit: string; panel?: number; flip?: boolean }
+interface Cut { clip: string; in_sec: number; dur_sec: number; rate: number; start_sec: number; credit: string; panel?: number; variant?: number }
 interface Block { id: string; start_sec: number; end_sec: number; component: string; cuts: Cut[] }
 
 const FPS = 30;
 const LINES = timeline.lines as Line[];
 const MUTES = timeline.bgm_mute_windows as { start_frame: number; end_frame: number }[];
 const BLOCKS = (cutlist.blocks as Block[]).map((b, i, arr) => {
-  const from = LINES[i].start_frame;
+  const from = i === 0 ? 0 : LINES[i].start_frame; // 先頭ブロックは0フレームから
   const to = i + 1 < arr.length ? LINES[i + 1].start_frame : timeline.total_frames;
   return { ...b, from, dur: to - from };
 });
@@ -60,7 +60,7 @@ const STATS = [
 // 効果音（市販ゲームの音は使わない。studio/public/audio/sfx_*.wav はオリジナル）
 const at = (bid: string, sec = 0) => BY_ID[bid].from + Math.round(sec * FPS);
 const SFX: { from: number; file: string; vol: number }[] = [
-  { from: at("B01", 5), file: "sfx_rank_stamp", vol: 0.6 },
+  { from: at("B01", 5.3), file: "sfx_rank_stamp", vol: 0.6 },
   { from: at("B06", 0.5), file: "sfx_ui_pop", vol: 0.55 },
   { from: at("B08", 2), file: "sfx_nerf_down", vol: 0.6 },
   { from: at("B11", 0.3), file: "sfx_buff_up", vol: 0.6 },
@@ -95,7 +95,7 @@ const CutReel: React.FC<{ block: (typeof BLOCKS)[number]; exclude?: string }> = 
             <AbsoluteFill>
               <Loop durationInFrames={Math.max(segFrames(c), Math.min(until - from, segFrames(c) + 10))} layout="none">
                 <OffthreadVideo src={staticFile(seg(block.id, block.cuts.indexOf(c)))} muted playbackRate={c.rate}
-                  style={{ width: "100%", height: "100%", objectFit: "cover", transform: [c.flip ? "scaleX(-1)" : "", ZOOM[c.clip] ? `scale(${ZOOM[c.clip].s}) translate(0, ${ZOOM[c.clip].ty}%)` : ""].join(" ").trim() || undefined }} />
+                  style={{ width: "100%", height: "100%", objectFit: "cover", transform: [(c.variant ?? 0) % 2 === 1 ? "scaleX(-1)" : "", (c.variant ?? 0) >= 2 ? "scale(1.3)" : "", ZOOM[c.clip] ? `scale(${ZOOM[c.clip].s}) translate(0, ${ZOOM[c.clip].ty}%)` : ""].join(" ").trim() || undefined }} />
               </Loop>
               <div style={{ position: "absolute", right: 28, bottom: 18, fontSize: 20, color: "rgba(255,255,255,0.72)", textShadow: "0 1px 3px #000" }}>
                 {shortCredit(c)}
@@ -376,7 +376,7 @@ export const BrownBearFullDocumentaryComposition: React.FC = () => {
       {BLOCKS.map((b) => {
         const Scene = SCENES[b.id];
         return (
-          <Sequence key={b.id} from={b.id === "B01" ? 0 : b.from} durationInFrames={b.id === "B01" ? b.from + b.dur : b.dur}>
+          <Sequence key={b.id} from={b.from} durationInFrames={b.dur}>
             <Scene />
           </Sequence>
         );
