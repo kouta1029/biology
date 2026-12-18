@@ -36,7 +36,9 @@ const BLOCKS = (cutlist.blocks as Block[]).map((b, i, arr) => {
 const BY_ID = Object.fromEntries(BLOCKS.map((b) => [b.id, b]));
 const seg = (bid: string, j: number) => `media/bb/${bid}_${String(j).padStart(2, "0")}.mp4`;
 const segFrames = (c: Cut) => Math.max(30, Math.round(c.dur_sec * c.rate * FPS));
-const shortCredit = (c: Cut) => c.credit.replace(/\s*\/\s*/g, " / ");
+const shortCredit = (c: Cut) => c.credit;
+/** 遠景の素材は拡大して被写体を見せる（台帳の「拡大トリミング前提」） */
+const ZOOM: Record<string, { s: number; ty: number }> = { cx05: { s: 2.2, ty: -19 }, nps02: { s: 1.5, ty: -8 } };
 
 const CHAPTER_LABELS: Record<string, string> = {
   P1: "① 最強タンク説",
@@ -92,9 +94,9 @@ const CutReel: React.FC<{ block: (typeof BLOCKS)[number] }> = ({ block }) => {
             <AbsoluteFill>
               <Loop durationInFrames={segFrames(c)} layout="none">
                 <OffthreadVideo src={staticFile(seg(block.id, block.cuts.indexOf(c)))} muted playbackRate={c.rate}
-                  style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+                  style={{ width: "100%", height: "100%", objectFit: "cover", transform: ZOOM[c.clip] ? `scale(${ZOOM[c.clip].s}) translate(0, ${ZOOM[c.clip].ty}%)` : undefined }} />
               </Loop>
-              <div style={{ position: "absolute", right: 28, bottom: 18, fontSize: 18, color: "rgba(255,255,255,0.72)", textShadow: "0 1px 3px #000" }}>
+              <div style={{ position: "absolute", right: 28, bottom: 18, fontSize: 20, color: "rgba(255,255,255,0.72)", textShadow: "0 1px 3px #000" }}>
                 {shortCredit(c)}
               </div>
             </AbsoluteFill>
@@ -125,8 +127,8 @@ const Telop: React.FC<{ f: number; title?: string; lines?: { t: string; at?: num
           {l.t}
         </div>
       ))}
+      {source && <div style={{ opacity: fadeIn(f, 8), marginTop: 18, fontSize: 22, fontWeight: 700, color: "rgba(255,255,255,0.85)", textShadow: "0 1px 4px #000" }}>{source}</div>}
     </div>
-    {source && <div style={{ position: "absolute", left: 96, bottom: 240, fontSize: 20, color: "rgba(255,255,255,0.8)", textShadow: "0 1px 3px #000" }}>{source}</div>}
   </AbsoluteFill>
 );
 
@@ -150,7 +152,7 @@ const Subtitles: React.FC<{ frame: number }> = ({ frame }) => {
   let t = line.start_frame;
   for (const s of sents) {
     const d = ((line.end_frame - line.start_frame) * s.length) / total;
-    if (frame < t + d) return <HighlightedSubtitle text={s} fontSize={44} maxWidth={1560} bottom={64} />;
+    if (frame < t + d) return <HighlightedSubtitle text={s} fontSize={42} maxWidth={1720} bottom={56} />;
     t += d;
   }
   return null;
@@ -199,8 +201,8 @@ const SCENES: Record<string, React.FC> = {
       )}
     </VideoBlock>
   ),
-  B06: () => <StatusBlock bid="B06" highlight="PHY" source="出典：札幌市円山動物園「エゾヒグマ」" />,
-  B07: () => <StatusBlock bid="B07" highlight="HNT" source="出典：Christiansen & Wroe 2007・Ecology（犬歯の咬合力 約1410N）" />,
+  B06: () => <StatusBlock bid="B06" highlight="PHY" source="出典：札幌市円山動物園「エゾヒグマ」" after={{ title: "PHY 92：重戦車の体", lines: [{ t: "エゾヒグマのオス 150〜400kg", at: 6 }, { t: "短い距離なら時速 40〜50km", at: 30 }] }} />,
+  B07: () => <StatusBlock bid="B07" highlight="HNT" source="出典：Christiansen & Wroe 2007・Ecology 88:347" after={{ title: "HNT 82：咬合力", lines: [{ t: "犬歯 約1,410 N", at: 6, color: "#FACC15" }, { t: "裂肉歯 約1,895 N", at: 30 }] }} />,
   B08: () => {
     const f = useCurrentFrame();
     const b = BY_ID.B08;
@@ -246,7 +248,7 @@ const SCENES: Record<string, React.FC> = {
   B24: () => {
     const f = useCurrentFrame();
     const b = BY_ID.B24;
-    const labels = ["サケの川", "内陸", "海岸"];
+    const labels = ["サケの川（アラスカ）", "内陸（イエローストーン）", "沿岸の河口（アラスカ）"];
     return (
       <MultiVideoCompare frame={f} title="弱点3：維持コスト" caption="肉を多く食べる地域ほどメスが重い（相関 r=0.87）"
         source="出典：Hilderbrand et al. 1999・Can. J. Zool."
@@ -254,16 +256,16 @@ const SCENES: Record<string, React.FC> = {
     );
   },
   B25: () => <VideoBlock bid="B25">{(f) => <Telop f={f} tag="実測マッチアップ" title="野外データで3番勝負" lines={[{ t: "1戦目 ハイイロオオカミ", at: 40 }, { t: "2戦目 ホッキョクグマ", at: 70 }, { t: "3戦目 ？？？", at: 100, color: "#FB7185" }]} />}</VideoBlock>,
-  B26: () => <Matchup bid="B26" foe="ハイイロオオカミ" foeClip="cx22" foeTag="群れで仕留める" foeWeapon="数で勝る群れ" verdict="ヒグマがいると、オオカミが仕留める頻度が下がる（北欧・イエローストーン）" adv={["WIN", "LOSE"]} />,
+  B26: () => <Matchup bid="B26" foe="ハイイロオオカミ" foeClip="cx22" foeTag="群れで仕留める" foeWeapon="数で勝る群れ" verdict="ヒグマがいると、オオカミが仕留める頻度が下がる（北欧・イエローストーン）" source="出典：Tallian et al. 2017・Proc. R. Soc. B" adv={["WIN", "LOSE"]} />,
   B27: () => <VideoBlock bid="B27">{(f) => <Telop f={f} title="狩る回数そのものが減った" lines={[{ t: "判定：ヒグマ有利", at: 330, color: "#FACC15" }]} source="出典：Tallian et al. 2017・Proc. R. Soc. B" />}</VideoBlock>,
-  B28: () => <Matchup bid="B28" foe="ホッキョクグマ" foeClip="cx1" foeTag="体格はこちらが上" foeWeapon="体重・体格" verdict="カクトヴィクの骨の山：137回の遭遇の約半数でグリズリーが追い出した" adv={["WIN", "LOSE"]} />,
+  B28: () => <Matchup bid="B28" foe="ホッキョクグマ" foeClip="cx12" foeTag="体格はこちらが上" foeWeapon="体重・体格" verdict="カクトヴィクの骨の山：137回の遭遇の約半数でグリズリーが追い出した" source="出典：Miller et al. 2015・J. Mammal." adv={["WIN", "LOSE"]} />,
   B29: () => <VideoBlock bid="B29">{(f) => <Telop f={f} title="体格で負けても、引くのは相手" lines={[{ t: "これがブルーザーの戦い方", at: 200, color: "#38BDF8" }, { t: "判定：ヒグマやや有利", at: 400, color: "#FACC15" }]} source="出典：Miller et al. 2015" />}</VideoBlock>,
   B30: () => (
     <VideoBlock bid="B30">
       {(f) => <Telop f={f} pos="center" tag="3戦目" tagColor="#FB7185" title="アムールトラ" />}
     </VideoBlock>
   ),
-  B31: () => <Matchup bid="B31" foe="アムールトラ" foeClip="cx13" foeTag="待ち伏せの奇襲" foeWeapon="奇襲・体格差" verdict="トラの獲物にクマが来た64例のうち少なくとも11例で、クマが奪った（ツキノワグマを含む）" adv={["EVEN", "EVEN"]} />,
+  B31: () => <Matchup bid="B31" foe="アムールトラ" foeClip="cx13" foeTag="待ち伏せの奇襲" foeWeapon="奇襲・体格差" verdict="トラの獲物にクマが来た64例のうち少なくとも11例で、クマが奪った（ツキノワグマを含む）" source="出典：Seryodkin et al. 2018・Biology Bulletin" adv={["EVEN", "EVEN"]} />,
   B32: () => <VideoBlock bid="B32">{(f) => <Telop f={f} title="トラはクマを狩る" lines={[{ t: "トラの獲物763頭のうちクマ 2.2%（冬眠しない時期 4.5%）", at: 120 }, { t: "食べられたヒグマ9頭のうち6頭は大人のメス", at: 420, color: "#FB7185" }]} source="出典：Seryodkin et al. 2018（ツキノワグマを含む）" />}</VideoBlock>,
   B33: () => <VideoBlock bid="B33">{(f) => <Telop f={f} title="条件しだいで入れ替わる" lines={[{ t: "正面から：クマがトラから獲物を奪う場面も", at: 30, color: "#4ADE80" }, { t: "待ち伏せ＋体格差：トラが上", at: 200, color: "#FB7185" }, { t: "判定：条件つきで五分〜不利", at: 420, color: "#FACC15" }]} />}</VideoBlock>,
   B34: () => {
@@ -272,7 +274,7 @@ const SCENES: Record<string, React.FC> = {
     const labels = ["ヒグマ（コディアックのオス最大級）", "カバのオス（平均）", "サバンナゾウのオス（平均）"];
     const vals = [635, 1546, 6000];
     return (
-      <MultiVideoCompare frame={f} title="本物の陸上タンクと体重比較" caption="カバとゾウは、このサーバーではレイドボス枠" source="出典：米国魚類野生生物局ほか（設計書 §9 #13）" maxValue={6000}
+      <MultiVideoCompare frame={f} title="本物の陸上タンクと体重比較" caption="カバとゾウは、このサーバーではレイドボス枠" source="出典：米国魚類野生生物局（コディアックヒグマ）／サンディエゴ動物園野生生物連盟（カバ・アフリカゾウ）" maxValue={6000}
         cells={b.cuts.map((c, j) => ({ label: labels[j], videoSrc: seg("B34", j), credit: shortCredit(c), videoLoopFrames: segFrames(c), value: vals[j], valueText: `${vals[j].toLocaleString()} kg`, highlight: j === 0, appearFrame: j * 6 }))} />
     );
   },
@@ -304,7 +306,7 @@ const SCENES: Record<string, React.FC> = {
 };
 
 /** 4軸ステータスを実映像に重ねる（最初のカットの実映像） */
-const StatusBlock: React.FC<{ bid: string; highlight: string; withScore?: boolean; source?: string }> = ({ bid, highlight, withScore, source }) => {
+const StatusBlock: React.FC<{ bid: string; highlight: string; withScore?: boolean; source?: string; after?: { title: string; lines: { t: string; at?: number; color?: string }[] } }> = ({ bid, highlight, withScore, source, after }) => {
   const f = useCurrentFrame();
   const b = BY_ID[bid];
   // ステータスパネルは1カット目に重ね、2カット目以降は通常の実映像で流す
@@ -320,19 +322,20 @@ const StatusBlock: React.FC<{ bid: string; highlight: string; withScore?: boolea
           scoreLine={withScore ? { score: 86.3, rawTier: "S", finalTier: "S", appearFrame: 200 } : undefined}
           hideFinalTier={withScore} source={source} />
       </AbsoluteFill>
+      {after && f >= firstLen + 60 && <Telop f={f - firstLen - 60} title={after.title} lines={after.lines} source={source} />}
     </AbsoluteFill>
   );
 };
 
 const BEAR_SIDE = { name: "ヒグマ", roleTag: "ブルーザー", color: "#F59E0B", weapon: "体格・キル泥棒" };
 
-const Matchup: React.FC<{ bid: string; foe: string; foeClip: string; foeTag: string; foeWeapon: string; verdict: string; adv: ["WIN" | "LOSE" | "EVEN", "WIN" | "LOSE" | "EVEN"] }> = ({ bid, foe, foeClip, foeTag, foeWeapon, verdict, adv }) => {
+const Matchup: React.FC<{ bid: string; foe: string; foeClip: string; foeTag: string; foeWeapon: string; verdict: string; source: string; adv: ["WIN" | "LOSE" | "EVEN", "WIN" | "LOSE" | "EVEN"] }> = ({ bid, foe, foeClip, foeTag, foeWeapon, verdict, source, adv }) => {
   const f = useCurrentFrame();
   const b = BY_ID[bid];
   const bearIdx = Math.max(0, b.cuts.findIndex((c) => !c.clip.startsWith(foeClip)));
   const foeIdx = Math.max(0, b.cuts.findIndex((c) => c.clip.startsWith(foeClip)));
   return (
-    <MatchupCard frame={f} durationInFrames={b.dur} title={`ヒグマ vs ${foe}`} subtitle="野外で観察されたデータ" verdictText={verdict}
+    <MatchupCard frame={f} durationInFrames={b.dur} title={`ヒグマ vs ${foe}`} subtitle={`野外で観察されたデータ｜${source}`} verdictText={verdict}
       left={sideFromCut(bid, bearIdx, { ...BEAR_SIDE, advantage: adv[0] })}
       right={sideFromCut(bid, foeIdx, { name: foe, roleTag: foeTag, color: "#38BDF8", weapon: foeWeapon, advantage: adv[1] })} />
   );
