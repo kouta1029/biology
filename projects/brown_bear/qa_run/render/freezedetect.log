@@ -6,8 +6,8 @@ Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'out/brown-bear-final-master-ln.mp4':
     compatible_brands: isomiso2avc1mp41
     encoder         : Lavf63.1.102
     comment         : Made with Remotion 4.0.548
-  Duration: 00:10:16.70, start: 0.000000, bitrate: 7487 kb/s
-  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt470bg/unknown/unknown, progressive), 1920x1080 [SAR 1:1 DAR 16:9], 7285 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+  Duration: 00:10:16.70, start: 0.000000, bitrate: 7421 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt470bg/unknown/unknown, progressive), 1920x1080 [SAR 1:1 DAR 16:9], 7220 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
     Metadata:
       handler_name    : VideoHandler
       encoder         : Lavc63.1.102 libx264
@@ -32,5 +32,5 @@ Output #0, null, to 'pipe:':
       handler_name    : VideoHandler
     Side data:
       ICC Profile: (456 bytes)
-[out#0/null @ 0000018f29236600] video:7660KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
-frame=18499 fps=776 q=-0.0 Lsize=N/A time=00:10:16.63 bitrate=N/A speed=25.9x elapsed=0:00:23.83    
+[out#0/null @ 00000192c9893e00] video:7660KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame=18499 fps=779 q=-0.0 Lsize=N/A time=00:10:16.63 bitrate=N/A speed=  26x elapsed=0:00:23.73    
