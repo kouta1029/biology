@@ -10,6 +10,8 @@ export interface MatchupSide {
   /** 実映像MP4がある場合は対戦カード内で動画ループ再生（6:2:2新標準） */
   videoSrc?: string;
   videoLoopFrames?: number;
+  /** 映像の見せ方（左右反転など） */
+  videoTransform?: string;
   photoFit?: "cover" | "contain";
   color: string;
   weapon: string; // 例: "直径27cm眼（120m先検知）"
@@ -71,6 +73,7 @@ export const MatchupCard: React.FC<MatchupCardProps> = ({
                   height: "100%",
                   objectFit: "cover",
                   filter: "contrast(1.12) saturate(1.12)",
+                  transform: s.videoTransform,
                 }}
               />
             </Loop>

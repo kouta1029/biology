@@ -67,13 +67,13 @@ PLAN = {
     "B27": (["cx22", "nps19", "nps20"], "VideoOnly", 4),
     "B28": (["cx02", "cx04"], "MatchupCard", 4),
     "B29": (["cx05", "cx12"], "RoleTeaser", 4),
-    "B30": (["cx13"], "SilhouetteReveal", 0),
+    "B30": ([], "SilhouetteReveal", 0),
     "B31": (["cx04", "cx05"], "MatchupCard", 4),
     "B32": (["cx04", "cx05"], "MatchupCard+Telop", 4),
     "B33": (["cx05", "cx04"], "ConditionBar", 4),
-    "B34": (["cx04", "cx20", "cx19"], "MultiVideoCompare+WeightBar", 0),
-    "B35": (["cx05", "cx04", "cx02"], "RoleVerdictCard", 4),
-    "B36": (["cx03", "cx04", "cx02"], "TierBoardScene", 4),
+    "B34": (["cx03", "cx20", "cx19"], "MultiVideoCompare+WeightBar", 0),
+    "B35": (["cx05"], "RoleVerdictCard", 0),
+    "B36": (["cx03", "cx05"], "TierBoardScene", 0),
     "B37": (["cx03", "nps01"], "PatchNotesCard", 4),
     "B38": (["cx02", "cx04", "cx01"], "NextEpisodeSilhouette", 4),
 }
@@ -85,6 +85,21 @@ CREDIT = {
     "cx20": "映像：Amada44 / CC BY-SA 3.0", "cx22": "映像：Yellowstone National Park（パブリックドメイン）",
     **{k: "映像：NPS / Neal Herbert（パブリックドメイン）" for k in ("nps01", "nps02", "nps05", "nps19", "nps20")},
 }
+# 比較画面などの枠（向きを変えられない）は、各素材の使用可能区間の末尾を先に確保し、全画面のカットとは重ならないようにする
+RESERVED = {}  # (block, clip) -> in_sec
+_lns = TL["lines"]
+for _k, _ln in enumerate(_lns):
+    _clips, _comp, _cut = PLAN[_ln["id"]]
+    if _cut != 0:
+        continue
+    _d = (_lns[_k + 1]["start_sec"] if _k + 1 < len(_lns) else TL["total_sec"]) - _ln["start_sec"]
+    for _c in _clips:
+        segs = SEGS[_c]
+        a, b = segs[-1]
+        if (b - _d) - segs[0][0] >= 30:  # 全画面用に少なくとも30秒は残す
+            RESERVED[(_ln["id"], _c)] = round(b - _d, 2)
+            segs[-1] = (a, round(b - _d, 2))
+        # 足りない素材は通常の割り当て（全画面との重なりは反転などで見分ける）
 cursor = {k: [0, v[0][0]] for k, v in SEGS.items()}  # [区間番号, 位置]
 
 def take(cid, dur):
@@ -115,8 +130,11 @@ for k, ln in enumerate(_lines):
             cuts.append({"clip": cid, "in_sec": st, "dur_sec": round(du / rate, 2), "rate": rate})
     if cut == 0:  # 複数の映像を同時に並べる画面
         for i, c in enumerate(clips):
-            st = take(c, d)
-            room = min(b2 for a2, b2 in SEGS[c] if a2 <= st < b2) - st if any(a2 <= st < b2 for a2, b2 in SEGS[c]) else d
+            if (bid, c) in RESERVED:
+                st, room = RESERVED[(bid, c)], d
+            else:
+                st = take(c, d)
+                room = min(b2 for a2, b2 in SEGS[c] if a2 <= st < b2) - st if any(a2 <= st < b2 for a2, b2 in SEGS[c]) else d
             cuts.append({"clip": c, "in_sec": st, "dur_sec": round(min(d, room), 2), "rate": 1.0, "panel": i})
     else:
         filled = sum(c["dur_sec"] for c in cuts)
@@ -128,13 +146,18 @@ for k, ln in enumerate(_lines):
             filled += du
             i += 1
     t = ln["start_sec"] if k else 0.0  # 先頭ブロックは動画の0秒から映像を出す
-    for c in cuts:
+    for ci, c in enumerate(cuts):
         a, b_ = c["in_sec"], c["in_sec"] + c["dur_sec"] * c["rate"]
         prev = USED.setdefault(c["clip"], [])
-        n_over = sum(1 for x, y in prev if a < y and x < b_)
-        if n_over and c["clip"] not in NOFLIP:
-            c["variant"] = n_over  # 1: 左右反転, 2: 拡大, 3: 反転＋拡大
-        prev.append((a, b_))
+        taken = {v for x, y, v in prev if a < y and x < b_}
+        v = 0
+        fixed_orient = "panel" in c or (comp.split("(")[0] == "OverlayStatusHud" and ci == 0) or (comp == "MatchupCard" and ci <= 1)
+        if c["clip"] not in NOFLIP:  # 比較画面・HUD・対戦カードの枠は変形できないので元の向きのまま
+            while v in taken:
+                v += 1
+            if v:
+                c["variant"] = v  # 重なる既出の画と違う見せ方（反転・構図）。コンポジションの VARIANTS に対応
+        prev.append((a, b_, v))
         if "panel" not in c:
             c["start_sec"] = round(t, 3); t += c["dur_sec"]
         else:

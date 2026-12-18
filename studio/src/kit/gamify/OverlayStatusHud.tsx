@@ -9,6 +9,8 @@ export interface OverlayStatusHudProps {
   /** 全画面で流す実映像（プロキシMP4、public/ からの相対パス） */
   videoSrc: string;
   videoLoopFrames?: number;
+  /** 映像の見せ方（左右反転など） */
+  videoTransform?: string;
   /** 実映像のクレジット（右下に小さく表示） */
   credit: string;
   speciesName: string;
@@ -41,6 +43,7 @@ export const OverlayStatusHud: React.FC<OverlayStatusHudProps> = ({
   frame,
   videoSrc,
   videoLoopFrames = 330,
+  videoTransform,
   credit,
   speciesName,
   scientificName,
@@ -64,7 +67,7 @@ export const OverlayStatusHud: React.FC<OverlayStatusHudProps> = ({
         <OffthreadVideo
           src={staticFile(videoSrc)}
           muted
-          style={{ width: "100%", height: "100%", objectFit: "cover", filter: colorGrade ?? "contrast(1.08) saturate(1.08)" }}
+          style={{ width: "100%", height: "100%", objectFit: "cover", filter: colorGrade ?? "contrast(1.08) saturate(1.08)", transform: videoTransform }}
         />
       </Loop>
       {/* Layer 2: 全画面グラデーションのスクリム（固定ボックスにしない。AGENTS.md §6.3） */}
