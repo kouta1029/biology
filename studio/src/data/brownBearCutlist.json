@@ -1199,31 +1199,12 @@
    "component": "RoleTeaser",
    "cuts": [
     {
-     "clip": "cx12",
-     "in_sec": 15,
-     "dur_sec": 4,
-     "rate": 1.0,
-     "start_sec": 434.064,
-     "src": "raw_footage_proxy/Polar_bears_in_Alaska_720p.mp4",
-     "credit": "映像：Kiliii Yuyan / CC BY 3.0"
-    },
-    {
-     "clip": "cx30",
-     "in_sec": 63.3,
-     "dur_sec": 4,
-     "rate": 1.0,
-     "variant": 1,
-     "start_sec": 438.064,
-     "src": "raw/proxy/cx30.mp4",
-     "credit": "映像：USFWS/NCTC（パブリックドメイン）"
-    },
-    {
      "clip": "cx05",
      "in_sec": 0,
      "dur_sec": 4,
      "rate": 1.0,
      "variant": 1,
-     "start_sec": 442.064,
+     "start_sec": 434.064,
      "src": "raw_footage_proxy/Brown_bears_play_fighting_720p.mp4",
      "credit": "映像：Katmai National Park and Preserve / CC BY 2.0"
     },
@@ -1233,9 +1214,29 @@
      "dur_sec": 4,
      "rate": 1.0,
      "variant": 1,
-     "start_sec": 446.064,
+     "start_sec": 438.064,
      "src": "raw_footage_proxy/Polar_bears_in_Alaska_720p.mp4",
      "credit": "映像：Kiliii Yuyan / CC BY 3.0"
+    },
+    {
+     "clip": "cx30",
+     "in_sec": 63.3,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "variant": 1,
+     "start_sec": 442.064,
+     "src": "raw/proxy/cx30.mp4",
+     "credit": "映像：USFWS/NCTC（パブリックドメイン）"
+    },
+    {
+     "clip": "cx05",
+     "in_sec": 5.5,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "variant": 1,
+     "start_sec": 446.064,
+     "src": "raw_footage_proxy/Brown_bears_play_fighting_720p.mp4",
+     "credit": "映像：Katmai National Park and Preserve / CC BY 2.0"
     },
     {
      "clip": "cx30",
@@ -1292,7 +1293,7 @@
     },
     {
      "clip": "cx05",
-     "in_sec": 5.5,
+     "in_sec": 10.0,
      "dur_sec": 4,
      "rate": 1.0,
      "variant": 1,
@@ -1322,10 +1323,9 @@
     },
     {
      "clip": "cx05",
-     "in_sec": 10.0,
+     "in_sec": 20.0,
      "dur_sec": 4,
      "rate": 1.0,
-     "variant": 1,
      "start_sec": 475.883,
      "src": "raw_footage_proxy/Brown_bears_play_fighting_720p.mp4",
      "credit": "映像：Katmai National Park and Preserve / CC BY 2.0"
@@ -1350,9 +1350,10 @@
    "cuts": [
     {
      "clip": "cx05",
-     "in_sec": 20.0,
+     "in_sec": 33.5,
      "dur_sec": 4,
      "rate": 1.0,
+     "variant": 1,
      "start_sec": 483.985,
      "src": "raw_footage_proxy/Brown_bears_play_fighting_720p.mp4",
      "credit": "映像：Katmai National Park and Preserve / CC BY 2.0"
@@ -1379,7 +1380,7 @@
     },
     {
      "clip": "cx05",
-     "in_sec": 33.5,
+     "in_sec": 49.0,
      "dur_sec": 4,
      "rate": 1.0,
      "variant": 1,
@@ -1399,7 +1400,7 @@
     },
     {
      "clip": "cx05",
-     "in_sec": 48.0,
+     "in_sec": 55.0,
      "dur_sec": 5.0,
      "rate": 1.0,
      "variant": 1,
@@ -1417,7 +1418,7 @@
    "cuts": [
     {
      "clip": "cx05",
-     "in_sec": 56.0,
+     "in_sec": 62.5,
      "dur_sec": 4,
      "rate": 1.0,
      "variant": 1,
@@ -1436,14 +1437,14 @@
      "credit": "映像：Jussy / CC BY 3.0"
     },
     {
-     "clip": "cx05",
-     "in_sec": 62.5,
+     "clip": "cx30",
+     "in_sec": 6.8,
      "dur_sec": 4,
      "rate": 1.0,
-     "variant": 1,
+     "variant": 4,
      "start_sec": 516.99,
-     "src": "raw_footage_proxy/Brown_bears_play_fighting_720p.mp4",
-     "credit": "映像：Katmai National Park and Preserve / CC BY 2.0"
+     "src": "raw/proxy/cx30.mp4",
+     "credit": "映像：USFWS/NCTC（パブリックドメイン）"
     },
     {
      "clip": "cx03",
