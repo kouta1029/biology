@@ -30,7 +30,7 @@ SEGS = {
 # nps07（4:3の小窓・低画質）と cx06（352x240）は書き出し後の確認で除外
 # 特定の区間（設計書 §5.1）
 FIXED = {
-    "B30": [("cx13", 20.0, 3.08, 0.5)],           # 放獣のジャンプを0.5倍スローで
+    "B30": [("cx13", 0.7, 4.07, 1.0), ("cx13", 20.95, 1.05, 0.5)],  # 檻の中のトラ → 飛び出しを0.5倍スローで（素材は22秒で空の檻になる）
     "B14": [("cx22", 115.0, 4.0, 1.0), ("cx22", 125.0, 4.0, 1.0)],
     "B28": [("cx12", 0.0, 5.0, 1.0)],              # 対戦カード（冒頭5秒）の相手側だけに使う
     "B31": [("cx13", 0.0, 5.0, 1.0)],  # オオカミの群れが獲物に（1:55〜）
@@ -107,7 +107,7 @@ NOFLIP = {"cx13"}  # ナンバープレートなど文字が映る素材
 _lines = TL["lines"]
 for k, ln in enumerate(_lines):
     nxt = _lines[k + 1]["start_sec"] if k + 1 < len(_lines) else TL["total_sec"]
-    bid, d = ln["id"], nxt - ln["start_sec"]
+    bid, d = ln["id"], nxt - (ln["start_sec"] if k else 0.0)
     clips, comp, cut = PLAN[bid]
     cuts = []
     if bid in FIXED:
@@ -127,20 +127,21 @@ for k, ln in enumerate(_lines):
             cuts.append({"clip": c, "in_sec": take(c, du), "dur_sec": round(du, 2), "rate": 1.0})
             filled += du
             i += 1
-    t = ln["start_sec"]
+    t = ln["start_sec"] if k else 0.0  # 先頭ブロックは動画の0秒から映像を出す
     for c in cuts:
         a, b_ = c["in_sec"], c["in_sec"] + c["dur_sec"] * c["rate"]
         prev = USED.setdefault(c["clip"], [])
-        if any(a < y and x < b_ for x, y, _f in prev) and c["clip"] not in NOFLIP:
-            c["flip"] = not any(f for x, y, f in prev if a < y and x < b_)
-        prev.append((a, b_, c.get("flip", False)))
+        n_over = sum(1 for x, y in prev if a < y and x < b_)
+        if n_over and c["clip"] not in NOFLIP:
+            c["variant"] = n_over  # 1: 左右反転, 2: 拡大, 3: 反転＋拡大
+        prev.append((a, b_))
         if "panel" not in c:
             c["start_sec"] = round(t, 3); t += c["dur_sec"]
         else:
             c["start_sec"] = round(ln["start_sec"], 3)
         c["src"] = LED[c["clip"]]["proxy_file"]
         c["credit"] = CREDIT[c["clip"]]
-    out.append({"id": bid, "start_sec": ln["start_sec"], "end_sec": ln["end_sec"], "component": comp, "cuts": cuts})
+    out.append({"id": bid, "start_sec": ln["start_sec"] if k else 0.0, "end_sec": ln["end_sec"], "component": comp, "cuts": cuts})
 
 json.dump({"version": os.path.basename(_TLP), "fps": FPS, "total_sec": TL["total_sec"], "blocks": out},
           open(OUT, "w"), ensure_ascii=False, indent=1)
