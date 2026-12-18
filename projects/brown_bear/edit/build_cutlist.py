@@ -42,6 +42,8 @@ FIXED = {
     "B31": [("cx13", 0.0, 5.0, 1.0), ("cx04", 30.0, 4.0, 1.0)],  # 対戦カード：トラ側は檻のトラ、ヒグマ側は川の中の2頭（カードの帯の中にクマが入る区間）
     "B15": [("cx22", 135.0, 4.0, 1.0), ("cx02", 17.0, 4.0, 1.0)]  # 奪う側：サケをくわえて歩くヒグマ,
 }
+# 対戦カードの横長の枠に映す範囲（object-position）。us01 は動物が画面の下3分の1を走る
+CARD_POS = {("B26", 1): "50% 88%"}
 # ブロック → 使う素材（優先順）と画面部品
 PLAN = {
     "B01": (["cx01", "cx02", "cx04", "nps01", "cx03", "cx30"], "QuickCut+HudStamp", 2.5),
@@ -283,6 +285,8 @@ for k, ln in enumerate(_lines):
             c["start_sec"] = round(t, 3); t += c["dur_sec"]
         else:
             c["start_sec"] = round(ln["start_sec"], 3)
+        if (bid, ci) in CARD_POS:
+            c["card_pos"] = CARD_POS[(bid, ci)]
         c["src"] = LED[c["clip"]]["proxy_file"]
         c["credit"] = CREDIT[c["clip"]]
     out.append({"id": bid, "start_sec": ln["start_sec"] if k else 0.0, "end_sec": ln["end_sec"], "component": comp, "cuts": cuts})
