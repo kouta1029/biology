@@ -30,10 +30,11 @@ SEGS = {
 # nps07（4:3の小窓・低画質）と cx06（352x240）は書き出し後の確認で除外
 # 特定の区間（設計書 §5.1）
 FIXED = {
-    "B06": [("cx02", 8.0, 2.0, 0.5)],            # 突進カットを0.5倍スローで
-    "B30": [("cx13", 21.0, 1.5, 0.5)],           # 放獣のジャンプを0.5倍スローで
-    "B14": [("cx22", 115.0, 4.0, 1.0), ("cx22", 125.0, 4.0, 1.0)],  # オオカミの群れが獲物に（1:55〜）
-    "B15": [("cx22", 135.0, 4.0, 1.0), ("cx02", 21.0, 4.0, 1.0)]  # 奪う側：サケをくわえて歩くヒグマ,
+    "B30": [("cx13", 20.0, 3.08, 0.5)],           # 放獣のジャンプを0.5倍スローで
+    "B14": [("cx22", 115.0, 4.0, 1.0), ("cx22", 125.0, 4.0, 1.0)],
+    "B28": [("cx12", 0.0, 5.0, 1.0)],              # 対戦カード（冒頭5秒）の相手側だけに使う
+    "B31": [("cx13", 0.0, 5.0, 1.0)],  # オオカミの群れが獲物に（1:55〜）
+    "B15": [("cx22", 135.0, 4.0, 1.0), ("cx02", 17.0, 4.0, 1.0)]  # 奪う側：サケをくわえて歩くヒグマ,
 }
 # ブロック → 使う素材（優先順）と画面部品
 PLAN = {
@@ -50,7 +51,7 @@ PLAN = {
     "B11": (["cx03", "cx01", "cx04"], "SkillPopup", 4),
     "B12": (["cx03", "cx02", "cx05"], "DietChart", 4),
     "B13": (["cx03", "cx04"], "VideoOnly", 4),
-    "B14": (["cx22", "cx02"], "SkillPopup+PinP", 4),
+    "B14": (["cx22", "cx04"], "SkillPopup+PinP", 4),
     "B15": (["cx22", "cx02"], "MultiVideoCompare(仕留める側/奪う側)", 4),
     "B16": (["nps01", "cx03"], "SkillPopup+BedRestHud", 4),
     "B17": (["nps01", "cx01"], "SpeciesLabel", 4),
@@ -64,13 +65,13 @@ PLAN = {
     "B25": (["cx04", "cx22", "cx12"], "MatchupTeaser", 4),
     "B26": (["cx04", "cx22"], "MatchupCard", 4),
     "B27": (["cx22", "nps19", "nps20"], "VideoOnly", 4),
-    "B28": (["cx02", "cx12", "cx04"], "MatchupCard", 4),
+    "B28": (["cx02", "cx04"], "MatchupCard", 4),
     "B29": (["cx05", "cx12"], "RoleTeaser", 4),
     "B30": (["cx13"], "SilhouetteReveal", 0),
-    "B31": (["cx04", "cx13", "cx05"], "MatchupCard", 4),
+    "B31": (["cx04", "cx05"], "MatchupCard", 4),
     "B32": (["cx04", "cx05"], "MatchupCard+Telop", 4),
     "B33": (["cx05", "cx04"], "ConditionBar", 4),
-    "B34": (["cx01", "cx20", "cx19"], "MultiVideoCompare+WeightBar", 0),
+    "B34": (["cx04", "cx20", "cx19"], "MultiVideoCompare+WeightBar", 0),
     "B35": (["cx05", "cx04", "cx02"], "RoleVerdictCard", 4),
     "B36": (["cx03", "cx04", "cx02"], "TierBoardScene", 4),
     "B37": (["cx03", "nps01"], "PatchNotesCard", 4),
@@ -101,8 +102,12 @@ def take(cid, dur):
     return round(segs[0][0], 2)
 
 out = []
-for ln in TL["lines"]:
-    bid, d = ln["id"], ln["end_sec"] - ln["start_sec"]
+USED = {}  # clip -> [(a, b)] 使用済み区間。重なる再使用は左右反転して同じ画に見えないようにする
+NOFLIP = {"cx13"}  # ナンバープレートなど文字が映る素材
+_lines = TL["lines"]
+for k, ln in enumerate(_lines):
+    nxt = _lines[k + 1]["start_sec"] if k + 1 < len(_lines) else TL["total_sec"]
+    bid, d = ln["id"], nxt - ln["start_sec"]
     clips, comp, cut = PLAN[bid]
     cuts = []
     if bid in FIXED:
@@ -124,6 +129,11 @@ for ln in TL["lines"]:
             i += 1
     t = ln["start_sec"]
     for c in cuts:
+        a, b_ = c["in_sec"], c["in_sec"] + c["dur_sec"] * c["rate"]
+        prev = USED.setdefault(c["clip"], [])
+        if any(a < y and x < b_ for x, y, _f in prev) and c["clip"] not in NOFLIP:
+            c["flip"] = not any(f for x, y, f in prev if a < y and x < b_)
+        prev.append((a, b_, c.get("flip", False)))
         if "panel" not in c:
             c["start_sec"] = round(t, 3); t += c["dur_sec"]
         else:

@@ -36,7 +36,7 @@
     {
      "clip": "nps01",
      "in_sec": 2,
-     "dur_sec": 1.52,
+     "dur_sec": 2.27,
      "rate": 1.0,
      "start_sec": 7.8,
      "src": "media/nps01.mp4",
@@ -61,7 +61,7 @@
     },
     {
      "clip": "nps01",
-     "in_sec": 4.02,
+     "in_sec": 4.77,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 14.074,
@@ -71,7 +71,7 @@
     {
      "clip": "cx01",
      "in_sec": 7.5,
-     "dur_sec": 3.87,
+     "dur_sec": 4.21,
      "rate": 1.0,
      "start_sec": 18.074,
      "src": "raw_footage_proxy/Brown_Bear_Ursus_arctos_720p.mp4",
@@ -97,7 +97,7 @@
     {
      "clip": "cx05",
      "in_sec": 0,
-     "dur_sec": 4.53,
+     "dur_sec": 4.87,
      "rate": 1.0,
      "start_sec": 26.286,
      "src": "raw_footage_proxy/Brown_bears_play_fighting_720p.mp4",
@@ -122,8 +122,8 @@
     },
     {
      "clip": "cx01",
-     "in_sec": 11.87,
-     "dur_sec": 2.1,
+     "in_sec": 12.21,
+     "dur_sec": 3.25,
      "rate": 1.0,
      "start_sec": 35.159,
      "src": "raw_footage_proxy/Brown_Bear_Ursus_arctos_720p.mp4",
@@ -139,7 +139,7 @@
    "cuts": [
     {
      "clip": "cx01",
-     "in_sec": 14.47,
+     "in_sec": 15.96,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 38.411,
@@ -148,7 +148,7 @@
     },
     {
      "clip": "nps01",
-     "in_sec": 8.52,
+     "in_sec": 9.27,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 42.411,
@@ -157,7 +157,7 @@
     },
     {
      "clip": "cx01",
-     "in_sec": 18.97,
+     "in_sec": 20.46,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 46.411,
@@ -166,8 +166,8 @@
     },
     {
      "clip": "nps01",
-     "in_sec": 13.02,
-     "dur_sec": 4.52,
+     "in_sec": 13.77,
+     "dur_sec": 4.96,
      "rate": 1.0,
      "start_sec": 50.411,
      "src": "media/nps01.mp4",
@@ -183,30 +183,30 @@
    "cuts": [
     {
      "clip": "cx02",
-     "in_sec": 8.0,
-     "dur_sec": 4.0,
-     "rate": 0.5,
-     "start_sec": 55.373,
-     "src": "raw_footage_proxy/Brown_bear_fishing_for_salmon_--_Crescent_Lake_Alaska_-_August_2015_720p.mp4",
-     "credit": "映像：Mike's Birds / CC BY-SA 2.0"
-    },
-    {
-     "clip": "cx02",
      "in_sec": 7.5,
      "dur_sec": 4,
      "rate": 1.0,
-     "start_sec": 59.373,
+     "start_sec": 55.373,
      "src": "raw_footage_proxy/Brown_bear_fishing_for_salmon_--_Crescent_Lake_Alaska_-_August_2015_720p.mp4",
      "credit": "映像：Mike's Birds / CC BY-SA 2.0"
     },
     {
      "clip": "cx04",
      "in_sec": 3.0,
-     "dur_sec": 3.84,
+     "dur_sec": 4,
      "rate": 1.0,
-     "start_sec": 63.373,
+     "start_sec": 59.373,
      "src": "raw_footage_proxy/Grizzly_bears_Ursus_arctos_in_Alaska_720p.mp4",
      "credit": "映像：Jerry Harlin / CC BY 3.0"
+    },
+    {
+     "clip": "cx02",
+     "in_sec": 12.0,
+     "dur_sec": 4.28,
+     "rate": 1.0,
+     "start_sec": 63.373,
+     "src": "raw_footage_proxy/Brown_bear_fishing_for_salmon_--_Crescent_Lake_Alaska_-_August_2015_720p.mp4",
+     "credit": "映像：Mike's Birds / CC BY-SA 2.0"
     }
    ]
   },
@@ -218,7 +218,7 @@
    "cuts": [
     {
      "clip": "cx04",
-     "in_sec": 7.34,
+     "in_sec": 7.5,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 67.653,
@@ -227,7 +227,7 @@
     },
     {
      "clip": "cx02",
-     "in_sec": 12.0,
+     "in_sec": 16.78,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 71.653,
@@ -236,12 +236,21 @@
     },
     {
      "clip": "cx01",
-     "in_sec": 23.47,
-     "dur_sec": 5.27,
+     "in_sec": 24.96,
+     "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 75.653,
      "src": "raw_footage_proxy/Brown_Bear_Ursus_arctos_720p.mp4",
      "credit": "映像：USFWS/NCTC（パブリックドメイン）"
+    },
+    {
+     "clip": "cx04",
+     "in_sec": 12.0,
+     "dur_sec": 2.02,
+     "rate": 1.0,
+     "start_sec": 79.653,
+     "src": "raw_footage_proxy/Grizzly_bears_Ursus_arctos_in_Alaska_720p.mp4",
+     "credit": "映像：Jerry Harlin / CC BY 3.0"
     }
    ]
   },
@@ -254,9 +263,10 @@
     {
      "clip": "cx01",
      "in_sec": 0.7,
-     "dur_sec": 19.78,
+     "dur_sec": 20.22,
      "rate": 1.0,
      "panel": 0,
+     "flip": true,
      "start_sec": 81.673,
      "src": "raw_footage_proxy/Brown_Bear_Ursus_arctos_720p.mp4",
      "credit": "映像：USFWS/NCTC（パブリックドメイン）"
@@ -291,7 +301,7 @@
    "cuts": [
     {
      "clip": "cx04",
-     "in_sec": 11.84,
+     "in_sec": 14.52,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 101.889,
@@ -300,16 +310,17 @@
     },
     {
      "clip": "cx01",
-     "in_sec": 20.98,
+     "in_sec": 21.42,
      "dur_sec": 4,
      "rate": 1.0,
+     "flip": true,
      "start_sec": 105.889,
      "src": "raw_footage_proxy/Brown_Bear_Ursus_arctos_720p.mp4",
      "credit": "映像：USFWS/NCTC（パブリックドメイン）"
     },
     {
      "clip": "cx04",
-     "in_sec": 16.34,
+     "in_sec": 19.02,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 109.889,
@@ -318,21 +329,31 @@
     },
     {
      "clip": "cx01",
-     "in_sec": 25.48,
+     "in_sec": 25.92,
      "dur_sec": 4,
      "rate": 1.0,
+     "flip": true,
      "start_sec": 113.889,
      "src": "raw_footage_proxy/Brown_Bear_Ursus_arctos_720p.mp4",
      "credit": "映像：USFWS/NCTC（パブリックドメイン）"
     },
     {
      "clip": "cx04",
-     "in_sec": 20.84,
-     "dur_sec": 5.1,
+     "in_sec": 23.52,
+     "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 117.889,
      "src": "raw_footage_proxy/Grizzly_bears_Ursus_arctos_in_Alaska_720p.mp4",
      "credit": "映像：Jerry Harlin / CC BY 3.0"
+    },
+    {
+     "clip": "cx01",
+     "in_sec": 30.42,
+     "dur_sec": 2.25,
+     "rate": 1.0,
+     "start_sec": 121.889,
+     "src": "raw_footage_proxy/Brown_Bear_Ursus_arctos_720p.mp4",
+     "credit": "映像：USFWS/NCTC（パブリックドメイン）"
     }
    ]
   },
@@ -344,7 +365,7 @@
    "cuts": [
     {
      "clip": "cx05",
-     "in_sec": 5.03,
+     "in_sec": 5.37,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 124.137,
@@ -353,8 +374,8 @@
     },
     {
      "clip": "cx01",
-     "in_sec": 29.98,
-     "dur_sec": 3.49,
+     "in_sec": 33.16,
+     "dur_sec": 3.93,
      "rate": 1.0,
      "start_sec": 128.137,
      "src": "raw_footage_proxy/Brown_Bear_Ursus_arctos_720p.mp4",
@@ -379,16 +400,17 @@
     },
     {
      "clip": "cx01",
-     "in_sec": 33.96,
+     "in_sec": 0.7,
      "dur_sec": 4,
      "rate": 1.0,
+     "flip": false,
      "start_sec": 136.065,
      "src": "raw_footage_proxy/Brown_Bear_Ursus_arctos_720p.mp4",
      "credit": "映像：USFWS/NCTC（パブリックドメイン）"
     },
     {
      "clip": "cx04",
-     "in_sec": 26.44,
+     "in_sec": 28.02,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 140.065,
@@ -398,7 +420,7 @@
     {
      "clip": "cx03",
      "in_sec": 4.5,
-     "dur_sec": 4.73,
+     "dur_sec": 5.17,
      "rate": 1.0,
      "start_sec": 144.065,
      "src": "raw_footage_proxy/Grizzly_bear_and_her_cubs_eating_grass_720p.mp4",
@@ -414,7 +436,7 @@
    "cuts": [
     {
      "clip": "cx03",
-     "in_sec": 9.73,
+     "in_sec": 10.17,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 149.231,
@@ -423,7 +445,7 @@
     },
     {
      "clip": "cx02",
-     "in_sec": 16.5,
+     "in_sec": 21.28,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 153.231,
@@ -432,8 +454,8 @@
     },
     {
      "clip": "cx05",
-     "in_sec": 9.53,
-     "dur_sec": 5.05,
+     "in_sec": 9.87,
+     "dur_sec": 5.49,
      "rate": 1.0,
      "start_sec": 157.231,
      "src": "raw_footage_proxy/Brown_bears_play_fighting_720p.mp4",
@@ -449,7 +471,7 @@
    "cuts": [
     {
      "clip": "cx03",
-     "in_sec": 14.23,
+     "in_sec": 14.67,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 162.716,
@@ -458,7 +480,7 @@
     },
     {
      "clip": "cx04",
-     "in_sec": 30.94,
+     "in_sec": 32.52,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 166.716,
@@ -467,7 +489,7 @@
     },
     {
      "clip": "cx03",
-     "in_sec": 18.73,
+     "in_sec": 19.17,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 170.716,
@@ -476,8 +498,8 @@
     },
     {
      "clip": "cx04",
-     "in_sec": 35.44,
-     "dur_sec": 3.48,
+     "in_sec": 37.02,
+     "dur_sec": 3.92,
      "rate": 1.0,
      "start_sec": 174.716,
      "src": "raw_footage_proxy/Grizzly_bears_Ursus_arctos_in_Alaska_720p.mp4",
@@ -519,13 +541,13 @@
      "credit": "映像：Yellowstone National Park（パブリックドメイン）"
     },
     {
-     "clip": "cx02",
-     "in_sec": 21.0,
-     "dur_sec": 4.55,
+     "clip": "cx04",
+     "in_sec": 41.44,
+     "dur_sec": 4.99,
      "rate": 1.0,
      "start_sec": 190.633,
-     "src": "raw_footage_proxy/Brown_bear_fishing_for_salmon_--_Crescent_Lake_Alaska_-_August_2015_720p.mp4",
-     "credit": "映像：Mike's Birds / CC BY-SA 2.0"
+     "src": "raw_footage_proxy/Grizzly_bears_Ursus_arctos_in_Alaska_720p.mp4",
+     "credit": "映像：Jerry Harlin / CC BY 3.0"
     }
    ]
   },
@@ -546,9 +568,10 @@
     },
     {
      "clip": "cx02",
-     "in_sec": 21.0,
+     "in_sec": 17.0,
      "dur_sec": 4.0,
      "rate": 1.0,
+     "flip": true,
      "start_sec": 199.628,
      "src": "raw_footage_proxy/Brown_bear_fishing_for_salmon_--_Crescent_Lake_Alaska_-_August_2015_720p.mp4",
      "credit": "映像：Mike's Birds / CC BY-SA 2.0"
@@ -556,7 +579,7 @@
     {
      "clip": "cx22",
      "in_sec": 60,
-     "dur_sec": 3.74,
+     "dur_sec": 4.18,
      "rate": 1.0,
      "start_sec": 203.628,
      "src": "raw_footage_proxy/Wolf_b-roll_footage_720p.mp4",
@@ -572,7 +595,7 @@
    "cuts": [
     {
      "clip": "nps01",
-     "in_sec": 18.05,
+     "in_sec": 19.24,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 207.812,
@@ -581,7 +604,7 @@
     },
     {
      "clip": "cx03",
-     "in_sec": 23.23,
+     "in_sec": 23.67,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 211.812,
@@ -590,7 +613,7 @@
     },
     {
      "clip": "nps01",
-     "in_sec": 22.55,
+     "in_sec": 23.74,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 215.812,
@@ -599,8 +622,8 @@
     },
     {
      "clip": "cx03",
-     "in_sec": 27.73,
-     "dur_sec": 4.8,
+     "in_sec": 28.17,
+     "dur_sec": 5.24,
      "rate": 1.0,
      "start_sec": 219.812,
      "src": "raw_footage_proxy/Grizzly_bear_and_her_cubs_eating_grass_720p.mp4",
@@ -616,7 +639,7 @@
    "cuts": [
     {
      "clip": "nps01",
-     "in_sec": 27.05,
+     "in_sec": 28.24,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 225.052,
@@ -625,16 +648,17 @@
     },
     {
      "clip": "cx01",
-     "in_sec": 0.7,
+     "in_sec": 5.2,
      "dur_sec": 4,
      "rate": 1.0,
+     "flip": false,
      "start_sec": 229.052,
      "src": "raw_footage_proxy/Brown_Bear_Ursus_arctos_720p.mp4",
      "credit": "映像：USFWS/NCTC（パブリックドメイン）"
     },
     {
      "clip": "nps01",
-     "in_sec": 31.55,
+     "in_sec": 32.74,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 233.052,
@@ -643,16 +667,17 @@
     },
     {
      "clip": "cx01",
-     "in_sec": 5.2,
+     "in_sec": 9.7,
      "dur_sec": 4,
      "rate": 1.0,
+     "flip": false,
      "start_sec": 237.052,
      "src": "raw_footage_proxy/Brown_Bear_Ursus_arctos_720p.mp4",
      "credit": "映像：USFWS/NCTC（パブリックドメイン）"
     },
     {
      "clip": "nps01",
-     "in_sec": 36.05,
+     "in_sec": 37.24,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 241.052,
@@ -661,9 +686,10 @@
     },
     {
      "clip": "cx01",
-     "in_sec": 9.7,
-     "dur_sec": 2.82,
+     "in_sec": 14.2,
+     "dur_sec": 3.26,
      "rate": 1.0,
+     "flip": false,
      "start_sec": 245.052,
      "src": "raw_footage_proxy/Brown_Bear_Ursus_arctos_720p.mp4",
      "credit": "映像：USFWS/NCTC（パブリックドメイン）"
@@ -678,7 +704,7 @@
    "cuts": [
     {
      "clip": "cx03",
-     "in_sec": 33.03,
+     "in_sec": 33.91,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 248.308,
@@ -696,7 +722,7 @@
     },
     {
      "clip": "cx03",
-     "in_sec": 37.53,
+     "in_sec": 38.41,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 256.308,
@@ -706,7 +732,7 @@
     {
      "clip": "nps02",
      "in_sec": 9.0,
-     "dur_sec": 2.39,
+     "dur_sec": 2.83,
      "rate": 1.0,
      "start_sec": 260.308,
      "src": "media/nps02.mp4",
@@ -722,7 +748,7 @@
    "cuts": [
     {
      "clip": "cx04",
-     "in_sec": 39.41,
+     "in_sec": 46.93,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 263.137,
@@ -734,14 +760,15 @@
      "in_sec": 0.7,
      "dur_sec": 4,
      "rate": 1.0,
+     "flip": true,
      "start_sec": 267.137,
      "src": "raw_footage_proxy/Brown_bear_fishing_for_salmon_--_Crescent_Lake_Alaska_-_August_2015_720p.mp4",
      "credit": "映像：Mike's Birds / CC BY-SA 2.0"
     },
     {
      "clip": "cx03",
-     "in_sec": 42.03,
-     "dur_sec": 1.68,
+     "in_sec": 42.91,
+     "dur_sec": 2.82,
      "rate": 1.0,
      "start_sec": 271.137,
      "src": "raw_footage_proxy/Grizzly_bear_and_her_cubs_eating_grass_720p.mp4",
@@ -757,12 +784,22 @@
    "cuts": [
     {
      "clip": "cx05",
-     "in_sec": 15.08,
-     "dur_sec": 5.4,
+     "in_sec": 15.86,
+     "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 273.962,
      "src": "raw_footage_proxy/Brown_bears_play_fighting_720p.mp4",
      "credit": "映像：Katmai National Park and Preserve / CC BY 2.0"
+    },
+    {
+     "clip": "cx01",
+     "in_sec": 17.96,
+     "dur_sec": 1.84,
+     "rate": 1.0,
+     "flip": false,
+     "start_sec": 277.962,
+     "src": "raw_footage_proxy/Brown_Bear_Ursus_arctos_720p.mp4",
+     "credit": "映像：USFWS/NCTC（パブリックドメイン）"
     }
    ]
   },
@@ -774,16 +811,17 @@
    "cuts": [
     {
      "clip": "cx01",
-     "in_sec": 13.02,
+     "in_sec": 20.29,
      "dur_sec": 4,
      "rate": 1.0,
+     "flip": false,
      "start_sec": 279.799,
      "src": "raw_footage_proxy/Brown_Bear_Ursus_arctos_720p.mp4",
      "credit": "映像：USFWS/NCTC（パブリックドメイン）"
     },
     {
      "clip": "cx03",
-     "in_sec": 44.2,
+     "in_sec": 46.23,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 283.799,
@@ -792,7 +830,7 @@
     },
     {
      "clip": "nps01",
-     "in_sec": 40.55,
+     "in_sec": 41.74,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 287.799,
@@ -801,17 +839,18 @@
     },
     {
      "clip": "cx01",
-     "in_sec": 17.52,
+     "in_sec": 24.79,
      "dur_sec": 4,
      "rate": 1.0,
+     "flip": false,
      "start_sec": 291.799,
      "src": "raw_footage_proxy/Brown_Bear_Ursus_arctos_720p.mp4",
      "credit": "映像：USFWS/NCTC（パブリックドメイン）"
     },
     {
      "clip": "cx03",
-     "in_sec": 48.7,
-     "dur_sec": 4.72,
+     "in_sec": 50.73,
+     "dur_sec": 5.46,
      "rate": 1.0,
      "start_sec": 295.799,
      "src": "raw_footage_proxy/Grizzly_bear_and_her_cubs_eating_grass_720p.mp4",
@@ -830,13 +869,14 @@
      "in_sec": 0.7,
      "dur_sec": 5,
      "rate": 1.0,
+     "flip": true,
      "start_sec": 301.254,
      "src": "media/nps02.mp4",
      "credit": "映像：NPS / Neal Herbert（パブリックドメイン）"
     },
     {
      "clip": "cx05",
-     "in_sec": 20.98,
+     "in_sec": 20.36,
      "dur_sec": 5,
      "rate": 1.0,
      "start_sec": 306.254,
@@ -845,7 +885,7 @@
     },
     {
      "clip": "cx04",
-     "in_sec": 43.91,
+     "in_sec": 51.43,
      "dur_sec": 5,
      "rate": 1.0,
      "start_sec": 311.254,
@@ -854,9 +894,10 @@
     },
     {
      "clip": "cx01",
-     "in_sec": 22.02,
+     "in_sec": 29.29,
      "dur_sec": 5,
      "rate": 1.0,
+     "flip": false,
      "start_sec": 316.254,
      "src": "raw_footage_proxy/Brown_Bear_Ursus_arctos_720p.mp4",
      "credit": "映像：USFWS/NCTC（パブリックドメイン）"
@@ -866,14 +907,15 @@
      "in_sec": 6.2,
      "dur_sec": 5,
      "rate": 1.0,
+     "flip": true,
      "start_sec": 321.254,
      "src": "media/nps02.mp4",
      "credit": "映像：NPS / Neal Herbert（パブリックドメイン）"
     },
     {
      "clip": "cx05",
-     "in_sec": 26.48,
-     "dur_sec": 4.64,
+     "in_sec": 25.86,
+     "dur_sec": 5.38,
      "rate": 1.0,
      "start_sec": 326.254,
      "src": "raw_footage_proxy/Brown_bears_play_fighting_720p.mp4",
@@ -889,7 +931,7 @@
    "cuts": [
     {
      "clip": "cx03",
-     "in_sec": 53.92,
+     "in_sec": 56.69,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 331.637,
@@ -898,7 +940,7 @@
     },
     {
      "clip": "cx05",
-     "in_sec": 31.62,
+     "in_sec": 31.74,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 335.637,
@@ -907,7 +949,7 @@
     },
     {
      "clip": "cx03",
-     "in_sec": 58.42,
+     "in_sec": 61.19,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 339.637,
@@ -916,7 +958,7 @@
     },
     {
      "clip": "cx05",
-     "in_sec": 36.12,
+     "in_sec": 36.24,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 343.637,
@@ -925,8 +967,8 @@
     },
     {
      "clip": "cx03",
-     "in_sec": 62.92,
-     "dur_sec": 2.37,
+     "in_sec": 65.69,
+     "dur_sec": 2.81,
      "rate": 1.0,
      "start_sec": 347.637,
      "src": "raw_footage_proxy/Grizzly_bear_and_her_cubs_eating_grass_720p.mp4",
@@ -943,9 +985,10 @@
     {
      "clip": "cx02",
      "in_sec": 5.2,
-     "dur_sec": 18.44,
+     "dur_sec": 19.59,
      "rate": 1.0,
      "panel": 0,
+     "flip": false,
      "start_sec": 350.445,
      "src": "raw_footage_proxy/Brown_bear_fishing_for_salmon_--_Crescent_Lake_Alaska_-_August_2015_720p.mp4",
      "credit": "映像：Mike's Birds / CC BY-SA 2.0"
@@ -953,9 +996,10 @@
     {
      "clip": "nps01",
      "in_sec": 2.7,
-     "dur_sec": 18.44,
+     "dur_sec": 19.59,
      "rate": 1.0,
      "panel": 1,
+     "flip": true,
      "start_sec": 350.445,
      "src": "media/nps01.mp4",
      "credit": "映像：NPS / Neal Herbert（パブリックドメイン）"
@@ -963,9 +1007,10 @@
     {
      "clip": "cx04",
      "in_sec": 0.7,
-     "dur_sec": 18.44,
+     "dur_sec": 19.59,
      "rate": 1.0,
      "panel": 2,
+     "flip": true,
      "start_sec": 350.445,
      "src": "raw_footage_proxy/Grizzly_bears_Ursus_arctos_in_Alaska_720p.mp4",
      "credit": "映像：Jerry Harlin / CC BY 3.0"
@@ -980,17 +1025,18 @@
    "cuts": [
     {
      "clip": "cx04",
-     "in_sec": 19.64,
+     "in_sec": 20.79,
      "dur_sec": 4,
      "rate": 1.0,
+     "flip": true,
      "start_sec": 370.037,
      "src": "raw_footage_proxy/Grizzly_bears_Ursus_arctos_in_Alaska_720p.mp4",
      "credit": "映像：Jerry Harlin / CC BY 3.0"
     },
     {
      "clip": "cx22",
-     "in_sec": 64.24,
-     "dur_sec": 2.37,
+     "in_sec": 64.68,
+     "dur_sec": 3.57,
      "rate": 1.0,
      "start_sec": 374.037,
      "src": "raw_footage_proxy/Wolf_b-roll_footage_720p.mp4",
@@ -1006,16 +1052,17 @@
    "cuts": [
     {
      "clip": "cx04",
-     "in_sec": 24.14,
+     "in_sec": 25.29,
      "dur_sec": 4,
      "rate": 1.0,
+     "flip": true,
      "start_sec": 377.605,
      "src": "raw_footage_proxy/Grizzly_bears_Ursus_arctos_in_Alaska_720p.mp4",
      "credit": "映像：Jerry Harlin / CC BY 3.0"
     },
     {
      "clip": "cx22",
-     "in_sec": 67.11,
+     "in_sec": 68.75,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 381.605,
@@ -1024,17 +1071,18 @@
     },
     {
      "clip": "cx04",
-     "in_sec": 28.64,
+     "in_sec": 29.79,
      "dur_sec": 4,
      "rate": 1.0,
+     "flip": true,
      "start_sec": 385.605,
      "src": "raw_footage_proxy/Grizzly_bears_Ursus_arctos_in_Alaska_720p.mp4",
      "credit": "映像：Jerry Harlin / CC BY 3.0"
     },
     {
      "clip": "cx22",
-     "in_sec": 71.61,
-     "dur_sec": 4.26,
+     "in_sec": 73.25,
+     "dur_sec": 4.7,
      "rate": 1.0,
      "start_sec": 389.605,
      "src": "raw_footage_proxy/Wolf_b-roll_footage_720p.mp4",
@@ -1050,7 +1098,7 @@
    "cuts": [
     {
      "clip": "cx22",
-     "in_sec": 76.37,
+     "in_sec": 78.45,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 394.301,
@@ -1077,8 +1125,8 @@
     },
     {
      "clip": "cx22",
-     "in_sec": 80.87,
-     "dur_sec": 2.63,
+     "in_sec": 82.95,
+     "dur_sec": 3.84,
      "rate": 1.0,
      "start_sec": 406.301,
      "src": "raw_footage_proxy/Wolf_b-roll_footage_720p.mp4",
@@ -1093,58 +1141,63 @@
    "component": "MatchupCard",
    "cuts": [
     {
-     "clip": "cx02",
-     "in_sec": 24.14,
-     "dur_sec": 4,
+     "clip": "cx12",
+     "in_sec": 0.0,
+     "dur_sec": 5.0,
      "rate": 1.0,
      "start_sec": 410.136,
-     "src": "raw_footage_proxy/Brown_bear_fishing_for_salmon_--_Crescent_Lake_Alaska_-_August_2015_720p.mp4",
-     "credit": "映像：Mike's Birds / CC BY-SA 2.0"
-    },
-    {
-     "clip": "cx12",
-     "in_sec": 0,
-     "dur_sec": 4,
-     "rate": 1.0,
-     "start_sec": 414.136,
      "src": "raw_footage_proxy/Polar_bears_in_Alaska_720p.mp4",
      "credit": "映像：Kiliii Yuyan / CC BY 3.0"
-    },
-    {
-     "clip": "cx04",
-     "in_sec": 33.14,
-     "dur_sec": 4,
-     "rate": 1.0,
-     "start_sec": 418.136,
-     "src": "raw_footage_proxy/Grizzly_bears_Ursus_arctos_in_Alaska_720p.mp4",
-     "credit": "映像：Jerry Harlin / CC BY 3.0"
     },
     {
      "clip": "cx02",
      "in_sec": 0.7,
      "dur_sec": 4,
      "rate": 1.0,
-     "start_sec": 422.136,
+     "flip": false,
+     "start_sec": 415.136,
      "src": "raw_footage_proxy/Brown_bear_fishing_for_salmon_--_Crescent_Lake_Alaska_-_August_2015_720p.mp4",
      "credit": "映像：Mike's Birds / CC BY-SA 2.0"
     },
     {
-     "clip": "cx12",
-     "in_sec": 4.5,
+     "clip": "cx04",
+     "in_sec": 34.29,
      "dur_sec": 4,
      "rate": 1.0,
-     "start_sec": 426.136,
-     "src": "raw_footage_proxy/Polar_bears_in_Alaska_720p.mp4",
-     "credit": "映像：Kiliii Yuyan / CC BY 3.0"
+     "flip": true,
+     "start_sec": 419.136,
+     "src": "raw_footage_proxy/Grizzly_bears_Ursus_arctos_in_Alaska_720p.mp4",
+     "credit": "映像：Jerry Harlin / CC BY 3.0"
+    },
+    {
+     "clip": "cx02",
+     "in_sec": 5.2,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "flip": true,
+     "start_sec": 423.136,
+     "src": "raw_footage_proxy/Brown_bear_fishing_for_salmon_--_Crescent_Lake_Alaska_-_August_2015_720p.mp4",
+     "credit": "映像：Mike's Birds / CC BY-SA 2.0"
     },
     {
      "clip": "cx04",
-     "in_sec": 37.64,
-     "dur_sec": 3.49,
+     "in_sec": 38.79,
+     "dur_sec": 4,
      "rate": 1.0,
-     "start_sec": 430.136,
+     "flip": true,
+     "start_sec": 427.136,
      "src": "raw_footage_proxy/Grizzly_bears_Ursus_arctos_in_Alaska_720p.mp4",
      "credit": "映像：Jerry Harlin / CC BY 3.0"
+    },
+    {
+     "clip": "cx02",
+     "in_sec": 9.7,
+     "dur_sec": 2.93,
+     "rate": 1.0,
+     "flip": true,
+     "start_sec": 431.136,
+     "src": "raw_footage_proxy/Brown_bear_fishing_for_salmon_--_Crescent_Lake_Alaska_-_August_2015_720p.mp4",
+     "credit": "映像：Mike's Birds / CC BY-SA 2.0"
     }
    ]
   },
@@ -1156,7 +1209,7 @@
    "cuts": [
     {
      "clip": "cx05",
-     "in_sec": 40.62,
+     "in_sec": 40.74,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 434.064,
@@ -1165,16 +1218,17 @@
     },
     {
      "clip": "cx12",
-     "in_sec": 15,
+     "in_sec": 0,
      "dur_sec": 4,
      "rate": 1.0,
+     "flip": true,
      "start_sec": 438.064,
      "src": "raw_footage_proxy/Polar_bears_in_Alaska_720p.mp4",
      "credit": "映像：Kiliii Yuyan / CC BY 3.0"
     },
     {
      "clip": "cx05",
-     "in_sec": 45.12,
+     "in_sec": 45.24,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 442.064,
@@ -1183,12 +1237,22 @@
     },
     {
      "clip": "cx12",
-     "in_sec": 0.7,
-     "dur_sec": 4.63,
+     "in_sec": 4.5,
+     "dur_sec": 4,
      "rate": 1.0,
+     "flip": true,
      "start_sec": 446.064,
      "src": "raw_footage_proxy/Polar_bears_in_Alaska_720p.mp4",
      "credit": "映像：Kiliii Yuyan / CC BY 3.0"
+    },
+    {
+     "clip": "cx05",
+     "in_sec": 49.74,
+     "dur_sec": 2.63,
+     "rate": 1.0,
+     "start_sec": 450.064,
+     "src": "raw_footage_proxy/Brown_bears_play_fighting_720p.mp4",
+     "credit": "映像：Katmai National Park and Preserve / CC BY 2.0"
     }
    ]
   },
@@ -1200,8 +1264,8 @@
    "cuts": [
     {
      "clip": "cx13",
-     "in_sec": 21.0,
-     "dur_sec": 3.0,
+     "in_sec": 20.0,
+     "dur_sec": 6.16,
      "rate": 0.5,
      "start_sec": 452.693,
      "src": "raw_footage_proxy/Releasing_a_Siberian_tiger_in_Russia_720p.mp4",
@@ -1226,58 +1290,61 @@
    "component": "MatchupCard",
    "cuts": [
     {
-     "clip": "cx04",
-     "in_sec": 41.63,
-     "dur_sec": 4,
+     "clip": "cx13",
+     "in_sec": 0.0,
+     "dur_sec": 5.0,
      "rate": 1.0,
      "start_sec": 458.883,
-     "src": "raw_footage_proxy/Grizzly_bears_Ursus_arctos_in_Alaska_720p.mp4",
-     "credit": "映像：Jerry Harlin / CC BY 3.0"
-    },
-    {
-     "clip": "cx13",
-     "in_sec": 0.7,
-     "dur_sec": 4,
-     "rate": 1.0,
-     "start_sec": 462.883,
      "src": "raw_footage_proxy/Releasing_a_Siberian_tiger_in_Russia_720p.mp4",
      "credit": "映像：WWF Tigers / CC BY 3.0"
     },
     {
-     "clip": "cx05",
-     "in_sec": 49.62,
+     "clip": "cx04",
+     "in_sec": 43.29,
      "dur_sec": 4,
      "rate": 1.0,
-     "start_sec": 466.883,
+     "flip": true,
+     "start_sec": 463.883,
+     "src": "raw_footage_proxy/Grizzly_bears_Ursus_arctos_in_Alaska_720p.mp4",
+     "credit": "映像：Jerry Harlin / CC BY 3.0"
+    },
+    {
+     "clip": "cx05",
+     "in_sec": 52.87,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 467.883,
      "src": "raw_footage_proxy/Brown_bears_play_fighting_720p.mp4",
      "credit": "映像：Katmai National Park and Preserve / CC BY 2.0"
     },
     {
      "clip": "cx04",
-     "in_sec": 46.13,
+     "in_sec": 47.79,
      "dur_sec": 4,
      "rate": 1.0,
-     "start_sec": 470.883,
+     "flip": true,
+     "start_sec": 471.883,
      "src": "raw_footage_proxy/Grizzly_bears_Ursus_arctos_in_Alaska_720p.mp4",
      "credit": "映像：Jerry Harlin / CC BY 3.0"
     },
     {
-     "clip": "cx13",
-     "in_sec": 0.7,
+     "clip": "cx05",
+     "in_sec": 57.37,
      "dur_sec": 4,
      "rate": 1.0,
-     "start_sec": 474.883,
-     "src": "raw_footage_proxy/Releasing_a_Siberian_tiger_in_Russia_720p.mp4",
-     "credit": "映像：WWF Tigers / CC BY 3.0"
-    },
-    {
-     "clip": "cx05",
-     "in_sec": 54.12,
-     "dur_sec": 4.35,
-     "rate": 1.0,
-     "start_sec": 478.883,
+     "start_sec": 475.883,
      "src": "raw_footage_proxy/Brown_bears_play_fighting_720p.mp4",
      "credit": "映像：Katmai National Park and Preserve / CC BY 2.0"
+    },
+    {
+     "clip": "cx04",
+     "in_sec": 52.29,
+     "dur_sec": 4.1,
+     "rate": 1.0,
+     "flip": true,
+     "start_sec": 479.883,
+     "src": "raw_footage_proxy/Grizzly_bears_Ursus_arctos_in_Alaska_720p.mp4",
+     "credit": "映像：Jerry Harlin / CC BY 3.0"
     }
    ]
   },
@@ -1289,7 +1356,7 @@
    "cuts": [
     {
      "clip": "cx04",
-     "in_sec": 50.63,
+     "in_sec": 56.89,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 483.985,
@@ -1298,7 +1365,7 @@
     },
     {
      "clip": "cx05",
-     "in_sec": 58.97,
+     "in_sec": 61.87,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 487.985,
@@ -1307,16 +1374,17 @@
     },
     {
      "clip": "cx04",
-     "in_sec": 55.13,
+     "in_sec": 0.7,
      "dur_sec": 4,
      "rate": 1.0,
+     "flip": false,
      "start_sec": 491.985,
      "src": "raw_footage_proxy/Grizzly_bears_Ursus_arctos_in_Alaska_720p.mp4",
      "credit": "映像：Jerry Harlin / CC BY 3.0"
     },
     {
      "clip": "cx05",
-     "in_sec": 63.47,
+     "in_sec": 66.37,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 495.985,
@@ -1325,17 +1393,18 @@
     },
     {
      "clip": "cx04",
-     "in_sec": 59.63,
+     "in_sec": 5.2,
      "dur_sec": 4,
      "rate": 1.0,
+     "flip": false,
      "start_sec": 499.985,
      "src": "raw_footage_proxy/Grizzly_bears_Ursus_arctos_in_Alaska_720p.mp4",
      "credit": "映像：Jerry Harlin / CC BY 3.0"
     },
     {
      "clip": "cx05",
-     "in_sec": 67.97,
-     "dur_sec": 4.56,
+     "in_sec": 70.87,
+     "dur_sec": 5.0,
      "rate": 1.0,
      "start_sec": 503.985,
      "src": "raw_footage_proxy/Brown_bears_play_fighting_720p.mp4",
@@ -1351,7 +1420,7 @@
    "cuts": [
     {
      "clip": "cx05",
-     "in_sec": 73.04,
+     "in_sec": 76.37,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 508.99,
@@ -1360,16 +1429,17 @@
     },
     {
      "clip": "cx04",
-     "in_sec": 0.7,
+     "in_sec": 9.7,
      "dur_sec": 4,
      "rate": 1.0,
+     "flip": false,
      "start_sec": 512.99,
      "src": "raw_footage_proxy/Grizzly_bears_Ursus_arctos_in_Alaska_720p.mp4",
      "credit": "映像：Jerry Harlin / CC BY 3.0"
     },
     {
      "clip": "cx05",
-     "in_sec": 77.54,
+     "in_sec": 80.87,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 516.99,
@@ -1378,17 +1448,18 @@
     },
     {
      "clip": "cx04",
-     "in_sec": 5.2,
+     "in_sec": 14.2,
      "dur_sec": 4,
      "rate": 1.0,
+     "flip": false,
      "start_sec": 520.99,
      "src": "raw_footage_proxy/Grizzly_bears_Ursus_arctos_in_Alaska_720p.mp4",
      "credit": "映像：Jerry Harlin / CC BY 3.0"
     },
     {
      "clip": "cx05",
-     "in_sec": 82.04,
-     "dur_sec": 1.7,
+     "in_sec": 85.37,
+     "dur_sec": 2.85,
      "rate": 1.0,
      "start_sec": 524.99,
      "src": "raw_footage_proxy/Brown_bears_play_fighting_720p.mp4",
@@ -1403,19 +1474,20 @@
    "component": "MultiVideoCompare+WeightBar",
    "cuts": [
     {
-     "clip": "cx01",
-     "in_sec": 0.7,
-     "dur_sec": 20.97,
+     "clip": "cx04",
+     "in_sec": 18.7,
+     "dur_sec": 21.53,
      "rate": 1.0,
      "panel": 0,
+     "flip": false,
      "start_sec": 527.836,
-     "src": "raw_footage_proxy/Brown_Bear_Ursus_arctos_720p.mp4",
-     "credit": "映像：USFWS/NCTC（パブリックドメイン）"
+     "src": "raw_footage_proxy/Grizzly_bears_Ursus_arctos_in_Alaska_720p.mp4",
+     "credit": "映像：Jerry Harlin / CC BY 3.0"
     },
     {
      "clip": "cx20",
      "in_sec": 0,
-     "dur_sec": 20.97,
+     "dur_sec": 21.53,
      "rate": 1.0,
      "panel": 1,
      "start_sec": 527.836,
@@ -1425,7 +1497,7 @@
     {
      "clip": "cx19",
      "in_sec": 0,
-     "dur_sec": 20.97,
+     "dur_sec": 21.53,
      "rate": 1.0,
      "panel": 2,
      "start_sec": 527.836,
@@ -1442,7 +1514,7 @@
    "cuts": [
     {
      "clip": "cx05",
-     "in_sec": 84.23,
+     "in_sec": 88.72,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 549.367,
@@ -1451,18 +1523,20 @@
     },
     {
      "clip": "cx04",
-     "in_sec": 9.7,
+     "in_sec": 40.73,
      "dur_sec": 4,
      "rate": 1.0,
+     "flip": false,
      "start_sec": 553.367,
      "src": "raw_footage_proxy/Grizzly_bears_Ursus_arctos_in_Alaska_720p.mp4",
      "credit": "映像：Jerry Harlin / CC BY 3.0"
     },
     {
      "clip": "cx02",
-     "in_sec": 5.2,
-     "dur_sec": 3.19,
+     "in_sec": 13.13,
+     "dur_sec": 5.19,
      "rate": 1.0,
+     "flip": false,
      "start_sec": 557.367,
      "src": "raw_footage_proxy/Brown_bear_fishing_for_salmon_--_Crescent_Lake_Alaska_-_August_2015_720p.mp4",
      "credit": "映像：Mike's Birds / CC BY-SA 2.0"
@@ -1477,7 +1551,7 @@
    "cuts": [
     {
      "clip": "cx03",
-     "in_sec": 65.78,
+     "in_sec": 68.99,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 562.556,
@@ -1486,30 +1560,42 @@
     },
     {
      "clip": "cx04",
-     "in_sec": 14.2,
+     "in_sec": 45.23,
      "dur_sec": 4,
      "rate": 1.0,
+     "flip": false,
      "start_sec": 566.556,
      "src": "raw_footage_proxy/Grizzly_bears_Ursus_arctos_in_Alaska_720p.mp4",
      "credit": "映像：Jerry Harlin / CC BY 3.0"
     },
     {
      "clip": "cx02",
-     "in_sec": 8.89,
+     "in_sec": 18.82,
      "dur_sec": 4,
      "rate": 1.0,
+     "flip": false,
      "start_sec": 570.556,
      "src": "raw_footage_proxy/Brown_bear_fishing_for_salmon_--_Crescent_Lake_Alaska_-_August_2015_720p.mp4",
      "credit": "映像：Mike's Birds / CC BY-SA 2.0"
     },
     {
      "clip": "cx03",
-     "in_sec": 70.28,
-     "dur_sec": 5.43,
+     "in_sec": 73.49,
+     "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 574.556,
      "src": "raw_footage_proxy/Grizzly_bear_and_her_cubs_eating_grass_720p.mp4",
      "credit": "映像：Jussy / CC BY 3.0"
+    },
+    {
+     "clip": "cx04",
+     "in_sec": 49.73,
+     "dur_sec": 1.99,
+     "rate": 1.0,
+     "flip": false,
+     "start_sec": 578.556,
+     "src": "raw_footage_proxy/Grizzly_bears_Ursus_arctos_in_Alaska_720p.mp4",
+     "credit": "映像：Jerry Harlin / CC BY 3.0"
     }
    ]
   },
@@ -1530,9 +1616,10 @@
     },
     {
      "clip": "nps01",
-     "in_sec": 21.64,
+     "in_sec": 22.79,
      "dur_sec": 4,
      "rate": 1.0,
+     "flip": true,
      "start_sec": 584.545,
      "src": "media/nps01.mp4",
      "credit": "映像：NPS / Neal Herbert（パブリックドメイン）"
@@ -1540,7 +1627,7 @@
     {
      "clip": "cx03",
      "in_sec": 139.5,
-     "dur_sec": 2.42,
+     "dur_sec": 2.98,
      "rate": 1.0,
      "start_sec": 588.545,
      "src": "raw_footage_proxy/Grizzly_bear_and_her_cubs_eating_grass_720p.mp4",
@@ -1556,36 +1643,40 @@
    "cuts": [
     {
      "clip": "cx02",
-     "in_sec": 13.39,
+     "in_sec": 23.32,
      "dur_sec": 4,
      "rate": 1.0,
+     "flip": true,
      "start_sec": 591.527,
      "src": "raw_footage_proxy/Brown_bear_fishing_for_salmon_--_Crescent_Lake_Alaska_-_August_2015_720p.mp4",
      "credit": "映像：Mike's Birds / CC BY-SA 2.0"
     },
     {
      "clip": "cx04",
-     "in_sec": 18.7,
+     "in_sec": 52.22,
      "dur_sec": 4,
      "rate": 1.0,
+     "flip": false,
      "start_sec": 595.527,
      "src": "raw_footage_proxy/Grizzly_bears_Ursus_arctos_in_Alaska_720p.mp4",
      "credit": "映像：Jerry Harlin / CC BY 3.0"
     },
     {
      "clip": "cx01",
-     "in_sec": 22.17,
+     "in_sec": 34.79,
      "dur_sec": 4,
      "rate": 1.0,
+     "flip": true,
      "start_sec": 599.527,
      "src": "raw_footage_proxy/Brown_Bear_Ursus_arctos_720p.mp4",
      "credit": "映像：USFWS/NCTC（パブリックドメイン）"
     },
     {
      "clip": "cx02",
-     "in_sec": 17.89,
-     "dur_sec": 2.41,
+     "in_sec": 0.7,
+     "dur_sec": 4.41,
      "rate": 1.0,
+     "flip": false,
      "start_sec": 603.527,
      "src": "raw_footage_proxy/Brown_bear_fishing_for_salmon_--_Crescent_Lake_Alaska_-_August_2015_720p.mp4",
      "credit": "映像：Mike's Birds / CC BY-SA 2.0"

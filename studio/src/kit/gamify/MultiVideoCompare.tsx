@@ -98,7 +98,7 @@ export const MultiVideoCompare: React.FC<MultiVideoCompareProps> = ({ frame, tit
                     <div style={{ fontSize: 22, fontWeight: 900, marginTop: 4 }}>{c.valueText ?? c.value}</div>
                   </div>
                 )}
-                <div style={{ fontSize: 11, fontWeight: 600, color: "rgba(226,232,240,0.7)", marginTop: 4 }}>{c.credit}</div>
+                <div style={{ fontSize: 15, fontWeight: 600, color: "rgba(226,232,240,0.85)", marginTop: 4 }}>{c.credit}</div>
               </div>
             </div>
           );
