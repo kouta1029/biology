@@ -1065,8 +1065,8 @@
    "cuts": [
     {
      "clip": "cx22",
-     "in_sec": 96,
-     "dur_sec": 4,
+     "in_sec": 96.0,
+     "dur_sec": 4.0,
      "rate": 1.0,
      "start_sec": 379.703,
      "src": "raw_footage_proxy/Wolf_b-roll_footage_720p.mp4",
@@ -1074,8 +1074,8 @@
     },
     {
      "clip": "us01",
-     "in_sec": 82.5,
-     "dur_sec": 4,
+     "in_sec": 129.5,
+     "dur_sec": 4.0,
      "rate": 1.0,
      "start_sec": 383.703,
      "src": "raw/proxy/us01.mp4",
@@ -1092,7 +1092,7 @@
     },
     {
      "clip": "us01",
-     "in_sec": 96.0,
+     "in_sec": 82.5,
      "dur_sec": 4.7,
      "rate": 1.0,
      "start_sec": 391.703,
@@ -1136,7 +1136,7 @@
     },
     {
      "clip": "us01",
-     "in_sec": 103.0,
+     "in_sec": 95.5,
      "dur_sec": 3.8,
      "rate": 1.0,
      "start_sec": 408.399,
