@@ -23,6 +23,9 @@
   SOURCE   数字を言うブロックに画面の出典が無い、出典・クレジットに内部文書の参照
   SUBS     字幕が3行以上になる長さ（出典や画面文字を隠す）
   CAPACITY 見た目の違うショットの数と、全画面カットの数（素材不足の早期警告）
+  MATCH    ナレーションの1文の話題（サケ・冬眠・オオカミなど）と、その間に映るカットの中身が合っているか。
+           合う素材が台帳に1本も無い話題は「図解に切り替えるか、素材を足す」（G1 で止める。--script-only で台本だけでも回せる）
+  QUALITY  画面に出る画素の引き伸ばし（元素材の解像度・プロキシの上限・拡大の倍率）
 """
 from __future__ import annotations
 
@@ -95,7 +98,8 @@ class Ctx:
         base = ROOT
         self.rules = {**DEFAULT_RULES, **self.cfg.get("rules", {})}
         self.fps = self.cfg.get("fps", 30)
-        self.cut = jload(resolve(base, cutlist or self.cfg["cutlist"]))
+        self.script_only = cutlist == "-"
+        self.cut = {"blocks": []} if self.script_only else jload(resolve(base, cutlist or self.cfg["cutlist"]))
         self.blocks = self.cut["blocks"]
         self.reg = jload(resolve(base, registry or self.cfg["shot_registry"]))["clips"]
         lp = resolve(base, ledger or self.cfg.get("ledger"))
@@ -121,6 +125,14 @@ class Ctx:
         seg = self.cfg.get("segments")
         self.seg_dir = resolve(base, seg["dir"]) if seg else None
         self.seg_pattern = seg["pattern"] if seg else None
+        tp_default = json.loads((Path(__file__).parent / "topics.json").read_text(encoding="utf-8"))
+        topics = {t["id"]: t for t in tp_default["topics"]}
+        for t in self.cfg.get("topics", []):
+            topics[t["id"]] = {**topics.get(t["id"], {}), **t}
+        self.topics = [t for t in topics.values() if not t.get("disabled")]
+        self.topic_ignore = list(tp_default.get("ignore", [])) + list(self.cfg.get("topic_ignore", []))
+        self.species_tags = {**tp_default.get("species_tags", {}), **self.cfg.get("species_tags", {})}
+        self.render = {"output_width": 1920, "source_max_width": None, "variant_zoom": [1, 1, 1.35, 1.35, 1.9, 1.9], **self.cfg.get("render", {})}
         self.findings = []
         self.partial = []  # 部分書き出しで確かめる区間
         self._vn = {}
@@ -549,8 +561,128 @@ def r_segments(ctx):
                 ctx.add("P1", "LENGTH", f"切り出し {p.name} が {d:.2f}秒で、必要な {need:.2f}秒より短い（最後のコマで止まる）", b["id"], c["clip"], c.get("start_sec"))
 
 
+# ───────── 話と映像（MATCH） ─────────
+
+def clip_tags(ctx, cid, a=None, b=None):
+    tags = set()
+    led = ctx.led.get(cid, {})
+    tags |= set(led.get("behaviors") or [])
+    sp = led.get("species") or ""
+    for k, v in ctx.species_tags.items():
+        if k in sp:
+            tags.add(v)
+    r = ctx.reg.get(cid, {})
+    tags |= set(r.get("tags", []))
+    tags -= set(r.get("tags_remove", []))  # 素材全体に付いた粗いタグを外し、区間ごとのタグで付け直す
+    for ra, rb, ts in r.get("tags_by_range", []):
+        if a is None or (a < rb and ra < b):
+            tags |= set(ts)
+    return tags
+
+
+def sentence_topics(ctx, text):
+    for w in ctx.topic_ignore:
+        text = text.replace(w, "")
+    return [t for t in ctx.topics if any(k in text for k in t["keywords"])]
+
+
+def supply(ctx, topic):
+    """台帳の中で、この話題に合う素材（使わない素材を除く）"""
+    want = set(topic["tags"])
+    return sorted(cid for cid, r in ctx.reg.items() if not r.get("banned") and clip_tags(ctx, cid) & want)
+
+
+def r_match(ctx):
+    if not ctx.tl:
+        return
+    spans = {b["id"]: (b, st, en) for b, st, en in block_spans(ctx)} if ctx.blocks else {}
+    for ln in ctx.tl["lines"]:
+        bid = ln["id"]
+        subs = ln.get("subs") or [{"start_sec": ln["start_sec"], "end_sec": ln.get("end_sec"), "text": ln.get("text", "")}]
+        for k, sb in enumerate(subs):
+            tps = sentence_topics(ctx, sb["text"])
+            if not tps:
+                continue
+            s0 = sb["start_sec"]
+            s1 = sb.get("end_sec") or (subs[k + 1]["start_sec"] if k + 1 < len(subs) else ln.get("end_sec", s0 + 3))
+            label = "・".join(t["label"] for t in tps)
+            avail = sorted({c for t in tps for c in supply(ctx, t)})
+            if not avail:
+                ctx.add("P1", "MATCH", f"話題「{label}」に合う素材が台帳に無い：「{sb['text'][:32]}…」。図解に切り替えるか、素材集め（G1）で足す", bid, None, s0)
+                continue
+            if ctx.script_only or bid not in spans:
+                continue
+            b, st, en = spans[bid]
+            comp = b.get("component", "")
+            if not b.get("cuts") or any(comp.startswith(g) for g in ctx.graphic_components):
+                continue
+            shown = []
+            for c in b["cuts"]:
+                cs = c.get("start_sec", st)
+                ce = cs + float(c["dur_sec"]) if not is_panel(ctx, b, c) else en
+                if is_panel(ctx, b, c):
+                    cs = st
+                if cs < s1 - 0.3 and s0 + 0.3 < ce:  # 0.3秒以上重なるカット
+                    a = float(c["in_sec"]); e = a + float(c["dur_sec"]) * float(c.get("rate", 1.0))
+                    shown.append((c, clip_tags(ctx, c["clip"], a, e)))
+            if not shown:
+                continue
+            want = set().union(*[set(t["tags"]) for t in tps])
+            if not any(tg & want for _, tg in shown):
+                clips = "、".join(sorted({c["clip"] for c, _ in shown}))
+                ctx.add("P1", "MATCH", f"「{sb['text'][:30]}…」（{label}）の間に映るのは {clips} で、話題に合わない。合う素材：{'、'.join(avail[:6])}", bid, None, s0)
+
+
+# ───────── 画質（QUALITY） ─────────
+
+def r_quality(ctx, uses):
+    R = ctx.render
+    out_w = R["output_width"]
+    cap = R.get("source_max_width")
+    if cap and cap < out_w:
+        ctx.add("P1", "QUALITY", f"本番の書き出しの映像が {cap}px 幅のプロキシから作られる。{out_w}px に出すと、元素材が良くても全カットが {out_w / cap:.2f}倍に引き伸ばされる。元素材（か {out_w}px 以上の中間素材）から書き出す", None, None, None)
+    prezoom = {k: v[0] for k, v in ctx.cfg.get("prezoom", {}).items()}
+    vz = R["variant_zoom"]
+    agg = {}
+    for u in uses:
+        if u["panel"]:
+            continue
+        r = ctx.reg.get(u["clip"], {})
+        sw = r.get("source_width")
+        if not sw:
+            continue
+        v = u["variant"] if isinstance(u["variant"], int) else 0
+        z = prezoom[u["clip"]] * (1.35 if v in ctx.strong else 1.0) if u["clip"] in prezoom else vz[v % len(vz)]
+        eff = min(sw, cap or sw) / z
+        up = out_w / eff
+        d = float(u["cut"]["dur_sec"])
+        src_part = max(1.0, out_w / sw)
+        proxy_part = sw / min(sw, cap or sw)
+        key = (u["clip"], round(up, 2))
+        a = agg.setdefault(key, {"sec": 0.0, "n": 0, "first": u, "src": src_part, "proxy": proxy_part, "zoom": z, "sw": sw})
+        a["sec"] += d; a["n"] += 1
+    for (cid, up), a in sorted(agg.items(), key=lambda x: -x[0][1]):
+        if up <= 1.5 + 1e-6:
+            continue
+        sev = "P1" if up > 2.0 + 1e-6 else "P2"
+        why = f"元素材 {a['sw']}px（×{a['src']:.2f}）"
+        if a["proxy"] > 1.001:
+            why += f"・プロキシ（×{a['proxy']:.2f}）"
+        if a["zoom"] > 1.001:
+            why += f"・拡大（×{a['zoom']:.2f}）"
+        ctx.add(sev, "QUALITY", f"{cid} の{a['n']}カット（{a['sec']:.1f}秒）が {up:.2f}倍に引き伸ばされる：{why}", a["first"]["block"], cid, a["first"]["t"])
+    for cid in sorted({u["clip"] for u in uses if not u["panel"]}):
+        g = ctx.led.get(cid, {}).get("qc_grade")
+        if g == "C":
+            ctx.add("P2", "QUALITY", f"{cid} は台帳の画質評価 C（{(ctx.led[cid].get('label_ja') or '')[:30]}）。全画面より枠の中で使う", None, cid, None)
+
+
 def run(ctx):
     uses = collect_uses(ctx)
+    if ctx.script_only:
+        r_match(ctx)
+        ctx.findings.sort(key=lambda f: (f["sev"], f["t"] or 0))
+        return ctx.findings
     r_rights(ctx, uses)
     r_exclude_shot(ctx, uses)
     r_reuse(ctx, uses)
@@ -560,6 +692,8 @@ def run(ctx):
     r_partial_text(ctx)
     r_capacity(ctx, uses)
     r_segments(ctx)
+    r_match(ctx)
+    r_quality(ctx, uses)
     order = {"P0": 0, "P1": 1, "P2": 2, "ALLOWED": 3}
     ctx.findings.sort(key=lambda f: (order[f["sev"]], f["rule"], f["t"] if f["t"] is not None else -1))
     return ctx.findings
@@ -588,7 +722,7 @@ def to_md(ctx, title):
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--config", required=True)
-    ap.add_argument("--cutlist")
+    ap.add_argument("--cutlist", help="「-」で台本だけのチェック（G1：話題に合う素材があるか）")
     ap.add_argument("--ledger")
     ap.add_argument("--timeline")
     ap.add_argument("--composition")

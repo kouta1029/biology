@@ -1,0 +1,247 @@
+{
+ "_note": "話題の辞書。ナレーションの1文にキーワードが出たら、その文にかかるカットの素材に、tags のどれかが付いていることを求める（MATCH）。素材のタグは素材台帳の behaviors と species、ショット台帳の tags / tags_by_range から作る。回ごとに preflight.json の topics で足す・上書きする",
+ "species_tags": {
+  "Ursus arctos": "brown_bear",
+  "Canis lupus": "wolf",
+  "Ursus maritimus": "polar_bear",
+  "Panthera tigris": "tiger",
+  "Panthera leo": "lion",
+  "Loxodonta africana": "elephant",
+  "Hippopotamus amphibius": "hippo"
+ },
+ "topics": [
+  {
+   "id": "salmon",
+   "label": "サケ・魚",
+   "keywords": [
+    "サケ",
+    "鮭",
+    "魚"
+   ],
+   "tags": [
+    "salmon",
+    "fish"
+   ]
+  },
+  {
+   "id": "charge",
+   "label": "走る・突進",
+   "keywords": [
+    "走り",
+    "走る",
+    "突進",
+    "時速",
+    "間合い"
+   ],
+   "tags": [
+    "run",
+    "threat",
+    "charge"
+   ]
+  },
+  {
+   "id": "rear",
+   "label": "立ち上がる",
+   "keywords": [
+    "立ち上が",
+    "背丈"
+   ],
+   "tags": [
+    "rear_fight",
+    "mark",
+    "rear"
+   ]
+  },
+  {
+   "id": "hibernation",
+   "label": "冬眠・雪",
+   "keywords": [
+    "冬眠",
+    "冬のあいだ",
+    "穴の中"
+   ],
+   "tags": [
+    "snow_den",
+    "den",
+    "snow"
+   ]
+  },
+  {
+   "id": "plants",
+   "label": "草・木の実を食べる",
+   "keywords": [
+    "植物",
+    "草",
+    "木の実",
+    "ベリー",
+    "ドングリ",
+    "サラダ",
+    "アリ"
+   ],
+   "tags": [
+    "forage"
+   ]
+  },
+  {
+   "id": "cubs",
+   "label": "子グマ・出産",
+   "keywords": [
+    "子グマ",
+    "子は",
+    "子の",
+    "子を",
+    "子ども",
+    "出産",
+    "母親",
+    "子殺し",
+    "親子"
+   ],
+   "tags": [
+    "cubs",
+    "cub",
+    "family"
+   ]
+  },
+  {
+   "id": "wolf",
+   "label": "オオカミ",
+   "keywords": [
+    "オオカミ"
+   ],
+   "tags": [
+    "wolf"
+   ]
+  },
+  {
+   "id": "polar",
+   "label": "ホッキョクグマ",
+   "keywords": [
+    "ホッキョクグマ"
+   ],
+   "tags": [
+    "polar_bear"
+   ]
+  },
+  {
+   "id": "tiger",
+   "label": "トラ",
+   "keywords": [
+    "トラ"
+   ],
+   "tags": [
+    "tiger"
+   ]
+  },
+  {
+   "id": "lion",
+   "label": "ライオン",
+   "keywords": [
+    "ライオン"
+   ],
+   "tags": [
+    "lion"
+   ]
+  },
+  {
+   "id": "elephant",
+   "label": "ゾウ",
+   "keywords": [
+    "ゾウ"
+   ],
+   "tags": [
+    "elephant"
+   ]
+  },
+  {
+   "id": "hippo",
+   "label": "カバ",
+   "keywords": [
+    "カバ"
+   ],
+   "tags": [
+    "hippo"
+   ]
+  },
+  {
+   "id": "steal",
+   "label": "獲物を奪う・死骸",
+   "keywords": [
+    "奪",
+    "横取り",
+    "キル泥棒",
+    "死骸",
+    "仕留めた獲物"
+   ],
+   "tags": [
+    "carcass",
+    "steal",
+    "wolf",
+    "threat"
+   ]
+  },
+  {
+   "id": "fight",
+   "label": "争う・追い払う",
+   "keywords": [
+    "追い払",
+    "追い出",
+    "ケンカ",
+    "取っ組み",
+    "組み合"
+   ],
+   "tags": [
+    "rear_fight",
+    "fight",
+    "threat",
+    "social"
+   ]
+  },
+  {
+   "id": "coast",
+   "label": "海岸・骨の山",
+   "keywords": [
+    "海岸",
+    "骨の山",
+    "捕鯨",
+    "北極"
+   ],
+   "tags": [
+    "coast",
+    "polar_bear",
+    "swim"
+   ]
+  },
+  {
+   "id": "human",
+   "label": "人里・人身被害",
+   "keywords": [
+    "人里",
+    "人身",
+    "被害"
+   ],
+   "tags": [
+    "human_area",
+    "establishing"
+   ]
+  },
+  {
+   "id": "forest_ambush",
+   "label": "森・待ち伏せ",
+   "keywords": [
+    "待ち伏せ",
+    "奇襲",
+    "同じ森"
+   ],
+   "tags": [
+    "forest",
+    "tiger"
+   ]
+  }
+ ],
+ "_note_ignore": "ignore は、話題を指さない決まり文句（キャラ名・否定）。この語を消してからキーワードを探す",
+ "ignore": [
+  "略奪型ブルーザー",
+  "冬眠しない",
+  "冬眠せず"
+ ]
+}

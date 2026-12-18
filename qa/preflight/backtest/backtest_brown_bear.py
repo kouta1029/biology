@@ -84,15 +84,23 @@ def main():
     for r in res:
         hit = "○" if r["hit"] else ("—" if r["how"] != "M" else "×")
         lines.append(f"| {r['round']} | {r['id']} | {r['cat']} | {HOW[r['how']]} | {hit} | {r['example'].replace('|', '／')} |")
+    extra = [r for r in res if r.get("set") == "extra"]
+    res = [r for r in res if r.get("set") != "extra"]
     by = Counter(r["how"] for r in res)
     mh = sum(1 for r in res if r["how"] == "M" and r["hit"])
     lines += ["", f"集計: {len(res)}件のうち、書き出し前チェック（機械）で {mh}件／{by['M']}件を再実行で検出、"
               f"部分書き出しで {by['P']}件、カット確認シートで {by['V']}件、書き出し後のみ {by['R']}件。"]
+    lines += ["", "## 話と映像の一致（MATCH）・画質（QUALITY）", "",
+              "レビューでは P2 だった「話と映像が合わない」「画質」の指摘を、追加したルールで書き出し前に拾えるか。", "",
+              "| 回 | 指摘 | 種類 | ルール | 再実行で検出 | 例 |", "|---|---|---|---|---|---|"]
+    for r in extra:
+        lines.append(f"| {r['round']} | {r['id']} | {r['cat']} | {r['rule']} | {'○' if r['hit'] else '×'} | {r['example'].replace('|', '／')} |")
+    lines += ["", f"集計: {len(extra)}件のうち {sum(r['hit'] for r in extra)}件を検出。"]
     md = "\n".join(lines) + "\n"
     if a.out:
         Path(ROOT / a.out).write_text(md, encoding="utf-8")
     print(md)
-    miss = [r for r in res if r["how"] == "M" and not r["hit"]]
+    miss = [r for r in res + extra if r["how"] == "M" and not r["hit"]]
     return 1 if miss else 0
 
 
