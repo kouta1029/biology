@@ -2,7 +2,7 @@
 """
 ヒグマ回の本編で使う実映像を、レンダリングするPCに用意する。
 - カット表（edit/cutlist_final.json）で使う素材だけを対象にする
-- NPS（パブリックドメイン）は dl.txt の mp4 を、Wikimedia Commons は元ファイルをダウンロード
+- NPS（パブリックドメイン）は dl.txt の mp4 を、USGS などは台帳の download_url を、Wikimedia Commons は元ファイルをダウンロード
 - AGENTS.md §7.7 の仕様でプロキシ化（1280x720 / 30fps / yuv420p / 無音）し、projects/brown_bear/assets/raw/proxy/<id>.mp4 に置く
   （カット表の in 点は、同じ仕様で作ったプロキシで決めてある）
 - カット表の各カットを切り出して studio/public/media/bb/<ブロック>_<番号>.mp4 に置く（コンポジションはこれを先頭から再生）
@@ -61,7 +61,7 @@ def main() -> int:
         if dst.exists() and dst.stat().st_size > 100_000:
             print(f"{cid}: skip (exists)")
             continue
-        url = nps[cid] if cid.startswith("nps") else commons_url(ledger[cid]["source_url"])
+        url = nps[cid] if cid.startswith("nps") else ledger[cid].get("download_url") or commons_url(ledger[cid]["source_url"])
         raw = RAW / (cid + Path(urllib.parse.urlparse(url).path).suffix)
         try:
             if not raw.exists():

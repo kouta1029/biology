@@ -52,7 +52,7 @@
    "cuts": [
     {
      "clip": "cx01",
-     "in_sec": 3.0,
+     "in_sec": 5.0,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 10.074,
@@ -79,7 +79,7 @@
     },
     {
      "clip": "cx01",
-     "in_sec": 9.5,
+     "in_sec": 11.5,
      "dur_sec": 2.92,
      "rate": 1.0,
      "start_sec": 22.074,
@@ -122,7 +122,7 @@
    "cuts": [
     {
      "clip": "cx02",
-     "in_sec": 21.0,
+     "in_sec": 23.5,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 33.867,
@@ -131,7 +131,7 @@
     },
     {
      "clip": "cx01",
-     "in_sec": 13.5,
+     "in_sec": 20.5,
      "dur_sec": 3.25,
      "rate": 1.0,
      "start_sec": 37.867,
@@ -148,7 +148,7 @@
    "cuts": [
     {
      "clip": "cx01",
-     "in_sec": 25.5,
+     "in_sec": 26.5,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 41.118,
@@ -175,7 +175,7 @@
     },
     {
      "clip": "cx01",
-     "in_sec": 31.5,
+     "in_sec": 33.0,
      "dur_sec": 4.96,
      "rate": 1.0,
      "start_sec": 53.118,
@@ -191,22 +191,22 @@
    "component": "OverlayStatusHud",
    "cuts": [
     {
-     "clip": "cx02",
-     "in_sec": 25.0,
+     "clip": "cx04",
+     "in_sec": 5.0,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 58.081,
-     "src": "raw_footage_proxy/Brown_bear_fishing_for_salmon_--_Crescent_Lake_Alaska_-_August_2015_720p.mp4",
-     "credit": "映像：Mike's Birds / CC BY-SA 2.0"
+     "src": "raw_footage_proxy/Grizzly_bears_Ursus_arctos_in_Alaska_720p.mp4",
+     "credit": "映像：Jerry Harlin / CC BY 3.0"
     },
     {
-     "clip": "cx04",
-     "in_sec": 3.5,
+     "clip": "us05",
+     "in_sec": 1,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 62.081,
-     "src": "raw_footage_proxy/Grizzly_bears_Ursus_arctos_in_Alaska_720p.mp4",
-     "credit": "映像：Jerry Harlin / CC BY 3.0"
+     "src": "raw/proxy/us05.mp4",
+     "credit": "映像：USGS Northern Divide Bear Project（パブリックドメイン）"
     },
     {
      "clip": "cx02",
@@ -262,15 +262,14 @@
    "component": "MultiVideoCompare",
    "cuts": [
     {
-     "clip": "cx01",
-     "in_sec": 8.5,
+     "clip": "us06",
+     "in_sec": 0.5,
      "dur_sec": 20.23,
      "rate": 1.0,
      "panel": 0,
-     "variant": 1,
      "start_sec": 81.959,
-     "src": "raw_footage_proxy/Brown_Bear_Ursus_arctos_720p.mp4",
-     "credit": "映像：USFWS/NCTC（パブリックドメイン）"
+     "src": "raw/proxy/us06.mp4",
+     "credit": "映像：USGS Northern Divide Bear Project（パブリックドメイン）"
     },
     {
      "clip": "cx13",
@@ -302,7 +301,7 @@
    "cuts": [
     {
      "clip": "cx30",
-     "in_sec": 34.8,
+     "in_sec": 36.3,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 102.194,
@@ -311,7 +310,7 @@
     },
     {
      "clip": "cx01",
-     "in_sec": 31.5,
+     "in_sec": 5.0,
      "dur_sec": 4,
      "rate": 1.0,
      "variant": 1,
@@ -321,7 +320,7 @@
     },
     {
      "clip": "cx30",
-     "in_sec": 39.3,
+     "in_sec": 51.8,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 110.194,
@@ -329,17 +328,18 @@
      "credit": "映像：USFWS/NCTC（パブリックドメイン）"
     },
     {
-     "clip": "cx04",
-     "in_sec": 18.0,
+     "clip": "us06",
+     "in_sec": 21.5,
      "dur_sec": 4,
      "rate": 1.0,
+     "variant": 1,
      "start_sec": 114.194,
-     "src": "raw_footage_proxy/Grizzly_bears_Ursus_arctos_in_Alaska_720p.mp4",
-     "credit": "映像：Jerry Harlin / CC BY 3.0"
+     "src": "raw/proxy/us06.mp4",
+     "credit": "映像：USGS Northern Divide Bear Project（パブリックドメイン）"
     },
     {
      "clip": "cx30",
-     "in_sec": 53.8,
+     "in_sec": 61.8,
      "dur_sec": 4.83,
      "rate": 1.0,
      "start_sec": 118.194,
@@ -364,12 +364,13 @@
      "credit": "映像：Katmai National Park and Preserve / CC BY 2.0"
     },
     {
-     "clip": "cx30",
-     "in_sec": 61.3,
+     "clip": "cx01",
+     "in_sec": 27.0,
      "dur_sec": 3.93,
      "rate": 1.0,
+     "variant": 1,
      "start_sec": 127.024,
-     "src": "raw/proxy/cx30.mp4",
+     "src": "raw_footage_proxy/Brown_Bear_Ursus_arctos_720p.mp4",
      "credit": "映像：USFWS/NCTC（パブリックドメイン）"
     }
    ]
@@ -390,13 +391,13 @@
      "credit": "映像：Jussy / CC BY 3.0"
     },
     {
-     "clip": "cx30",
-     "in_sec": 65.8,
+     "clip": "us03",
+     "in_sec": 1,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 134.952,
-     "src": "raw/proxy/cx30.mp4",
-     "credit": "映像：USFWS/NCTC（パブリックドメイン）"
+     "src": "raw/proxy/us03.mp4",
+     "credit": "映像：USGS Northern Divide Bear Project（パブリックドメイン）"
     },
     {
      "clip": "cx03",
@@ -408,13 +409,13 @@
      "credit": "映像：Jussy / CC BY 3.0"
     },
     {
-     "clip": "cx30",
-     "in_sec": 70.3,
+     "clip": "us03",
+     "in_sec": 59.5,
      "dur_sec": 5.16,
      "rate": 1.0,
      "start_sec": 142.952,
-     "src": "raw/proxy/cx30.mp4",
-     "credit": "映像：USFWS/NCTC（パブリックドメイン）"
+     "src": "raw/proxy/us03.mp4",
+     "credit": "映像：USGS Northern Divide Bear Project（パブリックドメイン）"
     }
    ]
   },
@@ -443,13 +444,13 @@
      "credit": "映像：Katmai National Park and Preserve / CC BY 2.0"
     },
     {
-     "clip": "cx03",
-     "in_sec": 28.0,
+     "clip": "us02",
+     "in_sec": 1,
      "dur_sec": 5.49,
      "rate": 1.0,
      "start_sec": 156.117,
-     "src": "raw_footage_proxy/Grizzly_bear_and_her_cubs_eating_grass_720p.mp4",
-     "credit": "映像：Jussy / CC BY 3.0"
+     "src": "raw/proxy/us02.mp4",
+     "credit": "映像：USGS Northern Divide Bear Project（パブリックドメイン）"
     }
    ]
   },
@@ -461,7 +462,7 @@
    "cuts": [
     {
      "clip": "cx03",
-     "in_sec": 38.5,
+     "in_sec": 29.5,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 161.603,
@@ -469,17 +470,17 @@
      "credit": "映像：Jussy / CC BY 3.0"
     },
     {
-     "clip": "cx30",
-     "in_sec": 84.3,
+     "clip": "us04",
+     "in_sec": 1,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 165.603,
-     "src": "raw/proxy/cx30.mp4",
-     "credit": "映像：USFWS/NCTC（パブリックドメイン）"
+     "src": "raw/proxy/us04.mp4",
+     "credit": "映像：USGS Northern Divide Bear Project（パブリックドメイン）"
     },
     {
      "clip": "cx03",
-     "in_sec": 50.0,
+     "in_sec": 44.0,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 169.603,
@@ -487,14 +488,13 @@
      "credit": "映像：Jussy / CC BY 3.0"
     },
     {
-     "clip": "cx04",
-     "in_sec": 3.5,
+     "clip": "us04",
+     "in_sec": 23.0,
      "dur_sec": 3.64,
      "rate": 1.0,
-     "variant": 1,
      "start_sec": 173.603,
-     "src": "raw_footage_proxy/Grizzly_bears_Ursus_arctos_in_Alaska_720p.mp4",
-     "credit": "映像：Jerry Harlin / CC BY 3.0"
+     "src": "raw/proxy/us04.mp4",
+     "credit": "映像：USGS Northern Divide Bear Project（パブリックドメイン）"
     }
    ]
   },
@@ -524,14 +524,13 @@
      "credit": "映像：Yellowstone National Park（パブリックドメイン）"
     },
     {
-     "clip": "cx04",
-     "in_sec": 18.0,
+     "clip": "us01",
+     "in_sec": 43.5,
      "dur_sec": 4,
      "rate": 1.0,
-     "variant": 1,
      "start_sec": 185.241,
-     "src": "raw_footage_proxy/Grizzly_bears_Ursus_arctos_in_Alaska_720p.mp4",
-     "credit": "映像：Jerry Harlin / CC BY 3.0"
+     "src": "raw/proxy/us01.mp4",
+     "credit": "映像：USGS Northern Divide Bear Project（パブリックドメイン）"
     },
     {
      "clip": "cx22",
@@ -584,7 +583,7 @@
    "cuts": [
     {
      "clip": "cx03",
-     "in_sec": 64.5,
+     "in_sec": 51.5,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 206.065,
@@ -603,7 +602,7 @@
     },
     {
      "clip": "cx03",
-     "in_sec": 75.5,
+     "in_sec": 66.0,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 214.065,
@@ -630,7 +629,7 @@
    "cuts": [
     {
      "clip": "cx03",
-     "in_sec": 135,
+     "in_sec": 75.5,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 223.305,
@@ -638,64 +637,60 @@
      "credit": "映像：Jussy / CC BY 3.0"
     },
     {
-     "clip": "cx01",
-     "in_sec": 2.5,
+     "clip": "us05",
+     "in_sec": 11.5,
      "dur_sec": 4,
      "rate": 1.0,
-     "variant": 1,
      "start_sec": 227.305,
-     "src": "raw_footage_proxy/Brown_Bear_Ursus_arctos_720p.mp4",
-     "credit": "映像：USFWS/NCTC（パブリックドメイン）"
+     "src": "raw/proxy/us05.mp4",
+     "credit": "映像：USGS Northern Divide Bear Project（パブリックドメイン）"
     },
     {
      "clip": "cx03",
-     "in_sec": 0,
+     "in_sec": 135,
      "dur_sec": 4,
      "rate": 1.0,
-     "variant": 1,
      "start_sec": 231.305,
      "src": "raw_footage_proxy/Grizzly_bear_and_her_cubs_eating_grass_720p.mp4",
      "credit": "映像：Jussy / CC BY 3.0"
     },
     {
-     "clip": "cx30",
-     "in_sec": 0.3,
+     "clip": "us05",
+     "in_sec": 25.5,
      "dur_sec": 4,
      "rate": 1.0,
-     "variant": 1,
      "start_sec": 235.305,
-     "src": "raw/proxy/cx30.mp4",
-     "credit": "映像：USFWS/NCTC（パブリックドメイン）"
+     "src": "raw/proxy/us05.mp4",
+     "credit": "映像：USGS Northern Divide Bear Project（パブリックドメイン）"
     },
     {
-     "clip": "cx03",
-     "in_sec": 14.5,
+     "clip": "cx01",
+     "in_sec": 33.0,
      "dur_sec": 4,
      "rate": 1.0,
      "variant": 1,
      "start_sec": 239.305,
-     "src": "raw_footage_proxy/Grizzly_bear_and_her_cubs_eating_grass_720p.mp4",
-     "credit": "映像：Jussy / CC BY 3.0"
-    },
-    {
-     "clip": "cx30",
-     "in_sec": 9.8,
-     "dur_sec": 4,
-     "rate": 1.0,
-     "variant": 1,
-     "start_sec": 243.305,
-     "src": "raw/proxy/cx30.mp4",
+     "src": "raw_footage_proxy/Brown_Bear_Ursus_arctos_720p.mp4",
      "credit": "映像：USFWS/NCTC（パブリックドメイン）"
     },
     {
-     "clip": "cx03",
-     "in_sec": 23.0,
+     "clip": "us05",
+     "in_sec": 32.0,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 243.305,
+     "src": "raw/proxy/us05.mp4",
+     "credit": "映像：USGS Northern Divide Bear Project（パブリックドメイン）"
+    },
+    {
+     "clip": "cx01",
+     "in_sec": 20.5,
      "dur_sec": 3.1,
      "rate": 1.0,
      "variant": 1,
      "start_sec": 247.305,
-     "src": "raw_footage_proxy/Grizzly_bear_and_her_cubs_eating_grass_720p.mp4",
-     "credit": "映像：Jussy / CC BY 3.0"
+     "src": "raw_footage_proxy/Brown_Bear_Ursus_arctos_720p.mp4",
+     "credit": "映像：USFWS/NCTC（パブリックドメイン）"
     }
    ]
   },
@@ -715,34 +710,32 @@
      "credit": "映像：NPS / Neal Herbert（パブリックドメイン）"
     },
     {
-     "clip": "cx03",
-     "in_sec": 28.0,
+     "clip": "us02",
+     "in_sec": 14.5,
      "dur_sec": 4,
      "rate": 1.0,
-     "variant": 1,
      "start_sec": 254.41,
-     "src": "raw_footage_proxy/Grizzly_bear_and_her_cubs_eating_grass_720p.mp4",
-     "credit": "映像：Jussy / CC BY 3.0"
+     "src": "raw/proxy/us02.mp4",
+     "credit": "映像：USGS Northern Divide Bear Project（パブリックドメイン）"
     },
     {
-     "clip": "nps02",
+     "clip": "cx03",
      "in_sec": 0,
      "dur_sec": 4,
      "rate": 1.0,
      "variant": 1,
      "start_sec": 258.41,
-     "src": "media/nps02.mp4",
-     "credit": "映像：NPS / Neal Herbert（パブリックドメイン）"
-    },
-    {
-     "clip": "cx03",
-     "in_sec": 39.0,
-     "dur_sec": 2.83,
-     "rate": 1.0,
-     "variant": 1,
-     "start_sec": 262.41,
      "src": "raw_footage_proxy/Grizzly_bear_and_her_cubs_eating_grass_720p.mp4",
      "credit": "映像：Jussy / CC BY 3.0"
+    },
+    {
+     "clip": "us02",
+     "in_sec": 21.5,
+     "dur_sec": 2.83,
+     "rate": 1.0,
+     "start_sec": 262.41,
+     "src": "raw/proxy/us02.mp4",
+     "credit": "映像：USGS Northern Divide Bear Project（パブリックドメイン）"
     }
    ]
   },
@@ -753,34 +746,32 @@
    "component": "SkillCards3",
    "cuts": [
     {
-     "clip": "cx02",
-     "in_sec": 21.0,
+     "clip": "us03",
+     "in_sec": 67.0,
      "dur_sec": 4,
      "rate": 1.0,
-     "variant": 1,
      "start_sec": 265.239,
-     "src": "raw_footage_proxy/Brown_bear_fishing_for_salmon_--_Crescent_Lake_Alaska_-_August_2015_720p.mp4",
-     "credit": "映像：Mike's Birds / CC BY-SA 2.0"
+     "src": "raw/proxy/us03.mp4",
+     "credit": "映像：USGS Northern Divide Bear Project（パブリックドメイン）"
     },
     {
-     "clip": "cx03",
-     "in_sec": 50.0,
+     "clip": "cx02",
+     "in_sec": 23.5,
      "dur_sec": 4,
      "rate": 1.0,
      "variant": 1,
      "start_sec": 269.239,
-     "src": "raw_footage_proxy/Grizzly_bear_and_her_cubs_eating_grass_720p.mp4",
-     "credit": "映像：Jussy / CC BY 3.0"
+     "src": "raw_footage_proxy/Brown_bear_fishing_for_salmon_--_Crescent_Lake_Alaska_-_August_2015_720p.mp4",
+     "credit": "映像：Mike's Birds / CC BY-SA 2.0"
     },
     {
-     "clip": "cx30",
-     "in_sec": 21.3,
+     "clip": "us03",
+     "in_sec": 78.0,
      "dur_sec": 2.83,
      "rate": 1.0,
-     "variant": 1,
      "start_sec": 273.239,
-     "src": "raw/proxy/cx30.mp4",
-     "credit": "映像：USFWS/NCTC（パブリックドメイン）"
+     "src": "raw/proxy/us03.mp4",
+     "credit": "映像：USGS Northern Divide Bear Project（パブリックドメイン）"
     }
    ]
   },
@@ -819,48 +810,47 @@
    "component": "PatchNotesCard(NERF)",
    "cuts": [
     {
-     "clip": "cx03",
-     "in_sec": 64.5,
+     "clip": "us04",
+     "in_sec": 29.0,
      "dur_sec": 4,
      "rate": 1.0,
-     "variant": 1,
      "start_sec": 281.901,
-     "src": "raw_footage_proxy/Grizzly_bear_and_her_cubs_eating_grass_720p.mp4",
-     "credit": "映像：Jussy / CC BY 3.0"
+     "src": "raw/proxy/us04.mp4",
+     "credit": "映像：USGS Northern Divide Bear Project（パブリックドメイン）"
     },
     {
-     "clip": "cx30",
-     "in_sec": 30.3,
+     "clip": "cx03",
+     "in_sec": 14.5,
      "dur_sec": 4,
      "rate": 1.0,
      "variant": 1,
      "start_sec": 285.901,
-     "src": "raw/proxy/cx30.mp4",
-     "credit": "映像：USFWS/NCTC（パブリックドメイン）"
-    },
-    {
-     "clip": "cx03",
-     "in_sec": 75.5,
-     "dur_sec": 4,
-     "rate": 1.0,
-     "variant": 1,
-     "start_sec": 289.901,
      "src": "raw_footage_proxy/Grizzly_bear_and_her_cubs_eating_grass_720p.mp4",
      "credit": "映像：Jussy / CC BY 3.0"
     },
     {
      "clip": "cx30",
-     "in_sec": 34.8,
+     "in_sec": 0.3,
      "dur_sec": 4,
      "rate": 1.0,
      "variant": 1,
-     "start_sec": 293.901,
+     "start_sec": 289.901,
      "src": "raw/proxy/cx30.mp4",
      "credit": "映像：USFWS/NCTC（パブリックドメイン）"
     },
     {
+     "clip": "us04",
+     "in_sec": 33.5,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "variant": 1,
+     "start_sec": 293.901,
+     "src": "raw/proxy/us04.mp4",
+     "credit": "映像：USGS Northern Divide Bear Project（パブリックドメイン）"
+    },
+    {
      "clip": "cx03",
-     "in_sec": 135,
+     "in_sec": 23.0,
      "dur_sec": 4,
      "rate": 1.0,
      "variant": 1,
@@ -869,14 +859,13 @@
      "credit": "映像：Jussy / CC BY 3.0"
     },
     {
-     "clip": "nps01",
-     "in_sec": 2,
+     "clip": "us04",
+     "in_sec": 50.0,
      "dur_sec": 1.63,
      "rate": 1.0,
-     "variant": 1,
      "start_sec": 301.901,
-     "src": "media/nps01.mp4",
-     "credit": "映像：NPS / Neal Herbert（パブリックドメイン）"
+     "src": "raw/proxy/us04.mp4",
+     "credit": "映像：USGS Northern Divide Bear Project（パブリックドメイン）"
     }
    ]
   },
@@ -907,12 +896,21 @@
      "credit": "映像：Katmai National Park and Preserve / CC BY 2.0"
     },
     {
+     "clip": "cx04",
+     "in_sec": 19.5,
+     "dur_sec": 5,
+     "rate": 1.0,
+     "start_sec": 313.535,
+     "src": "raw_footage_proxy/Grizzly_bears_Ursus_arctos_in_Alaska_720p.mp4",
+     "credit": "映像：Jerry Harlin / CC BY 3.0"
+    },
+    {
      "clip": "cx30",
-     "in_sec": 53.8,
+     "in_sec": 9.8,
      "dur_sec": 5,
      "rate": 1.0,
      "variant": 1,
-     "start_sec": 313.535,
+     "start_sec": 318.535,
      "src": "raw/proxy/cx30.mp4",
      "credit": "映像：USFWS/NCTC（パブリックドメイン）"
     },
@@ -922,28 +920,19 @@
      "dur_sec": 5,
      "rate": 1.0,
      "variant": 1,
-     "start_sec": 318.535,
+     "start_sec": 323.535,
      "src": "raw_footage_proxy/Brown_bears_play_fighting_720p.mp4",
      "credit": "映像：Katmai National Park and Preserve / CC BY 2.0"
     },
     {
      "clip": "cx30",
-     "in_sec": 65.3,
-     "dur_sec": 5,
-     "rate": 1.0,
-     "variant": 1,
-     "start_sec": 323.535,
-     "src": "raw/proxy/cx30.mp4",
-     "credit": "映像：USFWS/NCTC（パブリックドメイン）"
-    },
-    {
-     "clip": "cx05",
-     "in_sec": 18.5,
+     "in_sec": 21.3,
      "dur_sec": 5.38,
      "rate": 1.0,
+     "variant": 1,
      "start_sec": 328.535,
-     "src": "raw_footage_proxy/Brown_bears_play_fighting_720p.mp4",
-     "credit": "映像：Katmai National Park and Preserve / CC BY 2.0"
+     "src": "raw/proxy/cx30.mp4",
+     "credit": "映像：USFWS/NCTC（パブリックドメイン）"
     }
    ]
   },
@@ -954,57 +943,50 @@
    "component": "VideoOnly",
    "cuts": [
     {
-     "clip": "cx30",
-     "in_sec": 70.8,
+     "clip": "us02",
+     "in_sec": 28.0,
      "dur_sec": 4,
      "rate": 1.0,
-     "variant": 1,
      "start_sec": 333.918,
-     "src": "raw/proxy/cx30.mp4",
-     "credit": "映像：USFWS/NCTC（パブリックドメイン）"
+     "src": "raw/proxy/us02.mp4",
+     "credit": "映像：USGS Northern Divide Bear Project（パブリックドメイン）"
     },
     {
      "clip": "cx05",
-     "in_sec": 41.5,
+     "in_sec": 19.0,
      "dur_sec": 4,
      "rate": 1.0,
-     "variant": 4,
-     "focus": [
-      0.37,
-      0.5
-     ],
      "start_sec": 337.918,
      "src": "raw_footage_proxy/Brown_bears_play_fighting_720p.mp4",
      "credit": "映像：Katmai National Park and Preserve / CC BY 2.0"
     },
     {
-     "clip": "cx30",
-     "in_sec": 84.3,
+     "clip": "us02",
+     "in_sec": 47.5,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 341.918,
+     "src": "raw/proxy/us02.mp4",
+     "credit": "映像：USGS Northern Divide Bear Project（パブリックドメイン）"
+    },
+    {
+     "clip": "cx03",
+     "in_sec": 29.5,
      "dur_sec": 4,
      "rate": 1.0,
      "variant": 1,
-     "start_sec": 341.918,
-     "src": "raw/proxy/cx30.mp4",
-     "credit": "映像：USFWS/NCTC（パブリックドメイン）"
-    },
-    {
-     "clip": "cx05",
-     "in_sec": 51.5,
-     "dur_sec": 4,
-     "rate": 1.0,
      "start_sec": 345.918,
-     "src": "raw_footage_proxy/Brown_bears_play_fighting_720p.mp4",
-     "credit": "映像：Katmai National Park and Preserve / CC BY 2.0"
+     "src": "raw_footage_proxy/Grizzly_bear_and_her_cubs_eating_grass_720p.mp4",
+     "credit": "映像：Jussy / CC BY 3.0"
     },
     {
-     "clip": "cx30",
-     "in_sec": 38.8,
+     "clip": "us02",
+     "in_sec": 76.0,
      "dur_sec": 2.81,
      "rate": 1.0,
-     "variant": 1,
      "start_sec": 349.918,
-     "src": "raw/proxy/cx30.mp4",
-     "credit": "映像：USFWS/NCTC（パブリックドメイン）"
+     "src": "raw/proxy/us02.mp4",
+     "credit": "映像：USGS Northern Divide Bear Project（パブリックドメイン）"
     }
    ]
   },
@@ -1015,44 +997,34 @@
    "component": "MultiVideoCompare",
    "cuts": [
     {
-     "clip": "cx02",
-     "in_sec": 0,
-     "dur_sec": 19.41,
-     "rate": 1.0,
-     "panel": 0,
-     "variant": 4,
-     "focus": [
-      0.618,
-      0.5
-     ],
-     "start_sec": 352.726,
-     "src": "raw_footage_proxy/Brown_bear_fishing_for_salmon_--_Crescent_Lake_Alaska_-_August_2015_720p.mp4",
-     "credit": "映像：Mike's Birds / CC BY-SA 2.0"
-    },
-    {
-     "clip": "nps01",
-     "in_sec": 4.5,
-     "dur_sec": 19.41,
-     "rate": 1.0,
-     "panel": 1,
-     "variant": 4,
-     "focus": [
-      0.322,
-      0.737
-     ],
-     "start_sec": 352.726,
-     "src": "media/nps01.mp4",
-     "credit": "映像：NPS / Neal Herbert（パブリックドメイン）"
-    },
-    {
      "clip": "cx04",
      "in_sec": 44.99,
      "dur_sec": 19.41,
      "rate": 1.0,
-     "panel": 2,
+     "panel": 0,
      "start_sec": 352.726,
      "src": "raw_footage_proxy/Grizzly_bears_Ursus_arctos_in_Alaska_720p.mp4",
      "credit": "映像：Jerry Harlin / CC BY 3.0"
+    },
+    {
+     "clip": "us04",
+     "in_sec": 64.99,
+     "dur_sec": 19.41,
+     "rate": 1.0,
+     "panel": 1,
+     "start_sec": 352.726,
+     "src": "raw/proxy/us04.mp4",
+     "credit": "映像：USGS Northern Divide Bear Project（パブリックドメイン）"
+    },
+    {
+     "clip": "cx30",
+     "in_sec": 69.19,
+     "dur_sec": 19.41,
+     "rate": 1.0,
+     "panel": 2,
+     "start_sec": 352.726,
+     "src": "raw/proxy/cx30.mp4",
+     "credit": "映像：USFWS/NCTC（パブリックドメイン）"
     }
    ]
   },
@@ -1072,13 +1044,13 @@
      "credit": "映像：Yellowstone National Park（パブリックドメイン）"
     },
     {
-     "clip": "cx12",
-     "in_sec": 0,
+     "clip": "us01",
+     "in_sec": 60.5,
      "dur_sec": 3.57,
      "rate": 1.0,
      "start_sec": 376.135,
-     "src": "raw_footage_proxy/Polar_bears_in_Alaska_720p.mp4",
-     "credit": "映像：Kiliii Yuyan / CC BY 3.0"
+     "src": "raw/proxy/us01.mp4",
+     "credit": "映像：USGS Northern Divide Bear Project（パブリックドメイン）"
     }
    ]
   },
@@ -1098,18 +1070,17 @@
      "credit": "映像：Yellowstone National Park（パブリックドメイン）"
     },
     {
-     "clip": "cx30",
-     "in_sec": 61.3,
+     "clip": "us01",
+     "in_sec": 82.5,
      "dur_sec": 4,
      "rate": 1.0,
-     "variant": 1,
      "start_sec": 383.703,
-     "src": "raw/proxy/cx30.mp4",
-     "credit": "映像：USFWS/NCTC（パブリックドメイン）"
+     "src": "raw/proxy/us01.mp4",
+     "credit": "映像：USGS Northern Divide Bear Project（パブリックドメイン）"
     },
     {
      "clip": "cx22",
-     "in_sec": 173.5,
+     "in_sec": 192,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 387.703,
@@ -1117,18 +1088,13 @@
      "credit": "映像：Yellowstone National Park（パブリックドメイン）"
     },
     {
-     "clip": "cx30",
-     "in_sec": 70.3,
+     "clip": "us01",
+     "in_sec": 96.0,
      "dur_sec": 4.7,
      "rate": 1.0,
-     "variant": 4,
-     "focus": [
-      0.5,
-      0.658
-     ],
      "start_sec": 391.703,
-     "src": "raw/proxy/cx30.mp4",
-     "credit": "映像：USFWS/NCTC（パブリックドメイン）"
+     "src": "raw/proxy/us01.mp4",
+     "credit": "映像：USGS Northern Divide Bear Project（パブリックドメイン）"
     }
    ]
   },
@@ -1140,7 +1106,7 @@
    "cuts": [
     {
      "clip": "cx22",
-     "in_sec": 192,
+     "in_sec": 208.5,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 396.399,
@@ -1166,13 +1132,13 @@
      "credit": "映像：NPS / Neal Herbert（パブリックドメイン）"
     },
     {
-     "clip": "cx22",
-     "in_sec": 204.0,
+     "clip": "us01",
+     "in_sec": 103.0,
      "dur_sec": 3.8,
      "rate": 1.0,
      "start_sec": 408.399,
-     "src": "raw_footage_proxy/Wolf_b-roll_footage_720p.mp4",
-     "credit": "映像：Yellowstone National Park（パブリックドメイン）"
+     "src": "raw/proxy/us01.mp4",
+     "credit": "映像：USGS Northern Divide Bear Project（パブリックドメイン）"
     }
    ]
   },
@@ -1187,59 +1153,46 @@
      "in_sec": 0.0,
      "dur_sec": 5.0,
      "rate": 1.0,
-     "variant": 1,
      "start_sec": 412.2,
      "src": "raw_footage_proxy/Polar_bears_in_Alaska_720p.mp4",
      "credit": "映像：Kiliii Yuyan / CC BY 3.0"
     },
     {
-     "clip": "cx02",
-     "in_sec": 25.0,
+     "clip": "cx04",
+     "in_sec": 5.0,
      "dur_sec": 4,
      "rate": 1.0,
      "variant": 1,
      "start_sec": 417.2,
-     "src": "raw_footage_proxy/Brown_bear_fishing_for_salmon_--_Crescent_Lake_Alaska_-_August_2015_720p.mp4",
-     "credit": "映像：Mike's Birds / CC BY-SA 2.0"
-    },
-    {
-     "clip": "cx04",
-     "in_sec": 3.5,
-     "dur_sec": 4,
-     "rate": 1.0,
-     "variant": 4,
-     "focus": [
-      0.382,
-      0.5
-     ],
-     "start_sec": 421.2,
      "src": "raw_footage_proxy/Grizzly_bears_Ursus_arctos_in_Alaska_720p.mp4",
      "credit": "映像：Jerry Harlin / CC BY 3.0"
     },
     {
-     "clip": "cx02",
-     "in_sec": 25.0,
+     "clip": "cx30",
+     "in_sec": 36.3,
      "dur_sec": 4,
      "rate": 1.0,
-     "variant": 4,
-     "focus": [
-      0.678,
-      0.421
-     ],
+     "variant": 1,
+     "start_sec": 421.2,
+     "src": "raw/proxy/cx30.mp4",
+     "credit": "映像：USFWS/NCTC（パブリックドメイン）"
+    },
+    {
+     "clip": "us06",
+     "in_sec": 0.5,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "variant": 1,
      "start_sec": 425.2,
-     "src": "raw_footage_proxy/Brown_bear_fishing_for_salmon_--_Crescent_Lake_Alaska_-_August_2015_720p.mp4",
-     "credit": "映像：Mike's Birds / CC BY-SA 2.0"
+     "src": "raw/proxy/us06.mp4",
+     "credit": "映像：USGS Northern Divide Bear Project（パブリックドメイン）"
     },
     {
      "clip": "cx30",
-     "in_sec": 84.3,
+     "in_sec": 51.8,
      "dur_sec": 4,
      "rate": 1.0,
-     "variant": 5,
-     "focus": [
-      0.618,
-      0.737
-     ],
+     "variant": 1,
      "start_sec": 429.2,
      "src": "raw/proxy/cx30.mp4",
      "credit": "映像：USFWS/NCTC（パブリックドメイン）"
@@ -1249,11 +1202,7 @@
      "in_sec": 0,
      "dur_sec": 2.93,
      "rate": 1.0,
-     "variant": 5,
-     "focus": [
-      0.441,
-      0.658
-     ],
+     "variant": 1,
      "start_sec": 433.2,
      "src": "raw_footage_proxy/Grizzly_bears_Ursus_arctos_in_Alaska_720p.mp4",
      "credit": "映像：Jerry Harlin / CC BY 3.0"
@@ -1267,69 +1216,51 @@
    "component": "RoleTeaser",
    "cuts": [
     {
-     "clip": "cx05",
-     "in_sec": 59.0,
+     "clip": "us02",
+     "in_sec": 86.0,
      "dur_sec": 4,
      "rate": 1.0,
-     "variant": 4,
-     "focus": [
-      0.63,
-      0.37
-     ],
      "start_sec": 436.128,
-     "src": "raw_footage_proxy/Brown_bears_play_fighting_720p.mp4",
-     "credit": "映像：Katmai National Park and Preserve / CC BY 2.0"
+     "src": "raw/proxy/us02.mp4",
+     "credit": "映像：USGS Northern Divide Bear Project（パブリックドメイン）"
     },
     {
      "clip": "cx12",
-     "in_sec": 4.5,
+     "in_sec": 0,
      "dur_sec": 4,
      "rate": 1.0,
-     "variant": 4,
-     "focus": [
-      0.5,
-      0.579
-     ],
+     "variant": 1,
      "start_sec": 440.128,
      "src": "raw_footage_proxy/Polar_bears_in_Alaska_720p.mp4",
      "credit": "映像：Kiliii Yuyan / CC BY 3.0"
     },
     {
-     "clip": "cx05",
-     "in_sec": 0,
+     "clip": "us02",
+     "in_sec": 109.5,
      "dur_sec": 4,
      "rate": 1.0,
-     "variant": 4,
-     "focus": [
-      0.37,
-      0.37
-     ],
      "start_sec": 444.128,
-     "src": "raw_footage_proxy/Brown_bears_play_fighting_720p.mp4",
-     "credit": "映像：Katmai National Park and Preserve / CC BY 2.0"
+     "src": "raw/proxy/us02.mp4",
+     "credit": "映像：USGS Northern Divide Bear Project（パブリックドメイン）"
     },
     {
-     "clip": "cx30",
-     "in_sec": 0.3,
+     "clip": "us04",
+     "in_sec": 54.0,
      "dur_sec": 4,
      "rate": 1.0,
-     "variant": 4,
-     "focus": [
-      0.559,
-      0.579
-     ],
+     "variant": 1,
      "start_sec": 448.128,
-     "src": "raw/proxy/cx30.mp4",
-     "credit": "映像：USFWS/NCTC（パブリックドメイン）"
+     "src": "raw/proxy/us04.mp4",
+     "credit": "映像：USGS Northern Divide Bear Project（パブリックドメイン）"
     },
     {
-     "clip": "cx12",
-     "in_sec": 5.5,
+     "clip": "us02",
+     "in_sec": 133.0,
      "dur_sec": 2.99,
      "rate": 1.0,
      "start_sec": 452.128,
-     "src": "raw_footage_proxy/Polar_bears_in_Alaska_720p.mp4",
-     "credit": "映像：Kiliii Yuyan / CC BY 3.0"
+     "src": "raw/proxy/us02.mp4",
+     "credit": "映像：USGS Northern Divide Bear Project（パブリックドメイン）"
     }
    ]
   },
@@ -1379,66 +1310,46 @@
      "in_sec": 30.0,
      "dur_sec": 4.0,
      "rate": 1.0,
-     "variant": 4,
-     "focus": [
-      0.678,
-      0.5
-     ],
+     "variant": 1,
      "start_sec": 466.307,
      "src": "raw_footage_proxy/Grizzly_bears_Ursus_arctos_in_Alaska_720p.mp4",
      "credit": "映像：Jerry Harlin / CC BY 3.0"
     },
     {
-     "clip": "cx05",
-     "in_sec": 19.0,
+     "clip": "us07",
+     "in_sec": 0.5,
      "dur_sec": 4,
      "rate": 1.0,
-     "variant": 1,
      "start_sec": 470.307,
-     "src": "raw_footage_proxy/Brown_bears_play_fighting_720p.mp4",
-     "credit": "映像：Katmai National Park and Preserve / CC BY 2.0"
+     "src": "raw/proxy/us07.mp4",
+     "credit": "映像：USGS Northern Divide Bear Project（パブリックドメイン）"
     },
     {
-     "clip": "cx03",
-     "in_sec": 0,
+     "clip": "us02",
+     "in_sec": 144.5,
      "dur_sec": 4,
      "rate": 1.0,
-     "variant": 4,
-     "focus": [
-      0.618,
-      0.737
-     ],
      "start_sec": 474.307,
-     "src": "raw_footage_proxy/Grizzly_bear_and_her_cubs_eating_grass_720p.mp4",
-     "credit": "映像：Jussy / CC BY 3.0"
+     "src": "raw/proxy/us02.mp4",
+     "credit": "映像：USGS Northern Divide Bear Project（パブリックドメイン）"
     },
     {
-     "clip": "cx30",
-     "in_sec": 9.8,
+     "clip": "us07",
+     "in_sec": 10.0,
      "dur_sec": 4,
      "rate": 1.0,
-     "variant": 5,
-     "focus": [
-      0.322,
-      0.342
-     ],
      "start_sec": 478.307,
-     "src": "raw/proxy/cx30.mp4",
-     "credit": "映像：USFWS/NCTC（パブリックドメイン）"
+     "src": "raw/proxy/us07.mp4",
+     "credit": "映像：USGS Northern Divide Bear Project（パブリックドメイン）"
     },
     {
-     "clip": "cx03",
-     "in_sec": 14.5,
+     "clip": "us02",
+     "in_sec": 153.0,
      "dur_sec": 4.1,
      "rate": 1.0,
-     "variant": 5,
-     "focus": [
-      0.5,
-      0.579
-     ],
      "start_sec": 482.307,
-     "src": "raw_footage_proxy/Grizzly_bear_and_her_cubs_eating_grass_720p.mp4",
-     "credit": "映像：Jussy / CC BY 3.0"
+     "src": "raw/proxy/us02.mp4",
+     "credit": "映像：USGS Northern Divide Bear Project（パブリックドメイン）"
     }
    ]
   },
@@ -1449,88 +1360,63 @@
    "component": "MatchupCard+Telop",
    "cuts": [
     {
-     "clip": "cx03",
-     "in_sec": 23.0,
+     "clip": "us03",
+     "in_sec": 128.5,
      "dur_sec": 4,
      "rate": 1.0,
-     "variant": 4,
-     "focus": [
-      0.5,
-      0.658
-     ],
      "start_sec": 486.409,
-     "src": "raw_footage_proxy/Grizzly_bear_and_her_cubs_eating_grass_720p.mp4",
-     "credit": "映像：Jussy / CC BY 3.0"
+     "src": "raw/proxy/us03.mp4",
+     "credit": "映像：USGS Northern Divide Bear Project（パブリックドメイン）"
     },
     {
-     "clip": "cx30",
-     "in_sec": 21.3,
+     "clip": "cx03",
+     "in_sec": 44.0,
      "dur_sec": 4,
      "rate": 1.0,
-     "variant": 4,
-     "focus": [
-      0.5,
-      0.421
-     ],
+     "variant": 1,
      "start_sec": 490.409,
-     "src": "raw/proxy/cx30.mp4",
-     "credit": "映像：USFWS/NCTC（パブリックドメイン）"
+     "src": "raw_footage_proxy/Grizzly_bear_and_her_cubs_eating_grass_720p.mp4",
+     "credit": "映像：Jussy / CC BY 3.0"
     },
     {
-     "clip": "cx03",
-     "in_sec": 28.0,
+     "clip": "cx30",
+     "in_sec": 61.3,
      "dur_sec": 4,
      "rate": 1.0,
-     "variant": 4,
-     "focus": [
-      0.559,
-      0.737
-     ],
+     "variant": 1,
      "start_sec": 494.409,
-     "src": "raw_footage_proxy/Grizzly_bear_and_her_cubs_eating_grass_720p.mp4",
-     "credit": "映像：Jussy / CC BY 3.0"
-    },
-    {
-     "clip": "cx30",
-     "in_sec": 30.3,
-     "dur_sec": 4,
-     "rate": 1.0,
-     "variant": 5,
-     "focus": [
-      0.263,
-      0.5
-     ],
-     "start_sec": 498.409,
      "src": "raw/proxy/cx30.mp4",
      "credit": "映像：USFWS/NCTC（パブリックドメイン）"
     },
     {
-     "clip": "cx03",
-     "in_sec": 38.5,
+     "clip": "us02",
+     "in_sec": 158.0,
      "dur_sec": 4,
      "rate": 1.0,
-     "variant": 5,
-     "focus": [
-      0.678,
-      0.737
-     ],
-     "start_sec": 502.409,
-     "src": "raw_footage_proxy/Grizzly_bear_and_her_cubs_eating_grass_720p.mp4",
-     "credit": "映像：Jussy / CC BY 3.0"
+     "variant": 1,
+     "start_sec": 498.409,
+     "src": "raw/proxy/us02.mp4",
+     "credit": "映像：USGS Northern Divide Bear Project（パブリックドメイン）"
     },
     {
-     "clip": "cx30",
-     "in_sec": 38.8,
+     "clip": "us04",
+     "in_sec": 1,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "variant": 1,
+     "start_sec": 502.409,
+     "src": "raw/proxy/us04.mp4",
+     "credit": "映像：USGS Northern Divide Bear Project（パブリックドメイン）"
+    },
+    {
+     "clip": "us02",
+     "in_sec": 1,
      "dur_sec": 5.01,
      "rate": 1.0,
-     "variant": 4,
-     "focus": [
-      0.5,
-      0.263
-     ],
+     "variant": 1,
      "start_sec": 506.409,
-     "src": "raw/proxy/cx30.mp4",
-     "credit": "映像：USFWS/NCTC（パブリックドメイン）"
+     "src": "raw/proxy/us02.mp4",
+     "credit": "映像：USGS Northern Divide Bear Project（パブリックドメイン）"
     }
    ]
   },
@@ -1541,74 +1427,52 @@
    "component": "ConditionBar",
    "cuts": [
     {
-     "clip": "cx03",
-     "in_sec": 50.0,
+     "clip": "us07",
+     "in_sec": 16.5,
      "dur_sec": 4,
      "rate": 1.0,
-     "variant": 4,
-     "focus": [
-      0.618,
-      0.737
-     ],
      "start_sec": 511.415,
-     "src": "raw_footage_proxy/Grizzly_bear_and_her_cubs_eating_grass_720p.mp4",
-     "credit": "映像：Jussy / CC BY 3.0"
-    },
-    {
-     "clip": "cx30",
-     "in_sec": 53.8,
-     "dur_sec": 4,
-     "rate": 1.0,
-     "variant": 4,
-     "focus": [
-      0.559,
-      0.579
-     ],
-     "start_sec": 515.415,
-     "src": "raw/proxy/cx30.mp4",
-     "credit": "映像：USFWS/NCTC（パブリックドメイン）"
+     "src": "raw/proxy/us07.mp4",
+     "credit": "映像：USGS Northern Divide Bear Project（パブリックドメイン）"
     },
     {
      "clip": "cx03",
-     "in_sec": 64.5,
+     "in_sec": 51.5,
      "dur_sec": 4,
      "rate": 1.0,
-     "variant": 5,
-     "focus": [
-      0.322,
-      0.5
-     ],
-     "start_sec": 519.415,
+     "variant": 1,
+     "start_sec": 515.415,
      "src": "raw_footage_proxy/Grizzly_bear_and_her_cubs_eating_grass_720p.mp4",
      "credit": "映像：Jussy / CC BY 3.0"
     },
     {
-     "clip": "cx30",
-     "in_sec": 61.3,
+     "clip": "us07",
+     "in_sec": 23.0,
      "dur_sec": 4,
      "rate": 1.0,
-     "variant": 5,
-     "focus": [
-      0.737,
-      0.737
-     ],
-     "start_sec": 523.415,
-     "src": "raw/proxy/cx30.mp4",
-     "credit": "映像：USFWS/NCTC（パブリックドメイン）"
+     "start_sec": 519.415,
+     "src": "raw/proxy/us07.mp4",
+     "credit": "映像：USGS Northern Divide Bear Project（パブリックドメイン）"
     },
     {
-     "clip": "cx04",
-     "in_sec": 0,
+     "clip": "us03",
+     "in_sec": 1,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "variant": 1,
+     "start_sec": 523.415,
+     "src": "raw/proxy/us03.mp4",
+     "credit": "映像：USGS Northern Divide Bear Project（パブリックドメイン）"
+    },
+    {
+     "clip": "us02",
+     "in_sec": 14.5,
      "dur_sec": 2.85,
      "rate": 1.0,
-     "variant": 4,
-     "focus": [
-      0.441,
-      0.658
-     ],
+     "variant": 1,
      "start_sec": 527.415,
-     "src": "raw_footage_proxy/Grizzly_bears_Ursus_arctos_in_Alaska_720p.mp4",
-     "credit": "映像：Jerry Harlin / CC BY 3.0"
+     "src": "raw/proxy/us02.mp4",
+     "credit": "映像：USGS Northern Divide Bear Project（パブリックドメイン）"
     }
    ]
   },
@@ -1662,7 +1526,6 @@
      "dur_sec": 15.78,
      "rate": 1.0,
      "panel": 0,
-     "variant": 1,
      "start_sec": 555.245,
      "src": "raw_footage_proxy/Brown_bears_play_fighting_720p.mp4",
      "credit": "映像：Katmai National Park and Preserve / CC BY 2.0"
@@ -1681,6 +1544,7 @@
      "dur_sec": 18.64,
      "rate": 1.0,
      "panel": 0,
+     "variant": 1,
      "start_sec": 571.027,
      "src": "raw_footage_proxy/Grizzly_bear_and_her_cubs_eating_grass_720p.mp4",
      "credit": "映像：Jussy / CC BY 3.0"
@@ -1691,11 +1555,7 @@
      "dur_sec": 18.64,
      "rate": 1.0,
      "panel": 1,
-     "variant": 4,
-     "focus": [
-      0.37,
-      0.543
-     ],
+     "variant": 1,
      "start_sec": 571.027,
      "src": "raw_footage_proxy/Brown_bears_play_fighting_720p.mp4",
      "credit": "映像：Katmai National Park and Preserve / CC BY 2.0"
@@ -1710,45 +1570,33 @@
    "cuts": [
     {
      "clip": "cx03",
-     "in_sec": 75.5,
+     "in_sec": 66.0,
      "dur_sec": 4,
      "rate": 1.0,
-     "variant": 4,
-     "focus": [
-      0.263,
-      0.5
-     ],
+     "variant": 1,
      "start_sec": 589.667,
      "src": "raw_footage_proxy/Grizzly_bear_and_her_cubs_eating_grass_720p.mp4",
      "credit": "映像：Jussy / CC BY 3.0"
     },
     {
-     "clip": "cx30",
-     "in_sec": 65.8,
+     "clip": "us05",
+     "in_sec": 36.5,
      "dur_sec": 4,
      "rate": 1.0,
-     "variant": 4,
-     "focus": [
-      0.263,
-      0.737
-     ],
+     "variant": 1,
      "start_sec": 593.667,
-     "src": "raw/proxy/cx30.mp4",
-     "credit": "映像：USFWS/NCTC（パブリックドメイン）"
+     "src": "raw/proxy/us05.mp4",
+     "credit": "映像：USGS Northern Divide Bear Project（パブリックドメイン）"
     },
     {
-     "clip": "cx03",
-     "in_sec": 135,
+     "clip": "us03",
+     "in_sec": 59.5,
      "dur_sec": 2.54,
      "rate": 1.0,
-     "variant": 4,
-     "focus": [
-      0.618,
-      0.579
-     ],
+     "variant": 1,
      "start_sec": 597.667,
-     "src": "raw_footage_proxy/Grizzly_bear_and_her_cubs_eating_grass_720p.mp4",
-     "credit": "映像：Jussy / CC BY 3.0"
+     "src": "raw/proxy/us03.mp4",
+     "credit": "映像：USGS Northern Divide Bear Project（パブリックドメイン）"
     }
    ]
   },
@@ -1759,60 +1607,44 @@
    "component": "NextEpisodeSilhouette",
    "cuts": [
     {
-     "clip": "cx01",
-     "in_sec": 2.5,
+     "clip": "cx03",
+     "in_sec": 75.5,
      "dur_sec": 4,
      "rate": 1.0,
-     "variant": 4,
-     "focus": [
-      0.559,
-      0.658
-     ],
+     "variant": 1,
      "start_sec": 600.209,
-     "src": "raw_footage_proxy/Brown_Bear_Ursus_arctos_720p.mp4",
-     "credit": "映像：USFWS/NCTC（パブリックドメイン）"
+     "src": "raw_footage_proxy/Grizzly_bear_and_her_cubs_eating_grass_720p.mp4",
+     "credit": "映像：Jussy / CC BY 3.0"
     },
     {
-     "clip": "cx30",
-     "in_sec": 34.3,
+     "clip": "us07",
+     "in_sec": 0.5,
      "dur_sec": 4,
      "rate": 1.0,
-     "variant": 4,
-     "focus": [
-      0.559,
-      0.5
-     ],
+     "variant": 1,
      "start_sec": 604.209,
-     "src": "raw/proxy/cx30.mp4",
-     "credit": "映像：USFWS/NCTC（パブリックドメイン）"
-    },
-    {
-     "clip": "cx01",
-     "in_sec": 16.5,
-     "dur_sec": 4,
-     "rate": 1.0,
-     "variant": 5,
-     "focus": [
-      0.263,
-      0.5
-     ],
-     "start_sec": 608.209,
-     "src": "raw_footage_proxy/Brown_Bear_Ursus_arctos_720p.mp4",
-     "credit": "映像：USFWS/NCTC（パブリックドメイン）"
+     "src": "raw/proxy/us07.mp4",
+     "credit": "映像：USGS Northern Divide Bear Project（パブリックドメイン）"
     },
     {
      "clip": "cx03",
-     "in_sec": 0,
-     "dur_sec": 4.41,
+     "in_sec": 135,
+     "dur_sec": 4,
      "rate": 1.0,
-     "variant": 5,
-     "focus": [
-      0.618,
-      0.737
-     ],
-     "start_sec": 612.209,
+     "variant": 1,
+     "start_sec": 608.209,
      "src": "raw_footage_proxy/Grizzly_bear_and_her_cubs_eating_grass_720p.mp4",
      "credit": "映像：Jussy / CC BY 3.0"
+    },
+    {
+     "clip": "cx30",
+     "in_sec": 29.8,
+     "dur_sec": 4.41,
+     "rate": 1.0,
+     "variant": 1,
+     "start_sec": 612.209,
+     "src": "raw/proxy/cx30.mp4",
+     "credit": "映像：USFWS/NCTC（パブリックドメイン）"
     }
    ]
   }

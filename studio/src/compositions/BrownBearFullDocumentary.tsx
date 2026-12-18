@@ -277,7 +277,7 @@ const SCENES: Record<string, React.FC> = {
   B24: () => {
     const f = useCurrentFrame();
     const b = BY_ID.B24;
-    const labels = ["サケの川（アラスカ）", "内陸（イエローストーン）", "沿岸の河口（アラスカ）"];
+    const labels = ["サケの川（アラスカ）", "内陸（ロッキー山脈）", "沿岸の河口（アラスカ）"];
     return (
       <MultiVideoCompare frame={f} title="弱点3：維持コスト" caption="肉を多く食べる地域ほどメスが重い（相関 r=0.87）"
         source="出典：Hilderbrand et al. 1999・Can. J. Zool."

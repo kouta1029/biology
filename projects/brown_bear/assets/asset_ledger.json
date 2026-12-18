@@ -1099,5 +1099,156 @@
   ],
   "usable_sec_est": 85,
   "license_checked": "2026-12-18 Commonsファイルページで作者・ライセンス（PD、出典 digitalmedia.fws.gov）を確認"
+ },
+ {
+  "id": "us01",
+  "species": "Ursus arctos horribilis / Canis lupus",
+  "type": "video_proxy_720p30",
+  "proxy_file": "raw/proxy/us01.mp4",
+  "title": "Grizzly Bear with Cubs Charges Wolf",
+  "source": "U.S. Geological Survey",
+  "source_url": "https://www.usgs.gov/media/videos/grizzly-bear-cubs-charges-wolf",
+  "download_url": "https://usgs-ocapsv2-public-output-media.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/Grizzly_Bear_with_Cubs_Charges_Wolf/MP4/Grizzly_Bear_with_Cubs_Charges_Wolf.mp4",
+  "license": "Public domain（米国政府著作物、USGS ページに Public Domain と明記）",
+  "artist": "U.S. Geological Survey, Northern Divide Bear Project（J. Stetz / A. Macleod ほか）",
+  "commercial_ok": true,
+  "qc_grade": "C",
+  "label_ja": "子連れのグリズリーがオオカミに威嚇突進（グレイシャー国立公園、センサーカメラ）",
+  "qc_note_ja": "使用区間 43.5-53.5（子連れがエルクの死骸のそば）, 60.5-296（翌朝：子連れとオオカミの対峙・威嚇突進）。文字画面（フェード含む）と、死骸の赤い肉が見える 27-38（オオカミが食べる場面）は除外。原本は 1280x720 の中に 4:3（960x720）を左右黒帯で収め、下に USGS ロゴ帯。4:3 部分の中央から 16:9 を切り出してプロキシ化（ロゴ帯は入らない）",
+  "proxy_vf": "crop=960:540:160:84,scale=1280:720,setsar=1,fps=30,format=yuv420p",
+  "behaviors": [
+   "social",
+   "threat",
+   "forage"
+  ],
+  "license_checked": "2026-12-18 USGS メディアページで Public Domain 表記を確認"
+ },
+ {
+  "id": "us02",
+  "species": "Ursus arctos horribilis",
+  "type": "video_proxy_720p30",
+  "proxy_file": "raw/proxy/us02.mp4",
+  "title": "Grizzly Bear and Cub in Bear Hair Trap",
+  "source": "U.S. Geological Survey",
+  "source_url": "https://www.usgs.gov/media/videos/grizzly-bear-and-cub-bear-hair-trap",
+  "download_url": "https://usgs-ocapsv2-public-output-media.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/Grizzly_Bear_and_Cub_in_Bear_Hair_Trap/MP4/Grizzly_Bear_and_Cub_in_Bear_Hair_Trap.mp4",
+  "license": "Public domain（米国政府著作物、USGS ページに Public Domain と明記）",
+  "artist": "U.S. Geological Survey, Northern Divide Bear Project（J. Stetz / A. Macleod ほか）",
+  "commercial_ok": true,
+  "qc_grade": "C",
+  "label_ja": "親子のグリズリーが調査用の毛わなの囲いで地面を掘る（センサーカメラ）",
+  "qc_note_ja": "1-168 親子が地面を掘る・歩く。末尾の文字画面は除外。原本は 1280x720 の中に 4:3（960x720）を左右黒帯で収め、下に USGS ロゴ帯。4:3 部分の中央から 16:9 を切り出してプロキシ化（ロゴ帯は入らない）",
+  "proxy_vf": "crop=960:540:160:84,scale=1280:720,setsar=1,fps=30,format=yuv420p",
+  "behaviors": [
+   "forage",
+   "social"
+  ],
+  "license_checked": "2026-12-18 USGS メディアページで Public Domain 表記を確認"
+ },
+ {
+  "id": "us03",
+  "species": "Ursus arctos horribilis",
+  "type": "video_proxy_720p30",
+  "proxy_file": "raw/proxy/us03.mp4",
+  "title": "Grizzly Bear Rubbing Tree and Log",
+  "source": "U.S. Geological Survey",
+  "source_url": "https://www.usgs.gov/media/videos/grizzly-bear-rubbing-tree-and-log",
+  "download_url": "https://usgs-ocapsv2-public-output-media.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/Grizzly_Bear_Rubbing_Tree_and_Log/MP4/Grizzly_Bear_Rubbing_Tree_and_Log.mp4",
+  "license": "Public domain（米国政府著作物、USGS ページに Public Domain と明記）",
+  "artist": "U.S. Geological Survey, Northern Divide Bear Project（J. Stetz / A. Macleod ほか）",
+  "commercial_ok": true,
+  "qc_grade": "C",
+  "label_ja": "木で背中をこすり、倒木を掘るグリズリー（センサーカメラ）",
+  "qc_note_ja": "1-136 前半は木に背中をこする、後半は倒木を掘る。末尾の文字画面は除外。原本は 1280x720 の中に 4:3（960x720）を左右黒帯で収め、下に USGS ロゴ帯。4:3 部分の中央から 16:9 を切り出してプロキシ化（ロゴ帯は入らない）",
+  "proxy_vf": "crop=960:540:160:84,scale=1280:720,setsar=1,fps=30,format=yuv420p",
+  "behaviors": [
+   "mark",
+   "forage"
+  ],
+  "license_checked": "2026-12-18 USGS メディアページで Public Domain 表記を確認"
+ },
+ {
+  "id": "us04",
+  "species": "Ursus arctos horribilis",
+  "type": "video_proxy_720p30",
+  "proxy_file": "raw/proxy/us04.mp4",
+  "title": "Fat Grizzly Bear Digging at a Log",
+  "source": "U.S. Geological Survey",
+  "source_url": "https://www.usgs.gov/media/videos/fat-grizzly-bear-digging-log",
+  "download_url": "https://usgs-ocapsv2-public-output-media.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/Fat_Grizzly_Bear_Digging_at_a_Log/MP4/Fat_Grizzly_Bear_Digging_at_a_Log.mp4",
+  "license": "Public domain（米国政府著作物、USGS ページに Public Domain と明記）",
+  "artist": "U.S. Geological Survey, Northern Divide Bear Project（J. Stetz / A. Macleod ほか）",
+  "commercial_ok": true,
+  "qc_grade": "C",
+  "label_ja": "太ったグリズリーが倒木を掘る（センサーカメラ）",
+  "qc_note_ja": "1-85 倒木を掘る。末尾の文字画面は除外。原本は 1280x720 の中に 4:3（960x720）を左右黒帯で収め、下に USGS ロゴ帯。4:3 部分の中央から 16:9 を切り出してプロキシ化（ロゴ帯は入らない）",
+  "proxy_vf": "crop=960:540:160:84,scale=1280:720,setsar=1,fps=30,format=yuv420p",
+  "behaviors": [
+   "forage"
+  ],
+  "license_checked": "2026-12-18 USGS メディアページで Public Domain 表記を確認"
+ },
+ {
+  "id": "us05",
+  "species": "Ursus arctos horribilis",
+  "type": "video_proxy_720p30",
+  "proxy_file": "raw/proxy/us05.mp4",
+  "title": "Grizzly Bear Rubbing Tree",
+  "source": "U.S. Geological Survey",
+  "source_url": "https://www.usgs.gov/media/videos/grizzly-bear-rubbing-tree",
+  "download_url": "https://usgs-ocapsv2-public-output-media.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/Grizzly_Bear_Rubbing_Tree/MP4/Grizzly_Bear_Rubbing_Tree.mp4",
+  "license": "Public domain（米国政府著作物、USGS ページに Public Domain と明記）",
+  "artist": "U.S. Geological Survey, Northern Divide Bear Project（J. Stetz / A. Macleod ほか）",
+  "commercial_ok": true,
+  "qc_grade": "C",
+  "label_ja": "立ち上がって木に背中をこするグリズリー（センサーカメラ）",
+  "qc_note_ja": "1-49 立ち上がって木にこする。末尾の文字画面は除外。原本は 1280x720 の中に 4:3（960x720）を左右黒帯で収め、下に USGS ロゴ帯。4:3 部分の中央から 16:9 を切り出してプロキシ化（ロゴ帯は入らない）",
+  "proxy_vf": "crop=960:540:160:84,scale=1280:720,setsar=1,fps=30,format=yuv420p",
+  "behaviors": [
+   "mark"
+  ],
+  "license_checked": "2026-12-18 USGS メディアページで Public Domain 表記を確認"
+ },
+ {
+  "id": "us06",
+  "species": "Ursus arctos horribilis",
+  "type": "video_proxy_720p30",
+  "proxy_file": "raw/proxy/us06.mp4",
+  "title": "Dancing Grizzly",
+  "source": "U.S. Geological Survey",
+  "source_url": "https://www.usgs.gov/media/videos/dancing-grizzly",
+  "download_url": "https://usgs-ocapsv2-public-output-media.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/Dancing_Grizzly/MP4/Dancing_Grizzly.mp4",
+  "license": "Public domain（米国政府著作物、USGS ページに Public Domain と明記）",
+  "artist": "U.S. Geological Survey, Northern Divide Bear Project（J. Stetz / A. Macleod ほか）",
+  "commercial_ok": true,
+  "qc_grade": "C",
+  "label_ja": "立ち上がって木に体をこすりつけるグリズリー（センサーカメラ）",
+  "qc_note_ja": "0.5-26.5 全編。原本は 1280x720 の中に 4:3（960x720）を左右黒帯で収め、下に USGS ロゴ帯。4:3 部分の中央から 16:9 を切り出してプロキシ化（ロゴ帯は入らない）",
+  "proxy_vf": "crop=960:540:160:84,scale=1280:720,setsar=1,fps=30,format=yuv420p",
+  "behaviors": [
+   "mark"
+  ],
+  "license_checked": "2026-12-18 USGS メディアページで Public Domain 表記を確認"
+ },
+ {
+  "id": "us07",
+  "species": "Ursus arctos horribilis",
+  "type": "video_proxy_720p30",
+  "proxy_file": "raw/proxy/us07.mp4",
+  "title": "Grizzly Under Barbed Wire",
+  "source": "U.S. Geological Survey",
+  "source_url": "https://www.usgs.gov/media/videos/grizzly-under-barbed-wire",
+  "download_url": "https://usgs-ocapsv2-public-output-media.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/Grizzly_Under_Barbed_Wire/MP4/Grizzly_Under_Barbed_Wire.mp4",
+  "license": "Public domain（米国政府著作物、USGS ページに Public Domain と明記）",
+  "artist": "U.S. Geological Survey, Northern Divide Bear Project（J. Stetz / A. Macleod ほか）",
+  "commercial_ok": true,
+  "qc_grade": "C",
+  "label_ja": "調査用の有刺鉄線の下をくぐるグリズリー（センサーカメラ・森の中で小さめ）",
+  "qc_note_ja": "0.5-29.5 全編。原本は 1280x720 の中に 4:3（960x720）を左右黒帯で収め、下に USGS ロゴ帯。4:3 部分の中央から 16:9 を切り出してプロキシ化（ロゴ帯は入らない）",
+  "proxy_vf": "crop=960:540:160:84,scale=1280:720,setsar=1,fps=30,format=yuv420p",
+  "behaviors": [
+   "walk"
+  ],
+  "license_checked": "2026-12-18 USGS メディアページで Public Domain 表記を確認"
  }
 ]
