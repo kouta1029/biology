@@ -15,19 +15,22 @@ import cutlist from "../data/brownBearCutlist.json";
 
 /**
  * 第10作『ヒグマは本当に「陸上最強のタンク」か？』本編（新方針 v2.0）
- * - 台本 v0_2（Gate 0/1/2 PASS）、ナレーション 玄野武宏、BGM はオリジナル6部構成
+ * - 台本 v0_3（語り口強化・「｜」の間とツッコミ音）、ナレーション 玄野武宏、BGM はオリジナル6部構成
  * - 実映像は projects/brown_bear/edit/cutlist_final.json のカット（studio/public/media/bb/<ブロック>_<番号>.mp4）
  * - 画面部品は v2.0 標準（OverlayStatusHud / MultiVideoCompare / MatchupCard / RoleVerdictCard / TierBoardScene）
  *   と、実映像の上に重ねるテロップだけ。静止写真のカードは使わない
  */
 
-interface Line { id: string; chapter: string; start_frame: number; end_frame: number; text: string }
+interface Sub { start_frame: number; end_frame: number; text: string }
+interface Line { id: string; chapter: string; start_frame: number; end_frame: number; text: string; subs?: Sub[] }
 interface Cut { clip: string; in_sec: number; dur_sec: number; rate: number; start_sec: number; credit: string; panel?: number; variant?: number; focus?: [number, number] }
 interface Block { id: string; start_sec: number; end_sec: number; component: string; cuts: Cut[] }
 
 const FPS = 30;
 const LINES = timeline.lines as Line[];
 const MUTES = timeline.bgm_mute_windows as { start_frame: number; end_frame: number }[];
+/** 台本の「｜」（ボケとツッコミの区切り）の間。ここにツッコミ音を置く */
+const BEATS = ((timeline as { beats?: { id: string; frame: number }[] }).beats ?? []);
 const BLOCKS = (cutlist.blocks as Block[]).map((b, i, arr) => {
   const from = i === 0 ? 0 : LINES[i].start_frame; // 先頭ブロックは0フレームから
   const to = i + 1 < arr.length ? LINES[i + 1].start_frame : timeline.total_frames;
@@ -72,7 +75,7 @@ const STATS = [
   { key: "HNT", label: "狩猟・火力", value: 82 },
   { key: "PHY", label: "身体・耐久", value: 92 },
   { key: "MOB", label: "機動・適応", value: 86 },
-  { key: "INT", label: "知能・戦略", value: 85 },
+  { key: "IQ", label: "知能・戦略", value: 85 },
 ];
 
 // 効果音（市販ゲームの音は使わない。studio/public/audio/sfx_*.wav はオリジナル）
@@ -93,6 +96,8 @@ const SFX: { from: number; file: string; vol: number }[] = [
   { from: at("B36"), file: "sfx_bass_drop", vol: 0.88 },
   { from: at("B36", 10), file: "sfx_rank_stamp", vol: 0.72 },
   { from: at("B37", 1), file: "sfx_nerf_down", vol: 0.55 },
+  // ツッコミ音（オリジナル。scripts/audio/make_sfx_tsukkomi.py で生成）。間の頭から少し遅らせて鳴らす
+  ...BEATS.map((b) => ({ from: b.frame + 2, file: "sfx_tsukkomi", vol: 0.6 })),
 ];
 
 /* ---------- 小さな部品 ---------- */
@@ -166,6 +171,11 @@ const VideoBlock: React.FC<{ bid: string; children?: (f: number) => React.ReactN
 const Subtitles: React.FC<{ frame: number }> = ({ frame }) => {
   const line = LINES.find((l) => frame >= l.start_frame && frame <= l.end_frame);
   if (!line) return null;
+  if (line.subs?.length) {
+    // 生成スクリプトが「｜」の間を除いて文ごとに出した時刻（SRT と同じ）。間のあいだは直前の文を残す
+    const cur = [...line.subs].reverse().find((s) => frame >= s.start_frame) ?? line.subs[0];
+    return <HighlightedSubtitle text={cur.text} fontSize={42} maxWidth={1720} bottom={56} />;
+  }
   const sents = line.text.split(/(?<=[。？！])/).filter((s) => s.trim());
   const total = sents.reduce((a, s) => a + s.length, 0);
   let t = line.start_frame;
@@ -213,15 +223,15 @@ const SCENES: Record<string, React.FC> = {
       {(f) => (
         <Telop f={f} tag="評価ルール" title="4軸の平均でティアを決める"
           lines={[
-            { t: "狩猟 HNT・身体 PHY・機動 MOB・知能 INT", at: 60 },
+            { t: "狩猟 HNT・身体 PHY・機動 MOB・知能 IQ", at: 60 },
             { t: "平均85以上で S", at: 150, color: "#FACC15" },
             { t: "外からの要因で弱っていれば −1段", at: 230, color: "#FB7185" },
           ]} />
       )}
     </VideoBlock>
   ),
-  B06: () => <StatusBlock bid="B06" highlight="PHY" source="出典：札幌市円山動物園「エゾヒグマ」" after={{ title: "PHY 92：重戦車の体", lines: [{ t: "エゾヒグマのオス 150〜400kg", at: 6 }, { t: "短い距離なら時速 40〜50km", at: 30 }] }} />,
-  B07: () => <StatusBlock bid="B07" highlight="HNT" source="出典：Christiansen & Wroe 2007・Ecology 88:347" after={{ title: "HNT 82：咬合力", lines: [{ t: "犬歯 約1,410 N", at: 6, color: "#FACC15" }, { t: "裂肉歯 約1,895 N", at: 30 }] }} />,
+  B06: () => <StatusBlock bid="B06" highlight="PHY" source="出典：札幌市円山動物園「エゾヒグマ」" after={{ title: "体格 92：重戦車の体", lines: [{ t: "エゾヒグマのオス 150〜400kg", at: 6 }, { t: "短い距離なら時速 40〜50km", at: 30 }] }} />,
+  B07: () => <StatusBlock bid="B07" highlight="HNT" source="出典：Christiansen & Wroe 2007・Ecology 88:347" after={{ title: "火力 82：咬合力", lines: [{ t: "犬歯 約1,410 N", at: 6, color: "#FACC15" }, { t: "裂肉歯 約1,895 N", at: 30 }] }} />,
   B08: () => {
     const f = useCurrentFrame();
     const b = BY_ID.B08;
@@ -233,7 +243,7 @@ const SCENES: Record<string, React.FC> = {
         cells={b.cuts.map((c, j) => ({ label: labels[j], videoSrc: seg("B08", j), credit: shortCredit(c), videoLoopFrames: segFrames(c), videoTransform: cutTransform(c), value: vals[j], valueText: `BFQ ${vals[j]}`, highlight: j === 0, appearFrame: j * 6 }))} />
     );
   },
-  B09: () => <StatusBlock bid="B09" highlight="INT" withScore source="※進化はポイントを自分で振るのではなく、結果として残ったビルド" />,
+  B09: () => <StatusBlock bid="B09" highlight="IQ" withScore source="※進化はポイントを自分で振るのではなく、結果として残ったビルド" />,
   B10: () => (
     <VideoBlock bid="B10">
       {(f) => <Telop f={f} tag="固有スキル" title="スキル枠  [ ？ ]  [ ？ ]  [ ？ ]" />}
@@ -278,7 +288,7 @@ const SCENES: Record<string, React.FC> = {
   B26: () => <Matchup bid="B26" foe="ハイイロオオカミ" foeClip="cx22" foeTag="群れで仕留める" foeWeapon="数で勝る群れ" verdict="ヒグマがいると、オオカミが仕留める頻度が下がる（北欧・イエローストーン）" source="出典：Tallian et al. 2017・Proc. R. Soc. B" adv={["WIN", "LOSE"]} />,
   B27: () => <VideoBlock bid="B27">{(f) => <Telop f={f} title="狩る回数そのものが減った" lines={[{ t: "判定：ヒグマ有利", at: 330, color: "#FACC15" }]} source="出典：Tallian et al. 2017・Proc. R. Soc. B" />}</VideoBlock>,
   B28: () => <Matchup bid="B28" foe="ホッキョクグマ" foeClip="cx12" foeTag="体格はこちらが上" foeWeapon="体重・体格" verdict="カクトヴィクの骨の山：137回の遭遇の約半数でグリズリーが追い出した" source="出典：Miller et al. 2015・J. Mammal." adv={["WIN", "LOSE"]} />,
-  B29: () => <VideoBlock bid="B29">{(f) => <Telop f={f} title="体格で負けても、引くのは相手" lines={[{ t: "これがブルーザーの戦い方", at: 200, color: "#38BDF8" }, { t: "判定：ヒグマやや有利", at: 400, color: "#FACC15" }]} source="出典：Miller et al. 2015" />}</VideoBlock>,
+  B29: () => <VideoBlock bid="B29">{(f) => <Telop f={f} title="体格で負けても、引くのは相手" lines={[{ t: "これが略奪型ブルーザーの戦い方", at: 200, color: "#38BDF8" }, { t: "判定：ヒグマやや有利", at: 400, color: "#FACC15" }]} source="出典：Miller et al. 2015" />}</VideoBlock>,
   B30: () => (
     <VideoBlock bid="B30">
       {(f) => <Telop f={f} pos="center" tag="3戦目" tagColor="#FB7185" title={f >= 120 ? "アムールトラ" : undefined} />}
@@ -305,7 +315,7 @@ const SCENES: Record<string, React.FC> = {
         roles={[
           { id: "tank", name: "タンク", sub: "攻撃を受け止める壁", traits: ["HP（体重）が最大級"] },
           { id: "assassin", name: "アサシン", sub: "隠れて一撃", traits: ["待ち伏せ・奇襲"] },
-          { id: "bruiser", name: "ブルーザー", sub: "殴り込んで奪う", traits: ["耐久＋近接火力＋機動"] },
+          { id: "bruiser", name: "略奪型ブルーザー", sub: "殴り込んで、獲物まで奪う", traits: ["耐久＋近接火力＋横取り"] },
         ]}
         verdictId="bruiser" verdictFrame={150} verdictNote="耐久はタンク級、でも自分から殴り込む" />
     );
@@ -315,8 +325,8 @@ const SCENES: Record<string, React.FC> = {
     const b = BY_ID.B36;
     return (
       <TierBoardScene frame={f} title="ヒグマ 最終判定" evaluationRule="4軸平均 86.3（S≥85）→ 外因ペナルティ：該当なし"
-        entries={[{ id: "bear", name: "ヒグマ", tier: "S", photoSrc: "", tag: "平均86.3・ブルーザー", appearFrame: 300, videoSrc: seg("B36", 0), videoLoopFrames: segFrames(b.cuts[0]) }]}
-        spotlightId="bear" spotlightSummary="タンクではなく、ブルーザーとしてのS"
+        entries={[{ id: "bear", name: "ヒグマ", tier: "S", photoSrc: "", tag: "平均86.3・略奪型ブルーザー", appearFrame: 300, videoSrc: seg("B36", 0), videoLoopFrames: segFrames(b.cuts[0]) }]}
+        spotlightId="bear" spotlightSummary="タンクではなく、略奪型ブルーザーとしてのS"
         backgroundVideoSrc={seg("B36", 1)} backgroundLoopFrames={segFrames(b.cuts[1])} backgroundCredit={shortCredit(b.cuts[1])} />
     );
   },
@@ -346,7 +356,7 @@ const StatusBlock: React.FC<{ bid: string; highlight: string; withScore?: boolea
   );
 };
 
-const BEAR_SIDE = { name: "ヒグマ", roleTag: "ブルーザー", color: "#F59E0B", weapon: "体格・キル泥棒" };
+const BEAR_SIDE = { name: "ヒグマ", roleTag: "略奪型ブルーザー", color: "#F59E0B", weapon: "体格・キル泥棒" };
 
 const MATCHUP_CARD_FRAMES = 150;
 const STATIC_FOE = ["cx12", "cx13"];
