@@ -1,14 +1,16 @@
-﻿Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'out/brown-bear-final-master-ln.mp4':
+﻿# args: ffmpeg -hide_banner -nostats -i out/brown-bear-final-master-ln.mp4 -map 0:a -af silencedetect=noise=-50dB:d=2.5 -f null -
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'out/brown-bear-final-master-ln.mp4':
   Metadata:
     major_brand     : isom
     minor_version   : 512
     compatible_brands: isomiso2avc1mp41
     encoder         : Lavf63.1.102
     comment         : Made with Remotion 4.0.548
-  Duration: 00:10:08.00, start: 0.000000, bitrate: 6918 kb/s
-  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuvj420p(pc, bt470bg/unknown/unknown, progressive), 1920x1080 [SAR 1:1 DAR 16:9], 6716 kb/s, 30 fps, 30 tbr, 90k tbn (default)
+  Duration: 00:10:08.00, start: 0.000000, bitrate: 7420 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt470bg/unknown/unknown, progressive), 1920x1080 [SAR 1:1 DAR 16:9], 7219 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
     Metadata:
       handler_name    : VideoHandler
+      encoder         : Lavc63.1.102 libx264
     Side data:
       ICC Profile: (456 bytes)
   Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 193 kb/s (default)
@@ -28,5 +30,5 @@ Output #0, null, to 'pipe:':
     Metadata:
       encoder         : Lavc63.1.102 pcm_s16le
       handler_name    : SoundHandler
-[out#0/null @ 00000113a4a74800] video:0KiB audio:113988KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
-size=N/A time=00:10:08.00 bitrate=N/A speed=1.05e+03x elapsed=0:00:00.58    
+[out#0/null @ 000001ae42b15b00] video:0KiB audio:113988KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+size=N/A time=00:10:08.00 bitrate=N/A speed=1.03e+03x elapsed=0:00:00.59    
