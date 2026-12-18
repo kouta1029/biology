@@ -24,6 +24,8 @@ PROSODY_PROFILES: Dict[str, Dict[str, float]] = {
     "TENSION": {"speedScale": 0.91, "pitchScale": -0.025, "intonationScale": 1.24, "pre_gap": 0.74},
     "REVEAL":  {"speedScale": 1.00, "pitchScale":  0.030, "intonationScale": 1.42, "pre_gap": 0.80},
     "FINALE":  {"speedScale": 0.93, "pitchScale": -0.010, "intonationScale": 1.18, "pre_gap": 0.56},
+    # ボケ・ツッコミの区切り「｜」の後ろの一言（少し速く・低く、抑揚を抑えたツッコミ口調）
+    "TSUKKOMI": {"speedScale": 1.06, "pitchScale": -0.020, "intonationScale": 1.00, "pre_gap": 0.35},
 }
 
 TURNING_POINT_PREFIXES = ("しかし", "ところが", "実は", "ところがどっこい", "では、なぜ", "なぜ")
@@ -214,7 +216,7 @@ def generate_rpg_chiptune_bgm(out_mp3: Path, total_sec: float) -> None:
     """
     Generate a lively, copyright-free 0-yen RPG / Chiptune-inspired rhythmic procedural BGM
     using pure Python WAV synthesis + FFmpeg lowpass/MP3 mastering.
-    Gives unmistakable TierZoo-style game energy without clashing with VOICEVOX narration!
+    Gives an energetic original RPG / game-menu feel without clashing with VOICEVOX narration.
     """
     import math
     import struct
