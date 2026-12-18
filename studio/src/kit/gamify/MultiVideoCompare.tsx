@@ -8,6 +8,8 @@ export interface CompareCell {
   videoSrc: string;
   credit: string;
   videoLoopFrames?: number;
+  /** 映像の見せ方（左右反転など）。同じ素材の再使用で同じ画に見えないようにする */
+  videoTransform?: string;
   /** 比べる数値（例: BFQ 99.3）。value があるとセルの下に横棒を出す */
   value?: number;
   valueText?: string; // 例: "BFQ 99.3"
@@ -77,7 +79,7 @@ export const MultiVideoCompare: React.FC<MultiVideoCompareProps> = ({ frame, tit
                 <OffthreadVideo
                   src={staticFile(c.videoSrc)}
                   muted
-                  style={{ width: "100%", height: "100%", objectFit: "cover", filter: c.colorGrade ?? "contrast(1.08) saturate(1.08)" }}
+                  style={{ width: "100%", height: "100%", objectFit: "cover", filter: c.colorGrade ?? "contrast(1.08) saturate(1.08)", transform: c.videoTransform }}
                 />
               </Loop>
               <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(2,6,14,0) 45%, rgba(2,6,14,0.85) 100%)" }} />
