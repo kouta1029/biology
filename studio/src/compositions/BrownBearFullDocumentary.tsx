@@ -23,7 +23,7 @@ import cutlist from "../data/brownBearCutlist.json";
 
 interface Sub { start_frame: number; end_frame: number; text: string }
 interface Line { id: string; chapter: string; start_frame: number; end_frame: number; text: string; subs?: Sub[] }
-interface Cut { clip: string; in_sec: number; dur_sec: number; rate: number; start_sec: number; credit: string; panel?: number; variant?: number; focus?: [number, number] }
+interface Cut { clip: string; in_sec: number; dur_sec: number; rate: number; start_sec: number; credit: string; panel?: number; variant?: number; focus?: [number, number]; card_pos?: string }
 interface Block { id: string; start_sec: number; end_sec: number; component: string; cuts: Cut[] }
 
 const FPS = 30;
@@ -189,7 +189,7 @@ const Subtitles: React.FC<{ frame: number }> = ({ frame }) => {
 
 const sideFromCut = (bid: string, j: number, base: Omit<MatchupSide, "photoSrc" | "videoSrc" | "videoLoopFrames">): MatchupSide => {
   const c = BY_ID[bid].cuts[j];
-  return { ...base, photoSrc: "", videoSrc: seg(bid, j), videoLoopFrames: segFrames(c), videoTransform: cutTransform(c) };
+  return { ...base, photoSrc: "", videoSrc: seg(bid, j), videoLoopFrames: segFrames(c), videoTransform: cutTransform(c), videoPosition: c.card_pos };
 };
 
 const firstOf = (bid: string, clipPrefix: string) => BY_ID[bid].cuts.findIndex((c) => c.clip.startsWith(clipPrefix));

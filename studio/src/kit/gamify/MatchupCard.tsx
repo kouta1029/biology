@@ -12,6 +12,8 @@ export interface MatchupSide {
   videoLoopFrames?: number;
   /** 映像の見せ方（左右反転など） */
   videoTransform?: string;
+  /** 横長の枠に映す範囲（object-position）。動物が画面の端にいる素材で使う */
+  videoPosition?: string;
   photoFit?: "cover" | "contain";
   color: string;
   weapon: string; // 例: "直径27cm眼（120m先検知）"
@@ -72,8 +74,10 @@ export const MatchupCard: React.FC<MatchupCardProps> = ({
                   width: "100%",
                   height: "100%",
                   objectFit: "cover",
+                  objectPosition: s.videoPosition,
                   filter: "contrast(1.12) saturate(1.12)",
-                  transform: s.videoTransform,
+                  // 枠の中もゆっくり寄せる（画面の大半が動かないUIなので、動きの小さい素材だと静止に見える）
+                  transform: `${s.videoTransform ?? ""} scale(${z})`.trim(),
                 }}
               />
             </Loop>
