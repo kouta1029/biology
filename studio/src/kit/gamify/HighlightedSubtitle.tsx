@@ -73,6 +73,8 @@ export const HighlightedSubtitle: React.FC<HighlightedSubtitleProps> = ({
         left: "50%",
         bottom,
         transform: "translateX(-50%)",
+        // left:50% の絶対配置は、幅を指定しないと画面の半分（960px）で折り返してしまう
+        width: "max-content",
         maxWidth,
         background: "rgba(2, 6, 16, 0.9)",
         border: "1.5px solid rgba(148, 163, 184, 0.34)",
@@ -84,6 +86,7 @@ export const HighlightedSubtitle: React.FC<HighlightedSubtitleProps> = ({
         color: "#FFFFFF",
         lineHeight: 1.4,
         textAlign: "center",
+        whiteSpace: "pre-line", // 呼び出し側が入れた改行（文節での折り返し）を活かす
         boxShadow: "0 10px 28px rgba(0,0,0,0.88)",
         zIndex: 50,
         pointerEvents: "none",

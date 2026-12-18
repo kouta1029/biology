@@ -20,7 +20,8 @@
    "snow_den"
   ],
   "usable_sec_est": 45,
-  "artist": "NPS / Neal Herbert"
+  "artist": "NPS / Neal Herbert",
+  "license_checked": "2026-12-18 NPS メディアページで「Copyright Info: Public domain」とクレジット NPS/Neal Herbert（職員撮影）を確認。ページ下部の一般的な注意書き（NPS の素材を一律に公共ドメインとみなさない）も確認したうえで、個別表記に従う"
  },
  {
   "id": "nps02",
@@ -43,7 +44,8 @@
    "establishing"
   ],
   "usable_sec_est": 15,
-  "artist": "NPS / Neal Herbert"
+  "artist": "NPS / Neal Herbert",
+  "license_checked": "2026-12-18 NPS メディアページで「Copyright Info: Public domain」とクレジット NPS/Neal Herbert（職員撮影）を確認。ページ下部の一般的な注意書き（NPS の素材を一律に公共ドメインとみなさない）も確認したうえで、個別表記に従う"
  },
  {
   "id": "nps03",
@@ -418,7 +420,8 @@
    "wolf"
   ],
   "usable_sec_est": 15,
-  "artist": "NPS / Neal Herbert"
+  "artist": "NPS / Neal Herbert",
+  "license_checked": "2026-12-18 NPS メディアページで「Copyright Info: Public domain」とクレジット NPS/Neal Herbert（職員撮影）を確認。ページ下部の一般的な注意書き（NPS の素材を一律に公共ドメインとみなさない）も確認したうえで、個別表記に従う"
  },
  {
   "id": "nps20",
@@ -441,7 +444,8 @@
    "wolf"
   ],
   "usable_sec_est": 15,
-  "artist": "NPS / Neal Herbert"
+  "artist": "NPS / Neal Herbert",
+  "license_checked": "2026-12-18 NPS メディアページで「Copyright Info: Public domain」とクレジット NPS/Neal Herbert（職員撮影）を確認。ページ下部の一般的な注意書き（NPS の素材を一律に公共ドメインとみなさない）も確認したうえで、個別表記に従う"
  },
  {
   "id": "nps21",
@@ -875,7 +879,8 @@
     15,
     19
    ]
-  ]
+  ],
+  "license_checked": "2026-12-18 Commons ファイルページで作者「Kiliii Yuyan」とライセンス CC BY 3.0 を確認"
  },
  {
   "id": "cx13",
@@ -891,11 +896,13 @@
   "commercial_ok": true,
   "qc_grade": "B",
   "label_ja": "アムールトラの放獣",
-  "qc_note_ja": "0-5s 檻の中, 21-22s 飛び出す",
+  "qc_note_ja": "0-5s 檻の中, 21-22s 飛び出す。トレーラーのナンバープレート（プロキシ 1280x720 で x295-580・y460-555）をプロキシ作成時にぼかす",
   "behaviors": [
    "tiger"
   ],
-  "usable_sec_est": 7
+  "usable_sec_est": 7,
+  "proxy_vf": "scale=1280:720:force_original_aspect_ratio=decrease,pad=1280:720:(ow-iw)/2:(oh-ih)/2,fps=30,format=yuv420p,split[a][b];[b]crop=285:95:295:460,boxblur=14:3[bl];[a][bl]overlay=295:460",
+  "license_checked": "2026-12-18 Commons ファイルページで作者「WWF Tigers」とライセンス CC BY 3.0 を確認"
  },
  {
   "id": "cx14",
@@ -947,7 +954,7 @@
   "source": "Wikimedia Commons（kota がダウンロード提供）",
   "source_url": "https://commons.wikimedia.org/wiki/File:Die_Lebensräume_der_Löwen.webm",
   "license": "CC BY 4.0",
-  "artist": "ZDF/Tango Film, Pelorus Jack Films",
+  "artist": "ZDF/Tango Film, Pelorus Jack Filmprods LLC ほか",
   "commercial_ok": true,
   "qc_grade": "A",
   "label_ja": "野生ライオン",
@@ -955,7 +962,8 @@
   "behaviors": [
    "lion"
   ],
-  "usable_sec_est": 20
+  "usable_sec_est": 20,
+  "license_checked": "2026-12-18 Commons ファイルページで作者「ZDF/Tango Film, Pelorus Jack Filmprods LLC/Eva-Maria Gfirtner ほか」とライセンス CC BY 4.0 を確認"
  },
  {
   "id": "cx17",
@@ -1015,7 +1023,8 @@
   "behaviors": [
    "elephant"
   ],
-  "usable_sec_est": 15
+  "usable_sec_est": 15,
+  "license_checked": "2026-12-18 Commons ファイルページで作者「Lennart Hessel」とライセンス CC BY 3.0 を確認"
  },
  {
   "id": "cx20",
@@ -1114,8 +1123,8 @@
   "commercial_ok": true,
   "qc_grade": "C",
   "label_ja": "子連れのグリズリーがオオカミに威嚇突進（グレイシャー国立公園、センサーカメラ）",
-  "qc_note_ja": "使用区間 43.5-53.5（子連れがエルクの死骸のそば）, 60.5-296（翌朝：子連れとオオカミの対峙・威嚇突進）。文字画面（フェード含む）と、死骸の赤い肉が見える 27-38（オオカミが食べる場面）は除外。原本は 1280x720 の中に 4:3（960x720）を左右黒帯で収め、下に USGS ロゴ帯。4:3 部分の中央から 16:9 を切り出してプロキシ化（ロゴ帯は入らない）",
-  "proxy_vf": "crop=960:540:160:84,scale=1280:720,setsar=1,fps=30,format=yuv420p",
+  "qc_note_ja": "使用区間 43.5-53.5（子連れがエルクの死骸のそば）, 60.5-296（翌朝：子連れとオオカミの対峙・威嚇突進）。文字画面（フェード含む）と、死骸の赤い肉が見える 27-38（オオカミが食べる場面）は除外。原本は 1280x720 の中に 4:3（960x720）を左右黒帯で収め、下に USGS ロゴ帯。4:3 部分から 16:9 を切り出してプロキシ化。下のロゴ帯の上端と左右の縁の暗い帯が入らないよう、上寄り・左右4px内側で切る",
+  "proxy_vf": "crop=948:534:166:68,scale=1280:720,setsar=1,fps=30,format=yuv420p",
   "behaviors": [
    "social",
    "threat",
@@ -1137,8 +1146,8 @@
   "commercial_ok": true,
   "qc_grade": "C",
   "label_ja": "親子のグリズリーが調査用の毛わなの囲いで地面を掘る（センサーカメラ）",
-  "qc_note_ja": "1-168 親子が地面を掘る・歩く。末尾の文字画面は除外。原本は 1280x720 の中に 4:3（960x720）を左右黒帯で収め、下に USGS ロゴ帯。4:3 部分の中央から 16:9 を切り出してプロキシ化（ロゴ帯は入らない）",
-  "proxy_vf": "crop=960:540:160:84,scale=1280:720,setsar=1,fps=30,format=yuv420p",
+  "qc_note_ja": "1-168 親子が地面を掘る・歩く。末尾の文字画面は除外。原本は 1280x720 の中に 4:3（960x720）を左右黒帯で収め、下に USGS ロゴ帯。4:3 部分から 16:9 を切り出してプロキシ化。下のロゴ帯の上端と左右の縁の暗い帯が入らないよう、上寄り・左右4px内側で切る",
+  "proxy_vf": "crop=948:534:166:68,scale=1280:720,setsar=1,fps=30,format=yuv420p",
   "behaviors": [
    "forage",
    "social"
@@ -1159,8 +1168,8 @@
   "commercial_ok": true,
   "qc_grade": "C",
   "label_ja": "木で背中をこすり、倒木を掘るグリズリー（センサーカメラ）",
-  "qc_note_ja": "1-136 前半は木に背中をこする、後半は倒木を掘る。末尾の文字画面は除外。原本は 1280x720 の中に 4:3（960x720）を左右黒帯で収め、下に USGS ロゴ帯。4:3 部分の中央から 16:9 を切り出してプロキシ化（ロゴ帯は入らない）",
-  "proxy_vf": "crop=960:540:160:84,scale=1280:720,setsar=1,fps=30,format=yuv420p",
+  "qc_note_ja": "1-136 前半は木に背中をこする、後半は倒木を掘る。末尾の文字画面は除外。原本は 1280x720 の中に 4:3（960x720）を左右黒帯で収め、下に USGS ロゴ帯。4:3 部分から 16:9 を切り出してプロキシ化。下のロゴ帯の上端と左右の縁の暗い帯が入らないよう、上寄り・左右4px内側で切る",
+  "proxy_vf": "crop=948:534:166:68,scale=1280:720,setsar=1,fps=30,format=yuv420p",
   "behaviors": [
    "mark",
    "forage"
@@ -1181,8 +1190,8 @@
   "commercial_ok": true,
   "qc_grade": "C",
   "label_ja": "太ったグリズリーが倒木を掘る（センサーカメラ）",
-  "qc_note_ja": "1-85 倒木を掘る。末尾の文字画面は除外。原本は 1280x720 の中に 4:3（960x720）を左右黒帯で収め、下に USGS ロゴ帯。4:3 部分の中央から 16:9 を切り出してプロキシ化（ロゴ帯は入らない）",
-  "proxy_vf": "crop=960:540:160:84,scale=1280:720,setsar=1,fps=30,format=yuv420p",
+  "qc_note_ja": "1-85 倒木を掘る。末尾の文字画面は除外。原本は 1280x720 の中に 4:3（960x720）を左右黒帯で収め、下に USGS ロゴ帯。4:3 部分から 16:9 を切り出してプロキシ化。下のロゴ帯の上端と左右の縁の暗い帯が入らないよう、上寄り・左右4px内側で切る",
+  "proxy_vf": "crop=948:534:166:68,scale=1280:720,setsar=1,fps=30,format=yuv420p",
   "behaviors": [
    "forage"
   ],
@@ -1202,8 +1211,8 @@
   "commercial_ok": true,
   "qc_grade": "C",
   "label_ja": "立ち上がって木に背中をこするグリズリー（センサーカメラ）",
-  "qc_note_ja": "1-49 立ち上がって木にこする。末尾の文字画面は除外。原本は 1280x720 の中に 4:3（960x720）を左右黒帯で収め、下に USGS ロゴ帯。4:3 部分の中央から 16:9 を切り出してプロキシ化（ロゴ帯は入らない）",
-  "proxy_vf": "crop=960:540:160:84,scale=1280:720,setsar=1,fps=30,format=yuv420p",
+  "qc_note_ja": "1-49 立ち上がって木にこする。末尾の文字画面は除外。原本は 1280x720 の中に 4:3（960x720）を左右黒帯で収め、下に USGS ロゴ帯。4:3 部分から 16:9 を切り出してプロキシ化。下のロゴ帯の上端と左右の縁の暗い帯が入らないよう、上寄り・左右4px内側で切る",
+  "proxy_vf": "crop=948:534:166:68,scale=1280:720,setsar=1,fps=30,format=yuv420p",
   "behaviors": [
    "mark"
   ],
@@ -1223,8 +1232,8 @@
   "commercial_ok": true,
   "qc_grade": "C",
   "label_ja": "立ち上がって木に体をこすりつけるグリズリー（センサーカメラ）",
-  "qc_note_ja": "0.5-26.5 全編。原本は 1280x720 の中に 4:3（960x720）を左右黒帯で収め、下に USGS ロゴ帯。4:3 部分の中央から 16:9 を切り出してプロキシ化（ロゴ帯は入らない）",
-  "proxy_vf": "crop=960:540:160:84,scale=1280:720,setsar=1,fps=30,format=yuv420p",
+  "qc_note_ja": "0.5-26.5 全編。原本は 1280x720 の中に 4:3（960x720）を左右黒帯で収め、下に USGS ロゴ帯。4:3 部分から 16:9 を切り出してプロキシ化。下のロゴ帯の上端と左右の縁の暗い帯が入らないよう、上寄り・左右4px内側で切る",
+  "proxy_vf": "crop=948:534:166:68,scale=1280:720,setsar=1,fps=30,format=yuv420p",
   "behaviors": [
    "mark"
   ],
@@ -1244,8 +1253,8 @@
   "commercial_ok": true,
   "qc_grade": "C",
   "label_ja": "調査用の有刺鉄線の下をくぐるグリズリー（センサーカメラ・森の中で小さめ）",
-  "qc_note_ja": "0.5-29.5 全編。原本は 1280x720 の中に 4:3（960x720）を左右黒帯で収め、下に USGS ロゴ帯。4:3 部分の中央から 16:9 を切り出してプロキシ化（ロゴ帯は入らない）",
-  "proxy_vf": "crop=960:540:160:84,scale=1280:720,setsar=1,fps=30,format=yuv420p",
+  "qc_note_ja": "0.5-29.5 全編。原本は 1280x720 の中に 4:3（960x720）を左右黒帯で収め、下に USGS ロゴ帯。4:3 部分から 16:9 を切り出してプロキシ化。下のロゴ帯の上端と左右の縁の暗い帯が入らないよう、上寄り・左右4px内側で切る",
+  "proxy_vf": "crop=948:534:166:68,scale=1280:720,setsar=1,fps=30,format=yuv420p",
   "behaviors": [
    "walk"
   ],
