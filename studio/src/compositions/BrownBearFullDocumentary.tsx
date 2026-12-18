@@ -22,7 +22,7 @@ import cutlist from "../data/brownBearCutlist.json";
  */
 
 interface Line { id: string; chapter: string; start_frame: number; end_frame: number; text: string }
-interface Cut { clip: string; in_sec: number; dur_sec: number; rate: number; start_sec: number; credit: string; panel?: number }
+interface Cut { clip: string; in_sec: number; dur_sec: number; rate: number; start_sec: number; credit: string; panel?: number; flip?: boolean }
 interface Block { id: string; start_sec: number; end_sec: number; component: string; cuts: Cut[] }
 
 const FPS = 30;
@@ -35,7 +35,8 @@ const BLOCKS = (cutlist.blocks as Block[]).map((b, i, arr) => {
 });
 const BY_ID = Object.fromEntries(BLOCKS.map((b) => [b.id, b]));
 const seg = (bid: string, j: number) => `media/bb/${bid}_${String(j).padStart(2, "0")}.mp4`;
-const segFrames = (c: Cut) => Math.max(30, Math.round(c.dur_sec * c.rate * FPS));
+// dur_sec はタイムライン上の長さ（スローでも素材側は dur_sec×rate 秒）。ループはタイムラインの長さで回す
+const segFrames = (c: Cut) => Math.max(30, Math.round(c.dur_sec * FPS));
 const shortCredit = (c: Cut) => c.credit;
 /** 遠景の素材は拡大して被写体を見せる（台帳の「拡大トリミング前提」） */
 const ZOOM: Record<string, { s: number; ty: number }> = { cx05: { s: 2.2, ty: -19 }, nps02: { s: 1.5, ty: -8 } };
@@ -87,14 +88,14 @@ const CutReel: React.FC<{ block: (typeof BLOCKS)[number]; exclude?: string }> = 
   return (
     <AbsoluteFill style={{ backgroundColor: "#000" }}>
       {cuts.map((c, j) => {
-        const from = j === 0 ? 0 : starts[j];
+        const from = j === 0 && !exclude ? 0 : starts[j];
         const until = j + 1 < cuts.length ? starts[j + 1] : block.dur;
         return (
           <Sequence key={j} from={from} durationInFrames={Math.max(1, until - from)} layout="none">
             <AbsoluteFill>
-              <Loop durationInFrames={segFrames(c)} layout="none">
+              <Loop durationInFrames={Math.max(segFrames(c), Math.min(until - from, segFrames(c) + 10))} layout="none">
                 <OffthreadVideo src={staticFile(seg(block.id, block.cuts.indexOf(c)))} muted playbackRate={c.rate}
-                  style={{ width: "100%", height: "100%", objectFit: "cover", transform: ZOOM[c.clip] ? `scale(${ZOOM[c.clip].s}) translate(0, ${ZOOM[c.clip].ty}%)` : undefined }} />
+                  style={{ width: "100%", height: "100%", objectFit: "cover", transform: [c.flip ? "scaleX(-1)" : "", ZOOM[c.clip] ? `scale(${ZOOM[c.clip].s}) translate(0, ${ZOOM[c.clip].ty}%)` : ""].join(" ").trim() || undefined }} />
               </Loop>
               <div style={{ position: "absolute", right: 28, bottom: 18, fontSize: 20, color: "rgba(255,255,255,0.72)", textShadow: "0 1px 3px #000" }}>
                 {shortCredit(c)}
@@ -315,14 +316,14 @@ const StatusBlock: React.FC<{ bid: string; highlight: string; withScore?: boolea
   return (
     <AbsoluteFill>
       <CutReel block={b} />
-      <AbsoluteFill style={{ opacity: f < firstLen + 60 ? 1 : 0.0 }}>
+      <AbsoluteFill style={{ opacity: f < firstLen ? 1 : 0.0 }}>
         <OverlayStatusHud frame={f} videoSrc={seg(bid, 0)} videoLoopFrames={segFrames(c0)} credit={shortCredit(c0)}
           speciesName="ヒグマ" scientificName="Ursus arctos" buildTag="雑食ビルド"
           stats={STATS.map((s) => ({ ...s, highlight: s.key === highlight }))}
           scoreLine={withScore ? { score: 86.3, rawTier: "S", finalTier: "S", appearFrame: 200 } : undefined}
           hideFinalTier={withScore} source={source} />
       </AbsoluteFill>
-      {after && f >= firstLen + 60 && <Telop f={f - firstLen - 60} title={after.title} lines={after.lines} source={source} />}
+      {after && f >= firstLen && <Telop f={f - firstLen} title={after.title} lines={after.lines} source={source} />}
     </AbsoluteFill>
   );
 };
