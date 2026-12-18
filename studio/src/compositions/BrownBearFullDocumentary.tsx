@@ -22,7 +22,7 @@ import cutlist from "../data/brownBearCutlist.json";
  */
 
 interface Line { id: string; chapter: string; start_frame: number; end_frame: number; text: string }
-interface Cut { clip: string; in_sec: number; dur_sec: number; rate: number; start_sec: number; credit: string; panel?: number; variant?: number }
+interface Cut { clip: string; in_sec: number; dur_sec: number; rate: number; start_sec: number; credit: string; panel?: number; variant?: number; focus?: [number, number] }
 interface Block { id: string; start_sec: number; end_sec: number; component: string; cuts: Cut[] }
 
 const FPS = 30;
@@ -50,7 +50,12 @@ const cutTransform = (c: Cut) => {
   const flip = [false, true, true, false, true, false][v % 6];
   const tx = [0, 0, -10, -10, -14, 14][v % 6];
   const zs = z ? (v % 6 >= 4 ? z.s * 1.35 : z.s) : 1;
-  const parts = z ? [flip ? "scaleX(-1)" : "", `scale(${zs}) translate(${tx}%, ${z.ty}%)`] : [VARIANTS[v % VARIANTS.length]];
+  // 強い寄り（4・5）は、カット表が選んだ「動きのある所」（素材の座標 0〜1）を中心に見せる
+  const f = c.focus;
+  const focusT = f ? `scale(1.9) translate(${((0.5 - f[0]) * 100).toFixed(1)}%, ${((0.5 - f[1]) * 100).toFixed(1)}%)` : "";
+  // 遠景素材の強い寄りは、拡大範囲の中の focus（0〜1）を中心にする
+  const zT = z && f ? `scale(${zs}) translate(${(-(f[0] - 0.5) / z.s * 100).toFixed(1)}%, ${(z.ty - ((f[1] - 0.5) / z.s) * 100).toFixed(1)}%)` : z ? `scale(${zs}) translate(${tx}%, ${z.ty}%)` : "";
+  const parts = z ? [flip ? "scaleX(-1)" : "", zT] : f ? [flip ? "scaleX(-1)" : "", focusT] : [VARIANTS[v % VARIANTS.length]];
   return parts.join(" ").trim() || undefined;
 };
 
