@@ -156,6 +156,33 @@ const Telop: React.FC<{ f: number; title?: string; lines?: { t: string; at?: num
   </AbsoluteFill>
 );
 
+/** 実映像を使わない短い図の画面（14秒以内）。背景の斜線を流し続けて、静止画面にしない */
+const GraphicCard: React.FC<{ tag?: string; tagColor?: string; title: string; cards: { label: string; sub?: string; color: string; at: number }[]; footer?: { t: string; at: number } }> = ({ tag, tagColor = "#FB7185", title, cards, footer }) => {
+  const f = useCurrentFrame();
+  return (
+    <AbsoluteFill style={{ backgroundColor: "#060B16", overflow: "hidden" }}>
+      <AbsoluteFill style={{ backgroundImage: "repeating-linear-gradient(135deg, rgba(255,255,255,0.07) 0px, rgba(255,255,255,0.07) 18px, rgba(255,255,255,0) 18px, rgba(255,255,255,0) 54px)", backgroundPosition: `${(f * 3) % 76}px 0px` }} />
+      <AbsoluteFill style={{ background: `radial-gradient(circle at ${50 + 18 * Math.sin(f / 40)}% ${45 + 10 * Math.cos(f / 55)}%, rgba(56,189,248,0.22) 0%, rgba(6,11,22,0) 55%)` }} />
+      <div style={{ position: "absolute", top: 110, left: 0, right: 0, textAlign: "center" }}>
+        {tag && <div style={{ display: "inline-block", opacity: fadeIn(f), padding: "6px 18px", borderRadius: 10, backgroundColor: tagColor, color: "#111", fontWeight: 900, fontSize: 30, letterSpacing: 2, marginBottom: 16 }}>{tag}</div>}
+        <div style={{ opacity: fadeIn(f, 4), fontSize: 64, fontWeight: 900, color: "#fff", textShadow: "0 3px 12px rgba(0,0,0,0.9)" }}>{title}</div>
+      </div>
+      <div style={{ position: "absolute", top: 380, left: 0, right: 0, display: "flex", justifyContent: "center", gap: 56 }}>
+        {cards.map((c, i) => {
+          const o = fadeIn(f, c.at, 12);
+          return (
+            <div key={i} style={{ opacity: o, transform: `translateY(${(1 - o) * 40}px) scale(${1 + 0.02 * Math.sin((f + i * 20) / 12)})`, width: 440, height: 300, borderRadius: 24, border: `4px solid ${c.color}`, backgroundColor: "rgba(10,18,34,0.85)", boxShadow: `0 0 ${24 + 10 * Math.sin(f / 9 + i)}px ${c.color}`, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center" }}>
+              <div style={{ fontSize: 76, fontWeight: 900, color: c.color }}>{c.label}</div>
+              {c.sub && <div style={{ marginTop: 12, fontSize: 34, fontWeight: 800, color: "#E5ECF4" }}>{c.sub}</div>}
+            </div>
+          );
+        })}
+      </div>
+      {footer && <div style={{ position: "absolute", top: 740, left: 0, right: 0, textAlign: "center", opacity: fadeIn(f, footer.at), fontSize: 44, fontWeight: 900, color: "#FACC15", textShadow: "0 2px 8px #000" }}>{footer.t}</div>}
+    </AbsoluteFill>
+  );
+};
+
 /** 実映像＋テロップの標準ブロック */
 const VideoBlock: React.FC<{ bid: string; children?: (f: number) => React.ReactNode }> = ({ bid, children }) => {
   const f = useCurrentFrame();
@@ -221,16 +248,7 @@ const SCENES: Record<string, React.FC> = {
       {(f) => <Telop f={f} lines={[{ t: "体重あたりの咬合力：トラに負ける", at: 40, color: "#FB7185" }, { t: "食べ物の大半：植物", at: 170, color: "#4ADE80" }]} />}
     </VideoBlock>
   ),
-  B03: () => (
-    <VideoBlock bid="B03">
-      {(f) => (
-        <AbsoluteFill>
-          <AbsoluteFill style={{ backgroundColor: "rgba(0,0,0,0.45)" }} />
-          <Telop f={f} pos="center" title="最終ランク ？　／　ためらう天敵 ？" />
-        </AbsoluteFill>
-      )}
-    </VideoBlock>
-  ),
+  B03: () => <GraphicCard tag="最後に明かす" tagColor="#FACC15" title="北半球の頂点にいられる理由は？" cards={[{ label: "？", sub: "最終ランク", color: "#FACC15", at: 40 }, { label: "？", sub: "警戒する天敵", color: "#FB7185", at: 130 }]} />,
   B04: () => (
     <VideoBlock bid="B04">
       {(f) => <Telop f={f} pos="center" tag="10 ヒグマ" title={"ヒグマは本当に\n「陸上最強のタンク」か？"} />}
@@ -288,7 +306,7 @@ const SCENES: Record<string, React.FC> = {
   B17: () => <VideoBlock bid="B17">{(f) => <Telop f={f} title="筋力の落ち方も小さい" lines={[{ t: "アメリカクロクマ：約3割（110日）", at: 40 }, { t: "人の寝たきり：約半分（90日）", at: 140, color: "#FB7185" }, { t: "ヒグマの筋肉：冬眠中は省エネモード", at: 330, color: "#38BDF8" }]} source="出典：Harlow et al. 2001（アメリカクロクマ）／De Napoli et al. 2025（ヒグマ）" />}</VideoBlock>,
   B18: () => <VideoBlock bid="B18">{(f) => <Telop f={f} title="冬眠穴の中で出産" lines={[{ t: "子は1〜3頭・約400g", at: 90, color: "#FACC15" }, { t: "母親の体重の数百分の一", at: 220 }]} />}</VideoBlock>,
   B19: () => <VideoBlock bid="B19">{(f) => <Telop f={f} title="燃費・効率・持久力" lines={[{ t: "SKILL 1 雑食最適化", at: 30, color: "#4ADE80" }, { t: "SKILL 2 キル泥棒", at: 60, color: "#4ADE80" }, { t: "SKILL 3 冬眠", at: 90, color: "#4ADE80" }]} />}</VideoBlock>,
-  B20: () => <VideoBlock bid="B20">{(f) => <Telop f={f} tag="BOTTLENECK" tagColor="#FB7185" title="弱点 3つ" />}</VideoBlock>,
+  B20: () => <GraphicCard tag="BOTTLENECK" title="強いビルドにも穴がある：弱点 3つ" cards={[{ label: "1", sub: "食いだめ", color: "#FB7185", at: 30 }, { label: "2", sub: "繁殖の遅さ", color: "#FB7185", at: 55 }, { label: "3", sub: "維持コスト", color: "#FB7185", at: 80 }]} />,
   B21: () => <VideoBlock bid="B21">{(f) => <Telop f={f} tag="弱点1" tagColor="#FB7185" title="食いだめのノルマ" lines={[{ t: "▼ NERF　冬眠中に秋の体重の32%を失う", at: 170, color: "#FB7185" }, { t: "（アラスカ・ケナイ半島のメス）", at: 200 }]} source="出典：Hilderbrand et al. 2000・J. Wildl. Manage." />}</VideoBlock>,
   B22: () => <VideoBlock bid="B22">{(f) => <Telop f={f} title="不作の年は人里へ" lines={[{ t: "北海道 2025年度：5件・6人（亡くなった人 2人）", at: 200 }, { t: "全国のクマ類：216件・238人（亡くなった人 13人）", at: 420 }, { t: "山に入る前に、環境省と北海道の注意情報を確認", at: 640, color: "#FACC15" }]} source="出典：北海道庁／環境省 クマ類による人身被害（速報値）" />}</VideoBlock>,
   B23: () => <VideoBlock bid="B23">{(f) => <Telop f={f} tag="弱点2" tagColor="#FB7185" title="繁殖の遅さと子殺しのリスク" lines={[{ t: "子の死亡の約8割が交尾期", at: 120 }, { t: "子の生存率：交尾期 0.63 ／ 前後 0.95", at: 330, color: "#FACC15" }]} source="出典：Gosselin et al. 2016・J. Anim. Ecol.（スウェーデン）" />}</VideoBlock>,
@@ -358,7 +376,7 @@ const SCENES: Record<string, React.FC> = {
     );
   },
   B37: () => <VideoBlock bid="B37">{(f) => <Telop f={f} tag="PATCH 要望" tagColor="#FB7185" title="▼ NERF：冬眠中の体重減少" lines={[{ t: "……できたら手がつけられない", at: 160, color: "#FACC15" }]} />}</VideoBlock>,
-  B38: () => <VideoBlock bid="B38">{(f) => <Telop f={f} title="正面勝負と森の奇襲、どっちが有利？" lines={[{ t: "コメントで教えてください", at: 150, color: "#FACC15" }]} />}</VideoBlock>,
+  B38: () => <GraphicCard tag="QUESTION" tagColor="#38BDF8" title="ヒグマ vs アムールトラ、どっちが有利？" cards={[{ label: "正面勝負", sub: "獲物の奪い合い", color: "#38BDF8", at: 60 }, { label: "森の奇襲", sub: "待ち伏せ・体格差", color: "#FB7185", at: 110 }]} footer={{ t: "コメントで教えてください", at: 170 }} />,
 };
 
 /** 4軸ステータスを実映像に重ねる（最初のカットの実映像） */
