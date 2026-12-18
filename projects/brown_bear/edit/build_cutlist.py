@@ -89,7 +89,7 @@ CREDIT = {
     "cx01": "映像：USFWS/NCTC（パブリックドメイン）", "cx02": "映像：Mike's Birds / CC BY-SA 2.0", "cx03": "映像：Jussy / CC BY 3.0",
     "cx04": "映像：Jerry Harlin / CC BY 3.0", "cx05": "映像：Katmai National Park and Preserve / CC BY 2.0",
     "cx10": "映像：Anita Ritenour / CC BY 2.0", "cx12": "映像：Kiliii Yuyan / CC BY 3.0", "cx13": "映像：WWF Tigers / CC BY 3.0",
-    "cx16": "映像：ZDF/Tango Film, Pelorus Jack Films / CC BY 4.0", "cx19": "映像：Lennart Hessel / CC BY 3.0",
+    "cx16": "映像：ZDF/Tango Film, Pelorus Jack Filmprods / CC BY 4.0", "cx19": "映像：Lennart Hessel / CC BY 3.0",
     "cx20": "映像：Amada44 / CC BY-SA 3.0", "cx22": "映像：Yellowstone National Park（パブリックドメイン）",
     **{f"us0{i}": "映像：USGS Northern Divide Bear Project（パブリックドメイン）" for i in range(1, 8)},
     "cx30": "映像：USFWS/NCTC（パブリックドメイン）",

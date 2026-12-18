@@ -117,12 +117,12 @@ export const MatchupCard: React.FC<MatchupCardProps> = ({
             {badgeText}
           </div>
           <div style={{ position: "absolute", left: isRight ? 54 : 20, right: 20, bottom: 16 }}>
-            <div style={{ fontSize: 15, fontWeight: 800, color: s.color }}>{s.roleTag}</div>
+            <div style={{ fontSize: 18, fontWeight: 800, color: s.color }}>{s.roleTag}</div>
             <div style={{ fontSize: 36, fontWeight: 900, color: "#FFFFFF", lineHeight: 1.15 }}>{s.name}</div>
           </div>
         </div>
         <div style={{ padding: "18px 22px", flex: 1, display: "flex", flexDirection: "column", justifyContent: "center" }}>
-          <div style={{ fontSize: 13, fontWeight: 800, color: "#94A3B8", letterSpacing: "0.1em" }}>主力スキル / KEY WEAPON</div>
+          <div style={{ fontSize: 16, fontWeight: 800, color: "#94A3B8", letterSpacing: "0.1em" }}>主力スキル / KEY WEAPON</div>
           <div style={{ fontSize: 22, fontWeight: 900, color: "#F8FAFC", marginTop: 6, lineHeight: 1.4 }}>{s.weapon}</div>
         </div>
       </div>
@@ -146,7 +146,7 @@ export const MatchupCard: React.FC<MatchupCardProps> = ({
         <div style={{ display: "flex", alignItems: "center", gap: 12 }}>
           <span
             style={{
-              fontSize: 15,
+              fontSize: 20,
               fontWeight: 900,
               color: "#020617",
               background: "#FFE600",
@@ -156,7 +156,7 @@ export const MatchupCard: React.FC<MatchupCardProps> = ({
           >
             対戦相性検証
           </span>
-          <span style={{ fontSize: 13, fontWeight: 800, letterSpacing: "0.14em", color: "#94A3B8" }}>
+          <span style={{ fontSize: 16, fontWeight: 800, letterSpacing: "0.14em", color: "#94A3B8" }}>
             MATCHUP ANALYSIS
           </span>
         </div>

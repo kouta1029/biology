@@ -167,6 +167,24 @@ const VideoBlock: React.FC<{ bid: string; children?: (f: number) => React.ReactN
   );
 };
 
+/** 長い字幕は語の途中で折り返さないよう、真ん中に近い読点（なければ助詞の後）で2行に分ける */
+const SUB_ONE_LINE = 30;
+const breakSub = (s: string): string => {
+  const plain: number[] = []; // 強調記法の外にある文字の位置（生の文字列の添字）
+  let inMark = false;
+  for (let i = 0; i < s.length; i++) {
+    if (s.startsWith("{{", i)) { inMark = true; continue; }
+    if (inMark && s.startsWith("}}", i)) { inMark = false; i++; continue; }
+    if (!inMark) plain.push(i);
+  }
+  const visible = s.replace(/\{\{\w+:([^}]+)\}\}/g, "$1").length;
+  if (visible <= SUB_ONE_LINE) return s;
+  const mid = s.length / 2;
+  const pick = (re: RegExp) => plain.filter((i) => re.test(s[i]) && i > 4 && i < s.length - 5).sort((a, b) => Math.abs(a - mid) - Math.abs(b - mid))[0];
+  const at = pick(/[、]/) ?? pick(/[はがをにでともへ]/);
+  return at === undefined ? s : s.slice(0, at + 1) + "\n" + s.slice(at + 1);
+};
+
 /** 文ごとの字幕（ブロック内の時間を文字数で按分。字幕SRTと同じ規則） */
 const Subtitles: React.FC<{ frame: number }> = ({ frame }) => {
   const line = LINES.find((l) => frame >= l.start_frame && frame <= l.end_frame);
@@ -174,14 +192,14 @@ const Subtitles: React.FC<{ frame: number }> = ({ frame }) => {
   if (line.subs?.length) {
     // 生成スクリプトが「｜」の間を除いて文ごとに出した時刻（SRT と同じ）。間のあいだは直前の文を残す
     const cur = [...line.subs].reverse().find((s) => frame >= s.start_frame) ?? line.subs[0];
-    return <HighlightedSubtitle text={cur.text} fontSize={42} maxWidth={1720} bottom={56} />;
+    return <HighlightedSubtitle text={breakSub(cur.text)} fontSize={42} maxWidth={1720} bottom={56} />;
   }
   const sents = line.text.split(/(?<=[。？！])/).filter((s) => s.trim());
   const total = sents.reduce((a, s) => a + s.length, 0);
   let t = line.start_frame;
   for (const s of sents) {
     const d = ((line.end_frame - line.start_frame) * s.length) / total;
-    if (frame < t + d) return <HighlightedSubtitle text={s} fontSize={42} maxWidth={1720} bottom={56} />;
+    if (frame < t + d) return <HighlightedSubtitle text={breakSub(s)} fontSize={42} maxWidth={1720} bottom={56} />;
     t += d;
   }
   return null;
@@ -223,7 +241,7 @@ const SCENES: Record<string, React.FC> = {
       {(f) => (
         <Telop f={f} tag="評価ルール" title="4軸の平均でティアを決める"
           lines={[
-            { t: "狩猟 HNT・身体 PHY・機動 MOB・知能 IQ", at: 60 },
+            { t: "火力・体格・機動力・知能（IQ）", at: 60 },
             { t: "平均85以上で S", at: 150, color: "#FACC15" },
             { t: "外からの要因で弱っていれば −1段", at: 230, color: "#FB7185" },
           ]} />
@@ -289,11 +307,20 @@ const SCENES: Record<string, React.FC> = {
   B27: () => <VideoBlock bid="B27">{(f) => <Telop f={f} title="狩る回数そのものが減った" lines={[{ t: "判定：ヒグマ有利", at: 330, color: "#FACC15" }]} source="出典：Tallian et al. 2017・Proc. R. Soc. B" />}</VideoBlock>,
   B28: () => <Matchup bid="B28" foe="ホッキョクグマ" foeClip="cx12" foeTag="体格はこちらが上" foeWeapon="体重・体格" verdict="カクトヴィクの骨の山：137回の遭遇の約半数でグリズリーが追い出した" source="出典：Miller et al. 2015・J. Mammal." adv={["WIN", "LOSE"]} />,
   B29: () => <VideoBlock bid="B29">{(f) => <Telop f={f} title="体格で負けても、引くのは相手" lines={[{ t: "これが略奪型ブルーザーの戦い方", at: 200, color: "#38BDF8" }, { t: "判定：ヒグマやや有利", at: 400, color: "#FACC15" }]} source="出典：Miller et al. 2015" />}</VideoBlock>,
-  B30: () => (
-    <VideoBlock bid="B30">
-      {(f) => <Telop f={f} pos="center" tag="3戦目" tagColor="#FB7185" title={f >= 120 ? "アムールトラ" : undefined} />}
-    </VideoBlock>
-  ),
+  B30: () => {
+    // 名前を言う（約118フレーム）まではシルエット（暗い赤の影）で正体を隠し、名前と同時に解除する
+    const f = useCurrentFrame();
+    const k = interpolate(f, [104, 120], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+    const filter = k > 0 ? `brightness(${(1 - 0.6 * k).toFixed(3)}) contrast(${(1 + 0.8 * k).toFixed(3)}) sepia(${k.toFixed(3)}) hue-rotate(${(-35 * k).toFixed(1)}deg) saturate(${(1 + 2 * k).toFixed(3)})` : undefined;
+    return (
+      <AbsoluteFill>
+        <AbsoluteFill style={{ filter }}>
+          <VideoBlock bid="B30" />
+        </AbsoluteFill>
+        <Telop f={f} pos="center" tag="3戦目" tagColor="#FB7185" title={f >= 120 ? "アムールトラ" : "？？？"} />
+      </AbsoluteFill>
+    );
+  },
   B31: () => <Matchup bid="B31" foe="アムールトラ" foeClip="cx13" foeTag="待ち伏せの奇襲" foeWeapon="奇襲・体格差" verdict="トラの獲物にクマが来た64例のうち少なくとも11例で、クマが奪った（ツキノワグマを含む）" source="出典：Seryodkin et al. 2018・Biology Bulletin" adv={["EVEN", "EVEN"]} />,
   B32: () => <VideoBlock bid="B32">{(f) => <Telop f={f} title="トラはクマを狩る" lines={[{ t: "トラの獲物763頭のうちクマ 2.2%（冬眠しない時期 4.5%）", at: 120 }, { t: "食べられたヒグマ9頭のうち6頭は大人のメス", at: 420, color: "#FB7185" }]} source="出典：Seryodkin et al. 2018（ツキノワグマを含む）" />}</VideoBlock>,
   B33: () => <VideoBlock bid="B33">{(f) => <Telop f={f} title="条件しだいで入れ替わる" lines={[{ t: "正面から：クマがトラから獲物を奪う場面も", at: 30, color: "#4ADE80" }, { t: "待ち伏せ＋体格差：トラが上", at: 200, color: "#FB7185" }, { t: "判定：条件つきで五分〜不利", at: 420, color: "#FACC15" }]} />}</VideoBlock>,
@@ -331,7 +358,7 @@ const SCENES: Record<string, React.FC> = {
     );
   },
   B37: () => <VideoBlock bid="B37">{(f) => <Telop f={f} tag="PATCH 要望" tagColor="#FB7185" title="▼ NERF：冬眠中の体重減少" lines={[{ t: "……できたら手がつけられない", at: 160, color: "#FACC15" }]} />}</VideoBlock>,
-  B38: () => <VideoBlock bid="B38">{(f) => <Telop f={f} title="正面勝負と森の奇襲、どっちが有利？" lines={[{ t: "コメントで教えてください", at: 150, color: "#FACC15" }, { t: "次回：空の頂点 猛禽類ティア表", at: 300, color: "#38BDF8" }]} />}</VideoBlock>,
+  B38: () => <VideoBlock bid="B38">{(f) => <Telop f={f} title="正面勝負と森の奇襲、どっちが有利？" lines={[{ t: "コメントで教えてください", at: 150, color: "#FACC15" }]} />}</VideoBlock>,
 };
 
 /** 4軸ステータスを実映像に重ねる（最初のカットの実映像） */
@@ -348,7 +375,7 @@ const StatusBlock: React.FC<{ bid: string; highlight: string; withScore?: boolea
         <OverlayStatusHud frame={f} videoSrc={seg(bid, 0)} videoLoopFrames={segFrames(c0)} videoTransform={cutTransform(c0)} credit={shortCredit(c0)}
           speciesName="ヒグマ" scientificName="Ursus arctos" buildTag="雑食ビルド"
           stats={STATS.map((s) => ({ ...s, highlight: s.key === highlight }))}
-          scoreLine={withScore ? { score: 86.3, rawTier: "S", finalTier: "S", appearFrame: 200 } : undefined}
+          scoreLine={withScore ? { score: 86.3, rawTier: "S", finalTier: "S", appearFrame: 70 } : undefined}
           hideFinalTier={withScore} source={source} />
       </AbsoluteFill>
       {after && f >= firstLen && <Telop f={f - firstLen} title={after.title} lines={after.lines} source={source} />}
