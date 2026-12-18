@@ -1487,5 +1487,82 @@
    "forage"
   ],
   "license_checked": "2026-12-18 Pexels の作品（ext_candidates.md の次点表で PC が作品ページを確認）"
+ },
+ {
+  "id": "ext12",
+  "species": "Ursus arctos",
+  "type": "video_proxy_720p30",
+  "proxy_file": "raw/proxy/ext12.mp4",
+  "title": "岩の海岸に座る母グマと3頭の子グマ（親子）",
+  "source": "Pixabay",
+  "source_url": "https://pixabay.com/videos/bear-brown-bear-bear-cub-251042/",
+  "download_url": "https://cdn.pixabay.com/video/2025/01/06/251042_large.mp4",
+  "license": "Pixabay Content License（商用利用可・クレジット不要、単体の再配布・販売不可）",
+  "artist": "LisaOlivia",
+  "commercial_ok": true,
+  "qc_grade": "B",
+  "label_ja": "岩の海岸に座る母グマと3頭の子グマ（親子）",
+  "qc_note_ja": "2026-12-19 PC で全編のコマを目視：柵・人・道路・文字なし（野生の海岸）。原本は足元に魚の残骸（赤い肉）が映るので、プロキシは下20%を切り落として 16:9 にした（crop=3072:1728:384:0）。プロキシに赤い肉は映らない。母グマが前脚を振る動きあり。ショット境界なし（1ショット）",
+  "proxy_vf": "crop=3072:1728:384:0,scale=1280:720,setsar=1,fps=30,format=yuv420p",
+  "sha256_source": "2a3b2eec80a7965cec361a1e33a988d2f11243067757370a1ef0da233b1b7fc8",
+  "sha256_proxy": "4a748c85475f2d52e910bdecd395bea0dc89666e4e295069120cd93e7f1854c9",
+  "usable_ranges_sec": "0–7.1",
+  "behaviors": [
+   "family",
+   "rest",
+   "coast"
+  ],
+  "license_checked": "2026-12-19 作品ページの作者とライセンス（Pixabay Content License）を PC で確認（ext_candidates.md）"
+ },
+ {
+  "id": "ext14",
+  "species": "Ursus arctos",
+  "type": "video_proxy_720p30",
+  "proxy_file": "raw/proxy/ext14.mp4",
+  "title": "草の斜面を歩きながら草を食べる",
+  "source": "Pixabay",
+  "source_url": "https://pixabay.com/videos/brown-bear-bear-wildlife-133578/",
+  "download_url": "https://cdn.pixabay.com/video/2022/10/04/133578-757315357_large.mp4",
+  "license": "Pixabay Content License（商用利用可・クレジット不要、単体の再配布・販売不可）",
+  "artist": "RoyBuri",
+  "commercial_ok": true,
+  "qc_grade": "B",
+  "label_ja": "草の斜面を歩きながら草を食べる",
+  "qc_note_ja": "2026-12-19 PC で全編のコマを目視：柵・人・餌・道路・文字なし。手前に枯れ草の茎がぼけて斜めに横切る。後ろ姿〜横向きで採食。ショット境界なし（1ショット）",
+  "proxy_vf": "scale=1280:720,setsar=1,fps=30,format=yuv420p",
+  "sha256_source": "8392555842b5eb0324d32179fc55531afcbebd0051ef7674a12f766f93c14a79",
+  "sha256_proxy": "5de87a0d09ffc5945cf8d1adc567a43f261497b549e1991fe2cb17031439258f",
+  "usable_ranges_sec": "0.2–12.0",
+  "behaviors": [
+   "forage",
+   "walk"
+  ],
+  "license_checked": "2026-12-19 作品ページの作者とライセンス（Pixabay Content License）を PC で確認（ext_candidates.md）"
+ },
+ {
+  "id": "ext15",
+  "species": "Ursus arctos",
+  "type": "video_proxy_720p30",
+  "proxy_file": "raw/proxy/ext15.mp4",
+  "title": "川岸で子グマが小さな魚を食べ、座って顔を上げる",
+  "source": "Pixabay",
+  "source_url": "https://pixabay.com/videos/bear-cub-brown-bear-wildlife-mammal-81698/",
+  "download_url": "https://cdn.pixabay.com/video/2021/07/16/81698-577017258_large.mp4",
+  "license": "Pixabay Content License（商用利用可・クレジット不要、単体の再配布・販売不可）",
+  "artist": "mda621326",
+  "commercial_ok": true,
+  "qc_grade": "B",
+  "label_ja": "川岸で子グマが小さな魚を食べ、座って顔を上げる",
+  "qc_note_ja": "2026-12-19 PC で全編のコマを目視：柵・人・道路・文字なし。子グマが小さな魚をくわえて食べる（血は目立たない）。左上の端に別のクマの体の一部と鳥（カササギ類）が映る。10秒以降は座って顔を上げる。ショット境界なし（1ショット）",
+  "proxy_vf": "scale=1280:720,setsar=1,fps=30,format=yuv420p",
+  "sha256_source": "8d5dd1b757519f4a7af1f7985e507738f6a224768701815faee5d1315cf66009",
+  "sha256_proxy": "018d3deba68412d9b8b4e732c18efdd3bc3f9743524603ca1a750863719e1d2e",
+  "usable_ranges_sec": "0.2–11.4",
+  "behaviors": [
+   "forage",
+   "fish",
+   "cub"
+  ],
+  "license_checked": "2026-12-19 作品ページの作者とライセンス（Pixabay Content License）を PC で確認（ext_candidates.md）"
  }
 ]

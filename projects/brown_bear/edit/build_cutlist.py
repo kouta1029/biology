@@ -34,7 +34,11 @@ SEGS = {
     "ext09": [(0.3, 6.4)], "ext10": [(0.3, 45.8)], "ext11": [(0.3, 24.0)],
     "ext16": [(0.3, 11.6)],  # スロベニアの若いクマ（正面）
     "ext17": [(0.3, 33.6)],  # アラスカ・レイククラーク国立公園：海の中で取っ組み合う2頭
-    "ext18": [(0.3, 14.8), (17.2, 25.1)],  # 同：海岸の草原で草を食べる（15〜17秒はズームの途中）
+    "ext18": [(0.3, 14.8), (17.2, 25.1)],
+    # Pixabay（PC で取得・目視。199372 は ext03 と同じ餌場の映像なので不採用）
+    "ext12": [(0.0, 7.1)],  # 岩の海岸に座る母グマと3頭の子グマ（足元の魚の残骸は切り落とし済み）
+    "ext14": [(0.2, 12.0)],  # 草の斜面で採食
+    "ext15": [(0.2, 11.4)],  # 川岸で子グマが小魚を食べる  # 同：海岸の草原で草を食べる（15〜17秒はズームの途中）
 }
 # nps09/nps10/nps11 は権利未確認（NPSページに「公共ドメインとみなすべきでない」、撮影者名なし）のため除外
 # nps05 はページで公共ドメインを確認できないため不使用（同撮影者の nps01 は確認済み）
@@ -63,33 +67,33 @@ PLAN = {
     "B08": (["us06", "cx13", "cx16"], "MultiVideoCompare", 0),
     "B09": (["cx04", "ext10", "cx01", "cx30", "us06"], "OverlayStatusHud(hideFinalTier)", 5),
     "B10": (["ext17", "cx05", "cx01", "cx30"], "SkillSlots", 5),
-    "B11": (["cx03", "ext18", "ext02", "ext05", "cx01", "cx04", "cx30", "us03"], "SkillPopup", 5),
-    "B12": (["cx03", "ext18", "cx02", "cx05", "us02"], "DietChart", 5),
-    "B13": (["cx03", "ext08", "ext01", "cx04", "cx30", "us04"], "VideoOnly", 5),
+    "B11": (["cx03", "ext14", "ext18", "ext02", "ext05", "cx01", "cx04", "cx30", "us03"], "SkillPopup", 5),
+    "B12": (["cx03", "ext15", "ext18", "cx02", "cx05", "us02"], "DietChart", 5),
+    "B13": (["cx03", "ext14", "ext08", "ext01", "cx04", "cx30", "us04"], "VideoOnly", 5),
     "B14": (["cx22"], "SkillPopup+PinP", 5),
     "B15": (["cx22", "cx02"], "MultiVideoCompare(仕留める側/奪う側)", 5),
     "B16": (["ext09", "nps01", "cx03", "ext08"], "SkillPopup+BedRestHud", 5),
     "B17": (["nps01", "ext09", "cx01", "cx03", "cx30", "us05", "ext02"], "SpeciesLabel", 5),
-    "B18": (["cx03", "ext16", "nps02", "us02"], "VideoOnly", 5),
+    "B18": (["ext12", "cx03", "ext16", "nps02", "us02"], "VideoOnly", 5),
     "B19": (["cx04", "cx02", "ext10", "cx03", "cx30", "us03", "us06"], "SkillCards3", 5),
     "B20": ([], "GraphicCard(弱点3つ)", "G"),
-    "B21": (["us04", "cx01", "ext05", "cx03", "nps01", "cx30"], "PatchNotesCard(NERF)", 5),
+    "B21": (["us04", "cx01", "ext14", "ext05", "cx03", "nps01", "cx30"], "PatchNotesCard(NERF)", 5),
     "B22": (["nps02", "ext08", "ext05", "cx05", "cx04", "cx01", "cx30", "ext01"], "VideoOnly(数字テロップのみ)", 5),
-    "B23": (["cx03", "ext17", "cx05", "cx30", "us02"], "VideoOnly", 5),
+    "B23": (["ext12", "cx03", "ext15", "ext17", "cx05", "cx30", "us02"], "VideoOnly", 5),
     "B24": (["cx04", "us03", "cx30"], "MultiVideoCompare", 0),
     "B25": (["cx22", "nps19", "cx04"], "MatchupTeaser", 5),
     "B26": (["cx22", "us01", "cx30"], "MatchupCard", 5),
     "B27": (["cx22", "nps20", "nps19"], "VideoOnly", 5),
-    "B28": (["us06", "ext17", "us07", "cx04"], "MatchupCard", 5),
-    "B29": (["ext17", "cx05", "cx12", "cx30", "us04", "us02"], "RoleTeaser", 5),
+    "B28": (["cx30", "ext17", "cx04", "ext12"], "MatchupCard", 5),
+    "B29": (["ext17", "cx12", "cx30", "ext18", "ext12"], "RoleTeaser", 5),
     "B30": ([], "SilhouetteReveal", 0),
     "B31": (["ext01", "ext02", "cx04", "cx05", "cx03", "cx30", "us07", "us02", "us03"], "MatchupCard", 5),
-    "B32": (["cx04", "cx05", "cx03", "cx30", "cx02", "us02", "us04", "us03"], "MatchupCard+Telop", 5),
-    "B33": (["ext01", "ext11", "cx05", "cx04", "cx03", "cx30", "cx02", "us03", "us02", "us04", "us07"], "ConditionBar", 5),
+    "B32": (["cx04", "ext16", "cx03", "cx30", "cx02", "ext18", "us03"], "MatchupCard+Telop", 5),
+    "B33": (["ext01", "ext11", "ext18", "cx04", "cx03", "cx30", "cx02", "us03", "us02", "us04", "us07"], "ConditionBar", 5),
     "B34": (["ext11", "cx20", "cx19"], "MultiVideoCompare+WeightBar", 0),
     "B35": (["ext16"], "RoleVerdictCard", 0),
     "B36": (["ext10", "ext18"], "TierBoardScene", 0),
-    "B37": (["ext10", "cx03", "cx30", "cx05", "cx02", "cx04", "us05", "us03", "us04", "us02"], "PatchNotesCard", 5),
+    "B37": (["ext10", "ext16", "ext18", "ext05", "ext15"], "PatchNotesCard", 5),
     "B38": ([], "GraphicCard(正面 vs 奇襲)", "G"),
 }
 CREDIT = {
@@ -103,7 +107,8 @@ CREDIT = {
     "ext01": "映像：Sergey Guk / Pexels", "ext02": "映像：Sergey Guk / Pexels",
     "ext05": "映像：Mehmet Kılınç / Pexels", "ext08": "映像：Mehmet Kılınç / Pexels",
     "ext09": "映像：Gabriel Mihalcea / Pexels", "ext16": "映像：Lorenzo Boldorini / Pexels",
-    "ext17": "映像：Diane Wilser / Pexels", "ext18": "映像：Diane Wilser / Pexels", "ext10": "映像：Gabriele Brancati / Pexels", "ext11": "映像：Gabriele Brancati / Pexels",
+    "ext17": "映像：Diane Wilser / Pexels", "ext12": "映像：LisaOlivia / Pixabay",
+    "ext14": "映像：RoyBuri / Pixabay", "ext15": "映像：mda621326 / Pixabay", "ext18": "映像：Diane Wilser / Pexels", "ext10": "映像：Gabriele Brancati / Pexels", "ext11": "映像：Gabriele Brancati / Pexels",
     **{k: "映像：NPS / Neal Herbert（パブリックドメイン）" for k in ("nps01", "nps02", "nps05", "nps19", "nps20")},
 }
 RESERVED = {}  # 旧：比較画面用に素材の末尾を予約していた（ショット単位の数え方に置き換え）
@@ -363,6 +368,9 @@ for k, ln in enumerate(_lines):
             if not pref and len(flips) == 2 and c["clip"] not in NOSTRONG:
                 # 強い寄りが近い時刻で出ていても、同じ画（hard）でなければ、反転・小さな寄り（2・3）より強い寄りを選ぶ
                 pref = [x for x in (4, 5) if x not in hard]
+            same = {FLIP[v_ % 6] for x, y, v_ in prev if _sid & {shot_id(c["clip"], j) for j in shot_touch(c["clip"], x, y)}}
+            if same:  # 同じショットの既出とは必ず向きを変える（似た画より優先）
+                pref = [x for x in (pref or cands) if FLIP[x] not in same] or [x for x in cands if FLIP[x] not in same]
             v = (pref or cands or [0])[0] if taken else 0
             if v:
                 c["variant"] = v  # 重なる既出の画と違う見せ方（反転・構図）。コンポジションの VARIANTS に対応
