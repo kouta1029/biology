@@ -35,7 +35,7 @@ FIXED = {
     "B30": [("cx13", 0.7, 4.07, 1.0), ("cx13", 20.95, 1.05, 0.5)],  # 檻の中のトラ → 飛び出しを0.5倍スローで（素材は22秒で空の檻になる）
     "B14": [("cx22", 115.0, 4.0, 1.0), ("cx22", 125.0, 4.0, 1.0)],
     "B28": [("cx12", 0.0, 5.0, 1.0)],              # 対戦カード（冒頭5秒）の相手側だけに使う
-    "B31": [("cx13", 0.0, 5.0, 1.0)],  # オオカミの群れが獲物に（1:55〜）
+    "B31": [("cx13", 0.0, 5.0, 1.0), ("cx04", 30.0, 4.0, 1.0)],  # 対戦カード：トラ側は檻のトラ、ヒグマ側は川の中の2頭（カードの帯の中にクマが入る区間）
     "B15": [("cx22", 135.0, 4.0, 1.0), ("cx02", 17.0, 4.0, 1.0)]  # 奪う側：サケをくわえて歩くヒグマ,
 }
 # ブロック → 使う素材（優先順）と画面部品
@@ -71,12 +71,12 @@ PLAN = {
     "B29": (["cx05", "cx12", "cx30"], "RoleTeaser", 4),
     "B30": ([], "SilhouetteReveal", 0),
     "B31": (["cx04", "cx05", "cx03", "cx30"], "MatchupCard", 4),
-    "B32": (["cx04", "cx05", "cx03", "cx30"], "MatchupCard+Telop", 4),
-    "B33": (["cx05", "cx04", "cx03", "cx30"], "ConditionBar", 4),
+    "B32": (["cx04", "cx05", "cx03", "cx30", "cx02"], "MatchupCard+Telop", 4),
+    "B33": (["cx05", "cx04", "cx03", "cx30", "cx02"], "ConditionBar", 4),
     "B34": (["cx03", "cx20", "cx19"], "MultiVideoCompare+WeightBar", 0),
     "B35": (["cx05"], "RoleVerdictCard", 0),
     "B36": (["cx03", "cx05"], "TierBoardScene", 0),
-    "B37": (["cx03", "cx30", "cx05"], "PatchNotesCard", 4),
+    "B37": (["cx03", "cx30", "cx05", "cx02", "cx04"], "PatchNotesCard", 4),
     "B38": (["cx02", "cx04", "cx01", "cx03", "cx30", "cx05"], "NextEpisodeSilhouette", 4),
 }
 CREDIT = {
@@ -126,15 +126,23 @@ def _vn(cid):
     return _VN[cid]
 
 
-NEAR = 3.5  # 素材の時刻が3秒以内で隣り合う区間は、少し似ていれば（SIM_NEAR）同じ画とみなす（同じ長回しの続き）
-SIM_NEAR = 0.60
+NEAR = 10.0  # 素材の時刻が10秒以内で隣り合う区間は、少し似ていれば（SIM_NEAR）同じ画とみなす（同じ長回しの続き。境界ちょうども含む）
+SIM_NEAR = 0.55
+
+
+# 固定カメラの長回しで、画の相関は低くても同じ場面に見える区間（雪の川辺でオオカミが死骸を囲む場面）
+SCENE = {"cx22": [(140, 190)]}
+# 固定カメラで背景が同じ素材は、相関が低めでも同じ画に見える（レビューで 0.677〜0.684 の組が同じ画と指摘）
+SIM_T_CLIP = {"cx05": 0.60}
 
 
 def similar(cid, a, b, x, y):
     if a < y and x < b:
         return True
+    if any(s <= a and b <= e and s <= x and y <= e for s, e in SCENE.get(cid, [])) and a <= y + NEAR and x <= b + NEAR:
+        return True
     v = vsim(cid, a, b, x, y)
-    return v >= SIM_T or (a < y + NEAR and x < b + NEAR and v >= SIM_NEAR)
+    return v >= SIM_T_CLIP.get(cid, SIM_T) or (a <= y + NEAR and x <= b + NEAR and v >= SIM_NEAR)
 
 
 def vsim(cid, a, b, x, y):
@@ -239,8 +247,8 @@ for k, ln in enumerate(_lines):
     for ci, c in enumerate(cuts):
         a, b_ = c["in_sec"], c["in_sec"] + c["dur_sec"] * c["rate"]
         prev = USED.setdefault(c["clip"], [])
-        taken = {v for x, y, v in prev if similar(c["clip"], a, b_, x, y)}
-        taken |= {v for x, y, v in prev if v >= 4 and abs(x - a) < 15}  # 近い時刻の強い寄りは同じ構図になりやすい  # 区間が違っても同じ画に見えるものを含む
+        hard = {v for x, y, v in prev if similar(c["clip"], a, b_, x, y)}
+        taken = hard | {v for x, y, v in prev if v >= 4 and abs(x - a) < 15}  # 近い時刻の強い寄りは同じ構図になりやすい  # 区間が違っても同じ画に見えるものを含む
         v = 0
         fixed_orient = "panel" in c or (comp.split("(")[0] == "OverlayStatusHud" and ci == 0) or (comp == "MatchupCard" and ci <= 1)
         if c["clip"] not in NOFLIP:
@@ -249,6 +257,9 @@ for k, ln in enumerate(_lines):
             flips = {FLIP[x % 6] for x in taken}
             cands = [x for x in range(6) if x not in taken]
             pref = [x for x in cands if FLIP[x] not in flips] if len(flips) < 2 else [x for x in cands if x >= 4]
+            if not pref and len(flips) == 2:
+                # 強い寄りが近い時刻で出ていても、同じ画（hard）でなければ、反転・小さな寄り（2・3）より強い寄りを選ぶ
+                pref = [x for x in (4, 5) if x not in hard]
             v = (pref or cands or [0])[0] if taken else 0
             if v:
                 c["variant"] = v  # 重なる既出の画と違う見せ方（反転・構図）。コンポジションの VARIANTS に対応
