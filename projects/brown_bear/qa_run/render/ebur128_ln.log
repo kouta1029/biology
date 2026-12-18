@@ -6,8 +6,8 @@ Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'out/brown-bear-final-master-ln.mp4':
     compatible_brands: isomiso2avc1mp41
     encoder         : Lavf63.1.102
     comment         : Made with Remotion 4.0.548
-  Duration: 00:10:08.00, start: 0.000000, bitrate: 7526 kb/s
-  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt470bg/unknown/unknown, progressive), 1920x1080 [SAR 1:1 DAR 16:9], 7325 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+  Duration: 00:10:08.00, start: 0.000000, bitrate: 7591 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt470bg/unknown/unknown, progressive), 1920x1080 [SAR 1:1 DAR 16:9], 7389 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
     Metadata:
       handler_name    : VideoHandler
       encoder         : Lavc63.1.102 libx264
@@ -30,7 +30,7 @@ Output #0, null, to 'pipe:':
     Metadata:
       encoder         : Lavc63.1.102 pcm_s16le
       handler_name    : SoundHandler
-[Parsed_ebur128_0 @ 000001fe6d9f5680] Summary:
+[Parsed_ebur128_0 @ 000001c0803e2ec0] Summary:
 System.Management.Automation.RemoteException
   Integrated loudness:
     I:         -14.7 LUFS
@@ -44,5 +44,5 @@ System.Management.Automation.RemoteException
 System.Management.Automation.RemoteException
   True peak:
     Peak:       -1.6 dBFS
-[out#0/null @ 000001fe6b894180] video:0KiB audio:113988KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
-size=N/A time=00:10:08.00 bitrate=N/A speed= 249x elapsed=0:00:02.43    
+[out#0/null @ 000001c0fded9c40] video:0KiB audio:113988KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+size=N/A time=00:10:08.00 bitrate=N/A speed= 248x elapsed=0:00:02.45    
