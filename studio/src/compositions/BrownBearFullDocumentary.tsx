@@ -38,8 +38,18 @@ const seg = (bid: string, j: number) => `media/bb/${bid}_${String(j).padStart(2,
 // dur_sec はタイムライン上の長さ（スローでも素材側は dur_sec×rate 秒）。ループはタイムラインの長さで回す
 const segFrames = (c: Cut) => Math.max(30, Math.round(c.dur_sec * FPS));
 const shortCredit = (c: Cut) => c.credit;
+/** 同じ区間を再使用するときの見せ方（回数ごとに反転・構図を変え、同じ画が2度出ないようにする） */
+const VARIANTS = ["", "scaleX(-1)", "scaleX(-1) scale(1.35) translate(7%, 0)", "scale(1.35) translate(-7%, 0)", "scaleX(-1) scale(1.5) translate(0, 6%)", "scale(1.5) translate(6%, -4%)"];
 /** 遠景の素材は拡大して被写体を見せる（台帳の「拡大トリミング前提」） */
 const ZOOM: Record<string, { s: number; ty: number }> = { cx05: { s: 2.2, ty: -19 }, nps02: { s: 1.5, ty: -8 } };
+const cutTransform = (c: Cut) => {
+  const v = c.variant ?? 0;
+  const z = ZOOM[c.clip];
+  // 拡大済みの遠景素材は、これ以上拡大せず反転だけで変える
+  const tx = [0, 0, -10, -10, 10, 10][v % 6];
+  const parts = z ? [v % 2 === 1 ? "scaleX(-1)" : "", `scale(${z.s}) translate(${tx}%, ${z.ty}%)`] : [VARIANTS[v % VARIANTS.length]];
+  return parts.join(" ").trim() || undefined;
+};
 
 const CHAPTER_LABELS: Record<string, string> = {
   P1: "① 最強タンク説",
@@ -95,7 +105,7 @@ const CutReel: React.FC<{ block: (typeof BLOCKS)[number]; exclude?: string }> = 
             <AbsoluteFill>
               <Loop durationInFrames={Math.max(segFrames(c), Math.min(until - from, segFrames(c) + 10))} layout="none">
                 <OffthreadVideo src={staticFile(seg(block.id, block.cuts.indexOf(c)))} muted playbackRate={c.rate}
-                  style={{ width: "100%", height: "100%", objectFit: "cover", transform: [(c.variant ?? 0) % 2 === 1 ? "scaleX(-1)" : "", (c.variant ?? 0) >= 2 ? "scale(1.3)" : "", ZOOM[c.clip] ? `scale(${ZOOM[c.clip].s}) translate(0, ${ZOOM[c.clip].ty}%)` : ""].join(" ").trim() || undefined }} />
+                  style={{ width: "100%", height: "100%", objectFit: "cover", transform: cutTransform(c) }} />
               </Loop>
               <div style={{ position: "absolute", right: 28, bottom: 18, fontSize: 20, color: "rgba(255,255,255,0.72)", textShadow: "0 1px 3px #000" }}>
                 {shortCredit(c)}
@@ -161,7 +171,7 @@ const Subtitles: React.FC<{ frame: number }> = ({ frame }) => {
 
 const sideFromCut = (bid: string, j: number, base: Omit<MatchupSide, "photoSrc" | "videoSrc" | "videoLoopFrames">): MatchupSide => {
   const c = BY_ID[bid].cuts[j];
-  return { ...base, photoSrc: "", videoSrc: seg(bid, j), videoLoopFrames: segFrames(c) };
+  return { ...base, photoSrc: "", videoSrc: seg(bid, j), videoLoopFrames: segFrames(c), videoTransform: cutTransform(c) };
 };
 
 const firstOf = (bid: string, clipPrefix: string) => BY_ID[bid].cuts.findIndex((c) => c.clip.startsWith(clipPrefix));
@@ -212,7 +222,7 @@ const SCENES: Record<string, React.FC> = {
     return (
       <MultiVideoCompare frame={f} title="体重あたりの咬合力（BFQ）" caption="数字が大きいほど、体格の割に噛む力が強い"
         source="出典：Christiansen & Wroe 2007・Ecology 88:347"
-        cells={b.cuts.map((c, j) => ({ label: labels[j], videoSrc: seg("B08", j), credit: shortCredit(c), videoLoopFrames: segFrames(c), value: vals[j], valueText: `BFQ ${vals[j]}`, highlight: j === 0, appearFrame: j * 6 }))} />
+        cells={b.cuts.map((c, j) => ({ label: labels[j], videoSrc: seg("B08", j), credit: shortCredit(c), videoLoopFrames: segFrames(c), videoTransform: cutTransform(c), value: vals[j], valueText: `BFQ ${vals[j]}`, highlight: j === 0, appearFrame: j * 6 }))} />
     );
   },
   B09: () => <StatusBlock bid="B09" highlight="INT" withScore source="※進化はポイントを自分で振るのではなく、結果として残ったビルド" />,
@@ -233,8 +243,8 @@ const SCENES: Record<string, React.FC> = {
     return (
       <MultiVideoCompare frame={f} title="キル泥棒" caption="仕留めるのはオオカミ、持っていくのはヒグマ"
         cells={[
-          { label: "仕留める側：オオカミ", videoSrc: seg("B15", w), credit: shortCredit(b.cuts[w]), videoLoopFrames: segFrames(b.cuts[w]) },
-          { label: "奪う側：ヒグマ", videoSrc: seg("B15", bear), credit: shortCredit(b.cuts[bear]), videoLoopFrames: segFrames(b.cuts[bear]), highlight: true, appearFrame: 30 },
+          { label: "仕留める側：オオカミ", videoSrc: seg("B15", w), credit: shortCredit(b.cuts[w]), videoLoopFrames: segFrames(b.cuts[w]), videoTransform: cutTransform(b.cuts[w]) },
+          { label: "奪う側：ヒグマ", videoSrc: seg("B15", bear), credit: shortCredit(b.cuts[bear]), videoLoopFrames: segFrames(b.cuts[bear]), videoTransform: cutTransform(b.cuts[bear]), highlight: true, appearFrame: 30 },
         ]} />
     );
   },
@@ -253,7 +263,7 @@ const SCENES: Record<string, React.FC> = {
     return (
       <MultiVideoCompare frame={f} title="弱点3：維持コスト" caption="肉を多く食べる地域ほどメスが重い（相関 r=0.87）"
         source="出典：Hilderbrand et al. 1999・Can. J. Zool."
-        cells={b.cuts.map((c, j) => ({ label: labels[j] ?? "", videoSrc: seg("B24", j), credit: shortCredit(c), videoLoopFrames: segFrames(c), highlight: j === 0, appearFrame: j * 6 }))} />
+        cells={b.cuts.map((c, j) => ({ label: labels[j] ?? "", videoSrc: seg("B24", j), credit: shortCredit(c), videoLoopFrames: segFrames(c), videoTransform: cutTransform(c), highlight: j === 0, appearFrame: j * 6 }))} />
     );
   },
   B25: () => <VideoBlock bid="B25">{(f) => <Telop f={f} tag="実測マッチアップ" title="野外データで3番勝負" lines={[{ t: "1戦目 ハイイロオオカミ", at: 40 }, { t: "2戦目 ホッキョクグマ", at: 70 }, { t: "3戦目 ？？？", at: 100, color: "#FB7185" }]} />}</VideoBlock>,
@@ -263,7 +273,7 @@ const SCENES: Record<string, React.FC> = {
   B29: () => <VideoBlock bid="B29">{(f) => <Telop f={f} title="体格で負けても、引くのは相手" lines={[{ t: "これがブルーザーの戦い方", at: 200, color: "#38BDF8" }, { t: "判定：ヒグマやや有利", at: 400, color: "#FACC15" }]} source="出典：Miller et al. 2015" />}</VideoBlock>,
   B30: () => (
     <VideoBlock bid="B30">
-      {(f) => <Telop f={f} pos="center" tag="3戦目" tagColor="#FB7185" title="アムールトラ" />}
+      {(f) => <Telop f={f} pos="center" tag="3戦目" tagColor="#FB7185" title={f >= 120 ? "アムールトラ" : undefined} />}
     </VideoBlock>
   ),
   B31: () => <Matchup bid="B31" foe="アムールトラ" foeClip="cx13" foeTag="待ち伏せの奇襲" foeWeapon="奇襲・体格差" verdict="トラの獲物にクマが来た64例のうち少なくとも11例で、クマが奪った（ツキノワグマを含む）" source="出典：Seryodkin et al. 2018・Biology Bulletin" adv={["EVEN", "EVEN"]} />,
@@ -276,7 +286,7 @@ const SCENES: Record<string, React.FC> = {
     const vals = [635, 1546, 6000];
     return (
       <MultiVideoCompare frame={f} title="本物の陸上タンクと体重比較" caption="カバとゾウは、このサーバーではレイドボス枠" source="出典：米国魚類野生生物局（コディアックヒグマ）／サンディエゴ動物園野生生物連盟（カバ・アフリカゾウ）" maxValue={6000}
-        cells={b.cuts.map((c, j) => ({ label: labels[j], videoSrc: seg("B34", j), credit: shortCredit(c), videoLoopFrames: segFrames(c), value: vals[j], valueText: `${vals[j].toLocaleString()} kg`, highlight: j === 0, appearFrame: j * 6 }))} />
+        cells={b.cuts.map((c, j) => ({ label: labels[j], videoSrc: seg("B34", j), credit: shortCredit(c), videoLoopFrames: segFrames(c), videoTransform: cutTransform(c), value: vals[j], valueText: `${vals[j].toLocaleString()} kg`, highlight: j === 0, appearFrame: j * 6 }))} />
     );
   },
   B35: () => {
@@ -317,7 +327,7 @@ const StatusBlock: React.FC<{ bid: string; highlight: string; withScore?: boolea
     <AbsoluteFill>
       <CutReel block={b} />
       <AbsoluteFill style={{ opacity: f < firstLen ? 1 : 0.0 }}>
-        <OverlayStatusHud frame={f} videoSrc={seg(bid, 0)} videoLoopFrames={segFrames(c0)} credit={shortCredit(c0)}
+        <OverlayStatusHud frame={f} videoSrc={seg(bid, 0)} videoLoopFrames={segFrames(c0)} videoTransform={cutTransform(c0)} credit={shortCredit(c0)}
           speciesName="ヒグマ" scientificName="Ursus arctos" buildTag="雑食ビルド"
           stats={STATS.map((s) => ({ ...s, highlight: s.key === highlight }))}
           scoreLine={withScore ? { score: 86.3, rawTier: "S", finalTier: "S", appearFrame: 200 } : undefined}
