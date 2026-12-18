@@ -9,8 +9,8 @@ pix_fmt=yuv420p
 color_range=tv
 color_space=bt470bg
 r_frame_rate=30/1
-bit_rate=7526575
-nb_frames=18238
+bit_rate=7285692
+nb_frames=18499
 [SIDE_DATA]
 [/SIDE_DATA]
 [/STREAM]
@@ -21,11 +21,11 @@ profile=LC
 sample_rate=48000
 channels=2
 r_frame_rate=0/0
-bit_rate=193230
-nb_frames=28498
+bit_rate=193459
+nb_frames=28906
 [/STREAM]
 [FORMAT]
-duration=608.000000
-size=587311849
-bit_rate=7727787
+duration=616.700000
+size=577167012
+bit_rate=7487167
 [/FORMAT]
