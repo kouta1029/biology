@@ -5,6 +5,7 @@ Workspace-local copy for Ecological Archive (qa/pipeline_gate_generic.py).
 Stages:
   --stage pre-audio   : CHK-01..05 (NG words, TTS risky scan, Gate 0/1/2 independent audits)
   --stage pre-render  : pre-audio + CHK-06 (exceptions.json) + CHK-07 (custom_pre_render_cmd)
+                        + CHK-08 (preflight_config: qa/preflight/preflight_cutlist.py) + CHK-09 (prerender_review_required: reports/prerender_review.md)
   --stage post-render : pre-render + ffprobe / ebur128 / blackdetect / freezedetect / silencedetect / SHA-256 / frame extraction + Gate 5 blind silent audit
   --stage release     : post-render + bug_registry P0/P1=0 + Gate 6 adversarial_review (VERDICT: PASS + SHA-256 12-hex match) + HUMAN_TODO separation
 """
@@ -329,6 +330,34 @@ def main() -> int:
                 "title": "プロジェクト固有事前検証コマンド",
                 "status": "PASS" if rc_c == 0 else "FAIL",
                 "note": custom_cmd if rc_c == 0 else f"exit={rc_c}: {out_c[-200:].strip()}",
+            })
+
+        # 書き出し前チェック（docs/policy/review-flow.md の G2）。カット表・台帳・ショット台帳だけで P0/P1 を0件にしてから書き出す
+        pf_cfg = cfg.get("preflight_config", "").strip()
+        if pf_cfg:
+            repo_root = Path(__file__).resolve().parents[1]
+            pf_cfg_path = Path(pf_cfg) if Path(pf_cfg).is_absolute() else (repo_root / pf_cfg)
+            rep = reports_dir / "preflight_cutlist.md"
+            cmd = [sys.executable, str(repo_root / "qa" / "preflight" / "preflight_cutlist.py"), "--config", str(pf_cfg_path), "--md", str(rep), "--quiet"]
+            rc_p = subprocess.run(cmd, capture_output=True, text=True).returncode
+            items.append({
+                "id": "CHK-08",
+                "kind": "AUTO",
+                "gate": "G2 書き出し前チェック",
+                "title": "カット表の書き出し前チェック（使い回し・境界・寄り・権利・出典・尺）P0/P1=0",
+                "status": "PASS" if rc_p == 0 else "FAIL",
+                "note": f"{rep}" if rc_p == 0 else f"exit={rc_p}: {rep} を見て直す",
+            })
+        # 書き出し前レビュー（G3）。カット確認シートと preflight の結果で、P0〜P2 を一括で出してもらう
+        if cfg.get("prerender_review_required"):
+            ok_r, note_r = check_audit_report(reports_dir / "prerender_review.md", ["VERDICT: PASS"])
+            items.append({
+                "id": "CHK-09",
+                "kind": "AUTO",
+                "gate": "G3 書き出し前レビュー",
+                "title": "独立レビュー（カット確認シート・静止画）VERDICT: PASS",
+                "status": "PASS" if ok_r else "FAIL",
+                "note": note_r,
             })
 
     mp4_info: Optional[Dict[str, Any]] = None

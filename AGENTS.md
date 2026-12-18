@@ -60,7 +60,7 @@
 - **8段階ゲートレビュー × 4ステージ制 Python チェックリスト（QA Standard v2.0）**:
   - 新規動画・改訂版ごとに `qa/project_qa_config.json` の対象パスを更新し、各工程の移行前に必ず `pipeline_gate_generic.py` を **Exit Code 0** で通過させること：
     1. **音声生成前 (`--stage pre-audio`)**: NGワード・VOICEVOX誤読危険語スキャン＋独立 `research` サブエージェントによる Gate 0/1/2 監査（`reports/gate0_planning_audit.md`, `gate1_script_audit.md`, `gate2_tts_reading_audit.md`）。
-    2. **本レンダリング前 (`--stage pre-render`)**: `qa/exceptions.json` 検証＋`studio` 型チェック（`tsc --noEmit`）＋事前ルックデブ検証。
+    2. **本レンダリング前 (`--stage pre-render`)**: `qa/exceptions.json` 検証＋`studio` 型チェック（`tsc --noEmit`）＋事前ルックデブ検証。新方針 v2.0 の実映像の回は、書き出し前チェック（`qa/preflight/preflight_cutlist.py`、CHK-08 で P0/P1＝0件）と書き出し前レビュー（`reports/prerender_review.md` に `VERDICT: PASS`、CHK-09）も通す。手順は [`docs/policy/review-flow.md`](docs/policy/review-flow.md)。
     3. **書き出し直後 (`--stage post-render`)**: `ffprobe` / `ebur128`（`-15.3〜-13.8 LUFS`, True Peak `<= -1.0 dBFS`）/ `blackdetect` / `freezedetect` / `silencedetect` / `SHA-256` 計測＋独立サブエージェントによる Gate 5 ブラインド無音監査（`reports/gate5_blind_silent_review.md`）。
     4. **Google Drive / YouTube 納品前 (`--stage release`)**: `qa/bug_registry.json` 未解決P0/P1＝0件＋独立・批判的レビュアーの `reports/adversarial_review.md` に **`VERDICT: PASS` と最新MP4のSHA-256先頭12桁** が明記されていることを機械検証。
   - **未実施チェックの透明化**: 耳での試聴（`CHK-H1`）・実機再生通観（`CHK-H2`）など人手が必要な項目は自動で `HUMAN_TODO` として `reports/qa_checklist.md` に分離し、未実施を `PASS` と報告しない。

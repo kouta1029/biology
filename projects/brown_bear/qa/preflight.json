@@ -1,0 +1,71 @@
+{
+ "project": "brown_bear",
+ "cutlist": "projects/brown_bear/edit/cutlist_final.json",
+ "timeline": "projects/brown_bear/timeline/timeline_final.json",
+ "ledger": "projects/brown_bear/assets/asset_ledger.json",
+ "shot_registry": "projects/brown_bear/qa/shot_registry.json",
+ "visual_index": "projects/brown_bear/edit/visual_index.npz",
+ "composition": "studio/src/compositions/BrownBearFullDocumentary.tsx",
+ "fps": 30,
+ "variant_flip": [
+  false,
+  true,
+  true,
+  false,
+  true,
+  false
+ ],
+ "strong_zoom_variants": [
+  4,
+  5
+ ],
+ "graphic_components": [
+  "GraphicCard",
+  "MysterySilhouette",
+  "SilhouetteReveal"
+ ],
+ "segments": {
+  "dir": "studio/public/media/bb",
+  "pattern": "{block}_{idx:02d}.mp4"
+ },
+ "allow": [
+  {
+   "rule": "REUSE",
+   "clip": "cx13",
+   "reason": "檻のトラは B08 枠・B30・B31 カードの3回（既知の例外。ナンバープレートがあり反転できない）"
+  },
+  {
+   "rule": "EXCLUDE",
+   "block": "B30",
+   "clip": "cx13",
+   "reason": "檻から飛び出す瞬間（20.93〜22秒）を0.5倍で見せる固定カット（設計書 §5.1）。部分書き出しで尺を確認する"
+  },
+  {
+   "rule": "SHOT",
+   "block": "B30",
+   "clip": "cx13",
+   "reason": "同上"
+  },
+  {
+   "rule": "SOURCE",
+   "block": "B36",
+   "reason": "86.3 は本編で示した4軸の平均（出典つきの各軸から計算した値）"
+  }
+ ],
+ "panel_components": [
+  "MultiVideoCompare",
+  "RoleVerdictCard",
+  "TierBoardScene"
+ ],
+ "subtitles": "projects/brown_bear/timeline/subtitles_final.srt",
+ "prezoom": {
+  "cx05": [
+   2.2,
+   -0.19
+  ],
+  "nps02": [
+   1.5,
+   -0.08
+  ]
+ }
+}
