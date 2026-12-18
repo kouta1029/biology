@@ -3,8 +3,8 @@
   "script": "v0_3",
   "speaker": "玄野武宏・ノーマル (11)",
   "fps": 30,
-  "total_sec": 616.619,
-  "total_frames": 18499,
+  "total_sec": 612.491,
+  "total_frames": 18375,
   "chapters": {
     "P1": {
       "start_frame": 9,
@@ -28,7 +28,7 @@
     },
     "P6": {
       "start_frame": 15908,
-      "end_frame": 18439
+      "end_frame": 18315
     }
   },
   "bgm_mute_windows": [
@@ -1739,46 +1739,39 @@
       "chapter": "P6",
       "prosody": "FINALE",
       "start_sec": 600.209,
-      "end_sec": 614.619,
+      "end_sec": 610.491,
       "start_frame": 18006,
-      "end_frame": 18439,
-      "text": "最後に質問。ヒグマとアムールトラ、正面からの勝負と、森での奇襲。あなたはどっちが有利だと思う？　コメントで教えてほしい。次回は、空の頂点、猛禽類のティア表だ。",
+      "end_frame": 18315,
+      "text": "最後に質問。ヒグマとアムールトラ、正面からの勝負と、森での奇襲。あなたはどっちが有利だと思う？　コメントで教えてほしい。",
       "beats": 0,
       "subs": [
         {
           "start_sec": 600.209,
-          "end_sec": 601.303,
+          "end_sec": 601.237,
           "start_frame": 18006,
-          "end_frame": 18039,
+          "end_frame": 18037,
           "text": "最後に質問。"
         },
         {
-          "start_sec": 601.303,
-          "end_sec": 606.046,
-          "start_frame": 18039,
-          "end_frame": 18181,
+          "start_sec": 601.237,
+          "end_sec": 605.693,
+          "start_frame": 18037,
+          "end_frame": 18171,
           "text": "ヒグマとアムールトラ、正面からの勝負と、森での奇襲。"
         },
         {
-          "start_sec": 606.046,
-          "end_sec": 608.782,
-          "start_frame": 18181,
-          "end_frame": 18263,
+          "start_sec": 605.693,
+          "end_sec": 608.263,
+          "start_frame": 18171,
+          "end_frame": 18248,
           "text": "あなたはどっちが有利だと思う？"
         },
         {
-          "start_sec": 608.782,
-          "end_sec": 611.153,
-          "start_frame": 18263,
-          "end_frame": 18335,
+          "start_sec": 608.263,
+          "end_sec": 610.491,
+          "start_frame": 18248,
+          "end_frame": 18315,
           "text": "　コメントで教えてほしい。"
-        },
-        {
-          "start_sec": 611.153,
-          "end_sec": 614.619,
-          "start_frame": 18335,
-          "end_frame": 18439,
-          "text": "次回は、空の頂点、猛禽類のティア表だ。"
         }
       ]
     }
