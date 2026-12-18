@@ -334,10 +334,14 @@ const Matchup: React.FC<{ bid: string; foe: string; foeClip: string; foeTag: str
   const b = BY_ID[bid];
   const bearIdx = Math.max(0, b.cuts.findIndex((c) => !c.clip.startsWith(foeClip)));
   const foeIdx = Math.max(0, b.cuts.findIndex((c) => c.clip.startsWith(foeClip)));
+  const credits = Array.from(new Set([b.cuts[bearIdx].credit, b.cuts[foeIdx].credit]));
   return (
+    <AbsoluteFill>
     <MatchupCard frame={f} durationInFrames={b.dur} title={`ヒグマ vs ${foe}`} subtitle={`野外で観察されたデータ｜${source}`} verdictText={verdict}
       left={sideFromCut(bid, bearIdx, { ...BEAR_SIDE, advantage: adv[0] })}
       right={sideFromCut(bid, foeIdx, { name: foe, roleTag: foeTag, color: "#38BDF8", weapon: foeWeapon, advantage: adv[1] })} />
+      <div style={{ position: "absolute", right: 28, bottom: 18, fontSize: 20, color: "rgba(255,255,255,0.78)", textShadow: "0 1px 3px #000" }}>{credits.join("　")}</div>
+    </AbsoluteFill>
   );
 };
 

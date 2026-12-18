@@ -19,12 +19,13 @@ FPS = 30
 SEGS = {
     "nps02": [(0, 15)], "nps26": [(70, 76)],
     "nps01": [(2, 48)], "nps05": [(6, 68)], "nps19": [(0, 30)], "nps20": [(0, 22)],
-    "cx01": [(0, 40)], "cx02": [(0, 29)], "cx03": [(0, 187)], "cx04": [(0, 65)], "cx05": [(0, 121)],
+    "cx01": [(0, 40)], "cx02": [(0, 29)], "cx03": [(0, 80), (135, 187)], "cx04": [(0, 65)], "cx05": [(0, 121)],
     "cx10": [(18, 26), (36, 44)], "cx12": [(0, 9), (15, 19)], "cx13": [(0, 5)], "cx16": [(5, 19)],
     "cx19": [(0, 150)], "cx20": [(0, 48)],
     "cx22": [(0, 4), (60, 90), (96, 110), (114, 190), (192, 236)],
 }
 # nps09/nps10/nps11 は権利未確認（NPSページに「公共ドメインとみなすべきでない」、撮影者名なし）のため除外
+# nps05 はページで公共ドメインを確認できないため不使用（同撮影者の nps01 は確認済み）
 # cx14 は動物園のトラ（§7.8）なので不使用、cx10 は引きの区間でも肉が映るため不使用、cx12 は肉片の映らない区間のみ
 # nps07（4:3の小窓・低画質）と cx06（352x240）は書き出し後の確認で除外
 # 特定の区間（設計書 §5.1）
@@ -36,7 +37,7 @@ FIXED = {
 }
 # ブロック → 使う素材（優先順）と画面部品
 PLAN = {
-    "B01": (["cx01", "cx02", "cx04", "nps05", "cx03"], "QuickCut+HudStamp", 2.5),
+    "B01": (["cx01", "cx02", "cx04", "nps01", "cx03"], "QuickCut+HudStamp", 2.5),
     "B02": (["cx01", "nps01"], "FloatingHudVideoScene", 4),
     "B03": (["nps02", "cx05"], "MysterySilhouette", 4),
     "B04": (["cx02", "cx01"], "TitleOverVideo", 4),
@@ -51,8 +52,8 @@ PLAN = {
     "B13": (["cx03", "cx04"], "VideoOnly", 4),
     "B14": (["cx22", "cx02"], "SkillPopup+PinP", 4),
     "B15": (["cx22", "cx02"], "MultiVideoCompare(仕留める側/奪う側)", 4),
-    "B16": (["nps05", "nps01"], "SkillPopup+BedRestHud", 4),
-    "B17": (["nps01", "nps05"], "SpeciesLabel", 4),
+    "B16": (["nps01", "cx03"], "SkillPopup+BedRestHud", 4),
+    "B17": (["nps01", "cx01"], "SpeciesLabel", 4),
     "B18": (["cx03", "nps02"], "VideoOnly", 4),
     "B19": (["cx04", "cx02", "cx03"], "SkillCards3", 4),
     "B20": (["cx05", "cx01"], "BottleneckBadge", 4),
@@ -66,13 +67,13 @@ PLAN = {
     "B28": (["cx04", "cx12"], "MatchupCard", 4),
     "B29": (["cx05", "cx12"], "RoleTeaser", 4),
     "B30": (["cx13"], "SilhouetteReveal", 0),
-    "B31": (["cx13", "cx04", "cx05"], "MatchupCard", 4),
+    "B31": (["cx04", "cx13", "cx05"], "MatchupCard", 4),
     "B32": (["cx04", "cx05"], "MatchupCard+Telop", 4),
     "B33": (["cx05", "cx04"], "ConditionBar", 4),
     "B34": (["cx01", "cx20", "cx19"], "MultiVideoCompare+WeightBar", 0),
     "B35": (["cx05", "cx04", "cx02"], "RoleVerdictCard", 4),
-    "B36": (["cx01", "cx04", "cx02"], "TierBoardScene", 4),
-    "B37": (["nps05", "cx03"], "PatchNotesCard", 4),
+    "B36": (["cx03", "cx04", "cx02"], "TierBoardScene", 4),
+    "B37": (["cx03", "nps01"], "PatchNotesCard", 4),
     "B38": (["cx02", "cx04", "cx01"], "NextEpisodeSilhouette", 4),
 }
 CREDIT = {
@@ -108,7 +109,10 @@ for ln in TL["lines"]:
         for cid, st, du, rate in FIXED[bid]:
             cuts.append({"clip": cid, "in_sec": st, "dur_sec": round(du / rate, 2), "rate": rate})
     if cut == 0:  # 複数の映像を同時に並べる画面
-        cuts += [{"clip": c, "in_sec": take(c, d), "dur_sec": round(d, 2), "rate": 1.0, "panel": i} for i, c in enumerate(clips)]
+        for i, c in enumerate(clips):
+            st = take(c, d)
+            room = min(b2 for a2, b2 in SEGS[c] if a2 <= st < b2) - st if any(a2 <= st < b2 for a2, b2 in SEGS[c]) else d
+            cuts.append({"clip": c, "in_sec": st, "dur_sec": round(min(d, room), 2), "rate": 1.0, "panel": i})
     else:
         filled = sum(c["dur_sec"] for c in cuts)
         i = 0
