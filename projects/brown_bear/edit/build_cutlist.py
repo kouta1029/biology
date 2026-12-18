@@ -54,7 +54,7 @@ PLAN = {
     "B14": (["cx22", "cx04"], "SkillPopup+PinP", 4),
     "B15": (["cx22", "cx02"], "MultiVideoCompare(仕留める側/奪う側)", 4),
     "B16": (["nps01", "cx03"], "SkillPopup+BedRestHud", 4),
-    "B17": (["nps01", "cx01"], "SpeciesLabel", 4),
+    "B17": (["nps01", "cx01", "cx03"], "SpeciesLabel", 4),
     "B18": (["cx03", "nps02"], "VideoOnly", 4),
     "B19": (["cx04", "cx02", "cx03"], "SkillCards3", 4),
     "B20": (["cx05", "cx01"], "BottleneckBadge", 4),
@@ -65,17 +65,17 @@ PLAN = {
     "B25": (["cx04", "cx22", "cx12"], "MatchupTeaser", 4),
     "B26": (["cx04", "cx22"], "MatchupCard", 4),
     "B27": (["cx22", "nps19", "nps20"], "VideoOnly", 4),
-    "B28": (["cx02", "cx04"], "MatchupCard", 4),
+    "B28": (["cx02", "cx04", "nps01"], "MatchupCard", 4),
     "B29": (["cx05", "cx12"], "RoleTeaser", 4),
     "B30": ([], "SilhouetteReveal", 0),
-    "B31": (["cx04", "cx05"], "MatchupCard", 4),
-    "B32": (["cx04", "cx05"], "MatchupCard+Telop", 4),
-    "B33": (["cx05", "cx04"], "ConditionBar", 4),
+    "B31": (["cx04", "cx05", "cx03"], "MatchupCard", 4),
+    "B32": (["cx04", "cx05", "cx03"], "MatchupCard+Telop", 4),
+    "B33": (["cx05", "cx04", "cx03"], "ConditionBar", 4),
     "B34": (["cx03", "cx20", "cx19"], "MultiVideoCompare+WeightBar", 0),
     "B35": (["cx05"], "RoleVerdictCard", 0),
     "B36": (["cx03", "cx05"], "TierBoardScene", 0),
     "B37": (["cx03", "nps01"], "PatchNotesCard", 4),
-    "B38": (["cx02", "cx04", "cx01"], "NextEpisodeSilhouette", 4),
+    "B38": (["cx02", "cx04", "cx01", "cx03", "nps01"], "NextEpisodeSilhouette", 4),
 }
 CREDIT = {
     "cx01": "映像：USFWS/NCTC（パブリックドメイン）", "cx02": "映像：Mike's Birds / CC BY-SA 2.0", "cx03": "映像：Jussy / CC BY 3.0",
@@ -97,27 +97,46 @@ for _k, _ln in enumerate(_lns):
         segs = SEGS[_c]
         a, b = segs[-1]
         if (b - _d) - segs[0][0] >= 30:  # 全画面用に少なくとも30秒は残す
-            RESERVED[(_ln["id"], _c)] = round(b - _d, 2)
-            segs[-1] = (a, round(b - _d, 2))
+            RESERVED[(_ln["id"], _c)] = round(b - _d - 0.6, 2)  # 素材の末尾ちょうどだとセグメントが数フレーム短くなるので少し手前から
+            segs[-1] = (a, round(b - _d - 0.6, 2))
         # 足りない素材は通常の割り当て（全画面との重なりは反転などで見分ける）
-cursor = {k: [0, v[0][0]] for k, v in SEGS.items()}  # [区間番号, 位置]
+cursor = {k: v[0][0] for k, v in SEGS.items()}  # 前回取った位置の続き
+OCC = {}  # clip -> [(a, b)] すでに画面に出す区間（固定カット・比較画面の予約区間を先に登録）
+for _bid, _cuts in FIXED.items():
+    for _cid, _st, _du, _rate in _cuts:
+        OCC.setdefault(_cid, []).append((_st, _st + _du))
+for (_bid, _c), _st in RESERVED.items():
+    _k = [l["id"] for l in _lns].index(_bid)
+    _d = (_lns[_k + 1]["start_sec"] if _k + 1 < len(_lns) else TL["total_sec"]) - _lns[_k]["start_sec"]
+    OCC.setdefault(_c, []).append((_st, _st + _d))
 
-def take(cid, dur):
-    segs = SEGS[cid]
-    for _ in range(len(segs) * 2 + 1):
-        i, pos = cursor[cid]
-        a, b = segs[i % len(segs)]
-        if pos < a:
-            pos = a
-        if pos + dur <= b or (b - a < dur and pos == a):
-            cursor[cid] = [i, pos + dur + 0.5]
-            return round(pos, 2)
-        nxt = (i + 1) % len(segs)
-        cursor[cid] = [nxt, segs[nxt][0] + (0.7 if nxt <= i else 0)]
-    return round(segs[0][0], 2)
+def take(cid, dur, peek=False):
+    """いちばん使われていない位置を選ぶ（同じ区間の再使用を最小に）。同点なら前回の続きに近い位置"""
+    segs, occ, cur = SEGS[cid], OCC.setdefault(cid, []), cursor[cid]
+    best = None
+    for a, b in segs:
+        pos = a
+        while True:
+            e = pos + dur
+            score = sum(max(0.0, min(e, y) - max(pos, x)) for x, y in occ)
+            span = max(x for x, y in segs[-1:]) + 1000
+            dist = (pos - cur) if pos >= cur else (pos - cur + span)
+            key = (round(score, 2), dist)
+            if best is None or key < best[0]:
+                best = (key, pos)
+            if pos + 0.5 + dur > b:
+                break
+            pos += 0.5
+    if peek:
+        return best[0][0]
+    pos = round(best[1], 2)
+    occ.append((pos, pos + dur))
+    cursor[cid] = pos + dur + 0.5
+    return pos
 
 out = []
 USED = {}  # clip -> [(a, b)] 使用済み区間。重なる再使用は左右反転して同じ画に見えないようにする
+FLIP = {0: 0, 1: 1, 2: 1, 3: 0, 4: 1, 5: 0}  # VARIANTS の反転の有無
 NOFLIP = {"cx13"}  # ナンバープレートなど文字が映る素材
 _lines = TL["lines"]
 for k, ln in enumerate(_lines):
@@ -136,12 +155,16 @@ for k, ln in enumerate(_lines):
                 st = take(c, d)
                 room = min(b2 for a2, b2 in SEGS[c] if a2 <= st < b2) - st if any(a2 <= st < b2 for a2, b2 in SEGS[c]) else d
             cuts.append({"clip": c, "in_sec": st, "dur_sec": round(min(d, room), 2), "rate": 1.0, "panel": i})
-    else:
+    elif bid != "B15":  # B15 は固定の2枠だけ（足しても画面に出ない）
         filled = sum(c["dur_sec"] for c in cuts)
         i = 0
         while filled < d - 0.05:
             du = min(cut, d - filled) if d - filled - cut > 1.5 else d - filled
-            c = clips[i % len(clips)]
+            # ブロックの候補の中で、同じ区間の再使用がいちばん少なくて済む素材を選ぶ（同点なら順番どおり）
+            order = clips[i % len(clips):] + clips[:i % len(clips)]
+            # 直前のカットと同じ素材は避ける（単調にしない）
+            last = cuts[-1]["clip"] if cuts else None
+            c = min(order, key=lambda x: (x == last and len(clips) > 1, take(x, du, peek=True) / du > 0.05, take(x, du, peek=True), order.index(x)))
             cuts.append({"clip": c, "in_sec": take(c, du), "dur_sec": round(du, 2), "rate": 1.0})
             filled += du
             i += 1
@@ -152,9 +175,13 @@ for k, ln in enumerate(_lines):
         taken = {v for x, y, v in prev if a < y and x < b_}
         v = 0
         fixed_orient = "panel" in c or (comp.split("(")[0] == "OverlayStatusHud" and ci == 0) or (comp == "MatchupCard" and ci <= 1)
-        if c["clip"] not in NOFLIP:  # 比較画面・HUD・対戦カードの枠は変形できないので元の向きのまま
-            while v in taken:
-                v += 1
+        if c["clip"] not in NOFLIP:
+            # 重なる既出の画と違う見せ方を選ぶ。向き（反転の有無）が既出と違うものを優先し、
+            # 両方の向きが出ていれば強い拡大（1.9倍・見える範囲が既出の半分未満）にする
+            flips = {FLIP[x % 6] for x in taken}
+            cands = [x for x in range(6) if x not in taken]
+            pref = [x for x in cands if FLIP[x] not in flips] if len(flips) < 2 else [x for x in cands if x >= 4]
+            v = (pref or cands or [0])[0] if taken else 0
             if v:
                 c["variant"] = v  # 重なる既出の画と違う見せ方（反転・構図）。コンポジションの VARIANTS に対応
         prev.append((a, b_, v))
