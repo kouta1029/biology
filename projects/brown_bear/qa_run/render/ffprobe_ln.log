@@ -9,7 +9,7 @@ pix_fmt=yuv420p
 color_range=tv
 color_space=bt470bg
 r_frame_rate=30/1
-bit_rate=5744849
+bit_rate=5768106
 nb_frames=18499
 [SIDE_DATA]
 [/SIDE_DATA]
@@ -26,6 +26,6 @@ nb_frames=28906
 [/STREAM]
 [FORMAT]
 duration=616.700000
-size=458401537
-bit_rate=5946509
+size=460193661
+bit_rate=5969757
 [/FORMAT]

@@ -6,8 +6,8 @@ Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'out/brown-bear-final-master-ln.mp4':
     compatible_brands: isomiso2avc1mp41
     encoder         : Lavf63.1.102
     comment         : Made with Remotion 4.0.548
-  Duration: 00:10:16.70, start: 0.000000, bitrate: 5946 kb/s
-  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt470bg/unknown/unknown, progressive), 1920x1080 [SAR 1:1 DAR 16:9], 5744 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+  Duration: 00:10:16.70, start: 0.000000, bitrate: 5969 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt470bg/unknown/unknown, progressive), 1920x1080 [SAR 1:1 DAR 16:9], 5768 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
     Metadata:
       handler_name    : VideoHandler
       encoder         : Lavc63.1.102 libx264
@@ -32,8 +32,5 @@ Output #0, null, to 'pipe:':
       handler_name    : VideoHandler
     Side data:
       ICC Profile: (456 bytes)
-[Parsed_freezedetect_0 @ 0000014c95a3ef00] lavfi.freezedetect.freeze_start: 381.666667
-[Parsed_freezedetect_0 @ 0000014c95a3ef00] lavfi.freezedetect.freeze_duration: 3.033333
-[Parsed_freezedetect_0 @ 0000014c95a3ef00] lavfi.freezedetect.freeze_end: 384.7
-[out#0/null @ 0000014c959b1d40] video:7660KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
-frame=18499 fps=640 q=-0.0 Lsize=N/A time=00:10:16.63 bitrate=N/A speed=21.3x elapsed=0:00:28.91    
+[out#0/null @ 000001c123514e00] video:7660KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame=18499 fps=620 q=-0.0 Lsize=N/A time=00:10:16.63 bitrate=N/A speed=20.7x elapsed=0:00:29.84    
