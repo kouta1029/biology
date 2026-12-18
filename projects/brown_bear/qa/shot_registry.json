@@ -21,7 +21,9 @@
    "long_takes": [],
    "zoomable": true,
    "prezoomed": false,
-   "no_flip": false
+   "no_flip": false,
+   "source_width": 1280,
+   "source_width_exact": false
   },
   "cx02": {
    "duration": 28.8,
@@ -48,7 +50,37 @@
    "long_takes": [],
    "zoomable": false,
    "prezoomed": false,
-   "no_flip": false
+   "no_flip": false,
+   "source_width": 1280,
+   "source_width_exact": false,
+   "tags_remove": [
+    "run",
+    "rear_fight"
+   ],
+   "tags_by_range": [
+    [
+     8,
+     10,
+     [
+      "run",
+      "charge"
+     ]
+    ],
+    [
+     15,
+     17,
+     [
+      "rear_fight"
+     ]
+    ],
+    [
+     17,
+     20,
+     [
+      "run"
+     ]
+    ]
+   ]
   },
   "cx03": {
    "duration": 187.2,
@@ -92,7 +124,9 @@
    ],
    "zoomable": false,
    "prezoomed": false,
-   "no_flip": false
+   "no_flip": false,
+   "source_width": 1280,
+   "source_width_exact": false
   },
   "cx04": {
    "duration": 65.07,
@@ -113,7 +147,22 @@
    "long_takes": [],
    "zoomable": false,
    "prezoomed": false,
-   "no_flip": false
+   "no_flip": false,
+   "source_width": 1280,
+   "source_width_exact": false,
+   "tags_remove": [
+    "rear_fight"
+   ],
+   "tags_by_range": [
+    [
+     16,
+     43,
+     [
+      "rear_fight",
+      "fight"
+     ]
+    ]
+   ]
   },
   "cx05": {
    "duration": 120.73,
@@ -130,7 +179,9 @@
    "long_takes": [],
    "zoomable": false,
    "prezoomed": true,
-   "no_flip": false
+   "no_flip": false,
+   "source_width": 1280,
+   "source_width_exact": false
   },
   "cx06": {
    "duration": 33.7,
@@ -168,6 +219,8 @@
    "zoomable": true,
    "prezoomed": false,
    "no_flip": false,
+   "source_width": 1280,
+   "source_width_exact": false,
    "banned": {
     "severity": "P0",
     "reason": "赤い肉（クジラの残骸）が映る。引きの区間でも肉が見える（Gate 5 #1・#2）"
@@ -195,7 +248,12 @@
    "long_takes": [],
    "zoomable": true,
    "prezoomed": false,
-   "no_flip": false
+   "no_flip": false,
+   "source_width": 1280,
+   "source_width_exact": false,
+   "tags": [
+    "coast"
+   ]
   },
   "cx13": {
    "duration": 23.1,
@@ -222,7 +280,9 @@
    "long_takes": [],
    "zoomable": true,
    "prezoomed": false,
-   "no_flip": true
+   "no_flip": true,
+   "source_width": 1280,
+   "source_width_exact": false
   },
   "cx14": {
    "duration": 44.8,
@@ -235,6 +295,8 @@
    "zoomable": true,
    "prezoomed": false,
    "no_flip": false,
+   "source_width": 1280,
+   "source_width_exact": false,
    "banned": {
     "severity": "P1",
     "reason": "動物園のトラ（方針 §7.8 で使わない）"
@@ -272,7 +334,9 @@
    "long_takes": [],
    "zoomable": true,
    "prezoomed": false,
-   "no_flip": false
+   "no_flip": false,
+   "source_width": 1280,
+   "source_width_exact": false
   },
   "cx19": {
    "duration": 149.77,
@@ -289,7 +353,9 @@
    "long_takes": [],
    "zoomable": true,
    "prezoomed": false,
-   "no_flip": false
+   "no_flip": false,
+   "source_width": 1280,
+   "source_width_exact": false
   },
   "cx20": {
    "duration": 48.37,
@@ -306,7 +372,9 @@
    "long_takes": [],
    "zoomable": true,
    "prezoomed": false,
-   "no_flip": false
+   "no_flip": false,
+   "source_width": 1280,
+   "source_width_exact": false
   },
   "cx22": {
    "duration": 346.93,
@@ -367,7 +435,9 @@
    ],
    "zoomable": true,
    "prezoomed": false,
-   "no_flip": false
+   "no_flip": false,
+   "source_width": 1280,
+   "source_width_exact": false
   },
   "cx30": {
    "duration": 89.5,
@@ -391,7 +461,32 @@
    "long_takes": [],
    "zoomable": false,
    "prezoomed": false,
-   "no_flip": false
+   "no_flip": false,
+   "source_width": 1429,
+   "source_width_exact": true,
+   "tags": [
+    "coast"
+   ],
+   "tags_remove": [
+    "social",
+    "forage"
+   ],
+   "tags_by_range": [
+    [
+     54.5,
+     61.8,
+     [
+      "rear"
+     ]
+    ],
+    [
+     61.8,
+     73.2,
+     [
+      "social"
+     ]
+    ]
+   ]
   },
   "ext01": {
    "duration": 29.5,
@@ -408,7 +503,9 @@
    "long_takes": [],
    "zoomable": true,
    "prezoomed": false,
-   "no_flip": false
+   "no_flip": false,
+   "source_width": 1920,
+   "source_width_exact": true
   },
   "ext02": {
    "duration": 15.5,
@@ -425,7 +522,9 @@
    "long_takes": [],
    "zoomable": true,
    "prezoomed": false,
-   "no_flip": false
+   "no_flip": false,
+   "source_width": 1920,
+   "source_width_exact": true
   },
   "ext05": {
    "duration": 6.0,
@@ -442,7 +541,9 @@
    "long_takes": [],
    "zoomable": true,
    "prezoomed": false,
-   "no_flip": false
+   "no_flip": false,
+   "source_width": 1920,
+   "source_width_exact": true
   },
   "ext08": {
    "duration": 3.0,
@@ -459,7 +560,9 @@
    "long_takes": [],
    "zoomable": true,
    "prezoomed": false,
-   "no_flip": false
+   "no_flip": false,
+   "source_width": 1920,
+   "source_width_exact": true
   },
   "ext09": {
    "duration": 6.5,
@@ -476,7 +579,9 @@
    "long_takes": [],
    "zoomable": true,
    "prezoomed": false,
-   "no_flip": false
+   "no_flip": false,
+   "source_width": 1920,
+   "source_width_exact": true
   },
   "ext10": {
    "duration": 46.0,
@@ -493,7 +598,9 @@
    "long_takes": [],
    "zoomable": true,
    "prezoomed": false,
-   "no_flip": false
+   "no_flip": false,
+   "source_width": 1440,
+   "source_width_exact": true
   },
   "ext11": {
    "duration": 24.5,
@@ -510,7 +617,9 @@
    "long_takes": [],
    "zoomable": true,
    "prezoomed": false,
-   "no_flip": false
+   "no_flip": false,
+   "source_width": 2160,
+   "source_width_exact": true
   },
   "ext12": {
    "duration": 7.0,
@@ -527,7 +636,12 @@
    "long_takes": [],
    "zoomable": true,
    "prezoomed": false,
-   "no_flip": false
+   "no_flip": false,
+   "source_width": 3072,
+   "source_width_exact": true,
+   "tags": [
+    "coast"
+   ]
   },
   "ext14": {
    "duration": 12.0,
@@ -544,7 +658,9 @@
    "long_takes": [],
    "zoomable": true,
    "prezoomed": false,
-   "no_flip": false
+   "no_flip": false,
+   "source_width": 1920,
+   "source_width_exact": true
   },
   "ext15": {
    "duration": 11.5,
@@ -561,7 +677,9 @@
    "long_takes": [],
    "zoomable": true,
    "prezoomed": false,
-   "no_flip": false
+   "no_flip": false,
+   "source_width": 1920,
+   "source_width_exact": true
   },
   "ext16": {
    "duration": 12.0,
@@ -578,7 +696,9 @@
    "long_takes": [],
    "zoomable": true,
    "prezoomed": false,
-   "no_flip": false
+   "no_flip": false,
+   "source_width": 2160,
+   "source_width_exact": true
   },
   "ext17": {
    "duration": 34.0,
@@ -595,7 +715,12 @@
    "long_takes": [],
    "zoomable": true,
    "prezoomed": false,
-   "no_flip": false
+   "no_flip": false,
+   "source_width": 1080,
+   "source_width_exact": true,
+   "tags": [
+    "coast"
+   ]
   },
   "ext18": {
    "duration": 25.5,
@@ -616,7 +741,12 @@
    "long_takes": [],
    "zoomable": true,
    "prezoomed": false,
-   "no_flip": false
+   "no_flip": false,
+   "source_width": 1080,
+   "source_width_exact": true,
+   "tags": [
+    "coast"
+   ]
   },
   "nps01": {
    "duration": 50.6,
@@ -633,7 +763,12 @@
    "long_takes": [],
    "zoomable": false,
    "prezoomed": false,
-   "no_flip": false
+   "no_flip": false,
+   "source_width": 1280,
+   "source_width_exact": true,
+   "tags": [
+    "snow"
+   ]
   },
   "nps02": {
    "duration": 15.03,
@@ -650,7 +785,9 @@
    "long_takes": [],
    "zoomable": false,
    "prezoomed": true,
-   "no_flip": false
+   "no_flip": false,
+   "source_width": 1280,
+   "source_width_exact": true
   },
   "nps05": {
    "duration": 71.07,
@@ -752,7 +889,9 @@
    "long_takes": [],
    "zoomable": true,
    "prezoomed": false,
-   "no_flip": false
+   "no_flip": false,
+   "source_width": 1280,
+   "source_width_exact": true
   },
   "nps20": {
    "duration": 22.2,
@@ -769,7 +908,9 @@
    "long_takes": [],
    "zoomable": true,
    "prezoomed": false,
-   "no_flip": false
+   "no_flip": false,
+   "source_width": 1280,
+   "source_width_exact": true
   },
   "nps26": {
    "duration": 102.7,
@@ -818,7 +959,34 @@
    "long_takes": [],
    "zoomable": false,
    "prezoomed": false,
-   "no_flip": false
+   "no_flip": false,
+   "source_width": 948,
+   "source_width_exact": true,
+   "tags_remove": [
+    "social",
+    "threat",
+    "forage"
+   ],
+   "tags_by_range": [
+    [
+     43.5,
+     53.5,
+     [
+      "carcass",
+      "cubs"
+     ]
+    ],
+    [
+     60.5,
+     296,
+     [
+      "threat",
+      "charge",
+      "cubs",
+      "fight"
+     ]
+    ]
+   ]
   },
   "us02": {
    "duration": 178.5,
@@ -837,7 +1005,9 @@
    "long_takes": [],
    "zoomable": false,
    "prezoomed": false,
-   "no_flip": false
+   "no_flip": false,
+   "source_width": 948,
+   "source_width_exact": true
   },
   "us03": {
    "duration": 146.5,
@@ -857,7 +1027,31 @@
    "long_takes": [],
    "zoomable": false,
    "prezoomed": false,
-   "no_flip": false
+   "no_flip": false,
+   "source_width": 948,
+   "source_width_exact": true,
+   "tags_remove": [
+    "mark",
+    "forage"
+   ],
+   "tags_by_range": [
+    [
+     0,
+     59.6,
+     [
+      "mark",
+      "rear"
+     ]
+    ],
+    [
+     59.6,
+     137,
+     [
+      "forage",
+      "dig"
+     ]
+    ]
+   ]
   },
   "us04": {
    "duration": 95.5,
@@ -876,7 +1070,9 @@
    "long_takes": [],
    "zoomable": false,
    "prezoomed": false,
-   "no_flip": false
+   "no_flip": false,
+   "source_width": 948,
+   "source_width_exact": true
   },
   "us05": {
    "duration": 60.0,
@@ -895,7 +1091,9 @@
    "long_takes": [],
    "zoomable": false,
    "prezoomed": false,
-   "no_flip": false
+   "no_flip": false,
+   "source_width": 948,
+   "source_width_exact": true
   },
   "us06": {
    "duration": 27.0,
@@ -912,7 +1110,9 @@
    "long_takes": [],
    "zoomable": false,
    "prezoomed": false,
-   "no_flip": false
+   "no_flip": false,
+   "source_width": 948,
+   "source_width_exact": true
   },
   "us07": {
    "duration": 30.5,
@@ -929,7 +1129,9 @@
    "long_takes": [],
    "zoomable": false,
    "prezoomed": false,
-   "no_flip": false
+   "no_flip": false,
+   "source_width": 948,
+   "source_width_exact": true
   }
  }
 }

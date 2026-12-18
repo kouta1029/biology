@@ -14,7 +14,7 @@
 
 | 段階 | いつ | やること | 通過条件 | 道具 |
 |---|---|---|---|---|
-| **G1 素材の取り込み** | 台本を固める前 | 素材ごとにショット境界・固定カメラ・長回し・寄れるか・使わない区間（グロ・地図・ロゴ・ディゾルブ）・権利を確かめ、**ショット台帳**に書く。見た目の違うショットの数で量を数える | ショット数×2 ≥ 全画面カット数×1.5（方針 §9 ①） | `qa/preflight/build_shot_registry.py`（境界・固定カメラの下書き）、`make_cut_sheet.py`（コマ並べ） |
+| **G1 素材の取り込み** | 台本を固める前 | 素材ごとにショット境界・固定カメラ・長回し・寄れるか・使わない区間（グロ・地図・ロゴ・ディゾルブ）・権利を確かめ、**ショット台帳**に書く。見た目の違うショットの数で量を数える。**素材ごとに映っている中身（サケ・突進・冬眠・子グマ・相手の動物など）のタグと、元素材の幅も書く**。台本ができたら `--cutlist -` で「話題に合う素材が台帳にあるか」を確かめ、無ければ図解に切り替えるか、ここで素材を集め足す | ショット数×2 ≥ 全画面カット数×1.5（方針 §9 ①） | `qa/preflight/build_shot_registry.py`（境界・固定カメラの下書き）、`make_cut_sheet.py`（コマ並べ） |
 | **G2 書き出し前チェック** | カット表を組むたび | カット表・素材台帳・ショット台帳・台本・コンポジションを機械で検査する。**秒単位で回せる**ので、直したら毎回かける | **P0/P1 が0件**（P2 も一覧に載る。まとめて直す） | `qa/preflight/preflight_cutlist.py`（`pipeline_gate_generic.py --stage pre-render` の CHK-08） |
 | **G3 書き出し前レビュー** | G2 が0件になった後、1回 | 独立レビュー担当が、カット確認シート（全カットの頭・中・尻のコマを、反転・寄りを当てた見え方で）と G2 の結果、画面文字のあるブロックの静止画（Remotion still）を見て、**P0〜P2 を1回で全部出す** | `reports/prerender_review.md` に `VERDICT: PASS`（CHK-09） | `make_cut_sheet.py`、`npx remotion still` |
 | **G4 部分書き出し** | G3 の後 | G2 が出す「部分書き出しで確かめる区間」（速度を変えたカット、強い寄り、純グラフィック、出典・数値テロップのブロック）だけを書き出し、静止画と freezedetect で確かめる | 静止0件・画面文字がすべて出ている | `npx remotion render --frames` |
@@ -24,9 +24,10 @@
 
 1. **全編の書き出しは G2〜G4 がすべて通るまでしない。** 直しの確認は G2 の再実行と部分書き出しで行う。
 2. **カット表を作る道具と検査する道具を分ける。** ビルダー（例：`build_cutlist.py`）の自己検査は参考にとどめ、通過の判定は `preflight_cutlist.py` の結果で行う。ヒグマ回13回目は、ビルダーの検査が0件なのに、長回しを中身で別の場面と数えていたため不合格になった。preflight はこの版で同じ違反（ext10 を5回など）を出す。
-3. **方針に書いてあるルールの違反は、レビュー担当の感じ方によらず P1。** 「同じ画は2回まで」「同じショットの2回目は向きを変える」「寄りに向かない素材を強く寄らない」などは、G2 が P1 として止める。レビューは見た目の判断（合っていない映像、グロ、画質）に集中する。
+3. **方針に書いてあるルールの違反は、レビュー担当の感じ方によらず P1。** 「同じ画は2回まで」「同じショットの2回目は向きを変える」「寄りに向かない素材を強く寄らない」などは、G2 が P1 として止める。レビューは見た目の判断（グロ、表情や動きの細かい合い方）に集中する。話題と映像の大まかな一致（MATCH）と引き伸ばし（QUALITY）も G2 が止める。
 4. **Gate 5 で新しい種類の指摘が出たら、直す前にルールにする。** `preflight_cutlist.py` にルールを足すか、ショット台帳・素材台帳に宣言を足し、`qa/preflight/backtest/` の指摘一覧に1行加えて、検証スクリプトでその版を検出できることを確かめてから直す。同じ種類の指摘が2回目の Gate 5 に来ないようにするため。
 5. **G3 と G5 の独立レビューは、指摘を一括で出す**（方針 §9 ④）。2回目のレビューは、前回の指摘の確認と、直した区間・G2 の差分だけを見る。
+6. **本番の書き出しは元素材（か 1920px 以上の中間素材）から。** プロキシは編集とプレビューだけに使う。中間素材は crf 16 以下、音量そろえは映像をコピーする（`-c:v copy`）。ヒグマ回はプロキシから書き出したため、全カットが 1.5倍に引き伸ばされ、4回圧縮し直していた。
 
 ## 3. 書き出し前チェック（preflight）のルール
 
@@ -43,6 +44,8 @@
 | SOURCE | ナレーションでデータの数字（小数・2桁以上・割合）を言うブロックに画面の出典があるか。出典に内部文書の参照が無いか | P1 | 1-P1-5、1-P1-6 |
 | SUBS | 字幕が3行以上になる長さ、自動の折り返しで語の途中が切れる所 | P2 | 1-P1-4、各回の P2（語の途中の改行） |
 | CAPACITY | 見た目の違うショットの数×2 と全画面カット数 | 足りなければ P1、1.5倍未満は P2 | 12 の「素材の不足」（P1-1〜P1-4 の共通の原因） |
+| MATCH | ナレーションの1文ごとに話題（サケ・突進・冬眠・子グマ・トラなど。`qa/preflight/topics.json`）を拾い、その文の間に映るカットの素材に、話題に合うタグがあるか。合う素材が台帳に1本も無い話題は「図解に切り替えるか、素材集め（G1）で足す」 | P1 | 2-P2-9（ホッキョクグマの話にヒグマのじゃれ合い）、3-P2-5（相手の動物が映らない）、12-P2-6（骨の山の話に森のクマ） |
+| QUALITY | 書き出しの元がプロキシか。カットごとの引き伸ばし（出力の幅 ÷ (元素材の幅 ÷ 拡大)）。画質評価 C の素材の全画面 | 書き出しの元がプロキシ・2倍超は P1、1.5倍超・画質 C は P2 | 3-P2-7（cx05 の 2.2倍ズーム）、12-P2-4（センサーカメラの2倍拡大） |
 
 例外は `projects/<id>/qa/preflight.json` の `allow` に、ルール・ブロック・素材・理由を書いて許可する（例：ナンバープレートがあり反転できない檻のトラを3回）。許可したものもレポートには「例外として許可」と残る。
 
@@ -60,6 +63,15 @@
 - 12回目の監査が数えた使い回し（us02 14回、cx03 の長回し10回、cx05 9回、us04 8回、us05・us07 5回、cx30 4回、us06 3回）と、ショットの片（B07_02、B09_02、B25_00、B28_04、B32_02、B38_03、B11_03、B37_02）は、preflight でも同じものが出る。
 - 13回目（PR #45 の版、ビルダーの自己検査は違反0件）でも P1 31件が出る。主なものは ext10 の同じ長回しを5回、ext11・ext01・ext18 を4回、cx03 の長回しを4〜6回で、13回目の不合格の理由（切れ目のない長回しを中身で別の場面と数えていた）と同じ。
 
+### 話と映像の一致・画質（MATCH・QUALITY を足した後）
+
+レビューでは P2 だった「話と映像が合わない」3件と「画質」2件も、5件すべてを書き出し前に検出する。いまのヒグマ回の版では次が出る（[`preflight_cutlist.md`](../../projects/brown_bear/qa_run/reports/preflight_cutlist.md)）。
+
+- **MATCH 23件**：例えば「時速50キロ」の文に走っていないクマ（cx04・us05。走る素材 cx02・us01 は台帳にある）、「冬眠」の文（B16・B17・B21・B37）に雪や穴の無い映像、「サケ」の文（B24）にサケの無い映像、「トラはクマを狩る」（B32）にトラの映らない映像。冬眠の素材は nps01 の1本しかなく、ここは素材不足として G1 に戻すか図解にする所。
+- **QUALITY 19件**：プロキシからの書き出しで全カット 1.5倍、センサーカメラ 2.03倍（約54秒）、cx05 3.30倍、nps02 2.25倍。原因の切り分けは [`quality_causes.md`](../../projects/brown_bear/qa_run/reports/quality_causes.md)。
+
+話題の辞書はキーワードの一致なので、決まり文句（「略奪型ブルーザー」「冬眠しない」）は `ignore` で外す。回ごとに `preflight.json` の `topics`・`topic_ignore` で足す。素材のタグは素材台帳の `behaviors` と、ショット台帳の `tags`・`tags_by_range`（素材の区間ごとの中身）から作るので、G1 で中身を書いておくことが前提。
+
 ### 検証の限界
 
 - ショット台帳は、レビューで分かった事実（cx03 の 28.2〜85秒が1つの長回し、cx10 は引きでも肉が映る、など）を含むいまの版を使った。新しい回では、G1 でこれを最初に確かめることが前提になる。`build_shot_registry.py` の境界候補は、cx03 で 28.0・86.25・132.75・139.75・154.5秒を出し、監査者が目で数えた 28.2・85・132・140・153秒に近い。固定カメラの判定はパンする素材（cx05）を拾えないので、人がコマ並べで確かめる。
@@ -72,6 +84,8 @@
 ```bash
 # G1：素材の取り込み（ショット台帳の下書き。人が確定する）
 python qa/preflight/build_shot_registry.py --out projects/<id>/qa/shot_registry.draft.json clip01=path/to/clip01.mp4 ...
+# G1：台本ができたら、話題に合う素材が台帳にあるか（カット表なし）
+python qa/preflight/preflight_cutlist.py --config projects/<id>/qa/preflight.json --cutlist -
 # G2：書き出し前チェック（P0/P1 があれば終了コード1）
 python qa/preflight/preflight_cutlist.py --config projects/<id>/qa/preflight.json --md projects/<id>/qa_run/reports/preflight_cutlist.md
 # G3：カット確認シート（全カットの頭・中・尻）
@@ -82,4 +96,4 @@ python qa/preflight/make_cut_sheet.py --config projects/<id>/qa/preflight.json -
 python qa/preflight/backtest/backtest_brown_bear.py --out projects/brown_bear/qa_run/reports/review_flow_backtest.md
 ```
 
-`preflight.json` の項目：`cutlist`・`timeline`・`subtitles`・`ledger`・`shot_registry`・`visual_index`・`composition`（パスはリポジトリのルートから）、`variant_flip`（見せ方の番号ごとの反転）、`strong_zoom_variants`、`panel_components`（複数の映像を同時に出す部品）、`graphic_components`、`prezoom`、`segments`、`allow`、`rules`（しきい値の上書き）。ヒグマ回の設定は [`projects/brown_bear/qa/preflight.json`](../../projects/brown_bear/qa/preflight.json)。
+`preflight.json` の項目：`cutlist`・`timeline`・`subtitles`・`ledger`・`shot_registry`・`visual_index`・`composition`（パスはリポジトリのルートから）、`variant_flip`（見せ方の番号ごとの反転）、`strong_zoom_variants`、`panel_components`（複数の映像を同時に出す部品）、`graphic_components`、`prezoom`、`segments`、`allow`、`rules`（しきい値の上書き）、`render`（`output_width`、書き出しの元がプロキシなら `source_max_width`）、`topics`・`topic_ignore`（話題の辞書の追加）。ヒグマ回の設定は [`projects/brown_bear/qa/preflight.json`](../../projects/brown_bear/qa/preflight.json)。

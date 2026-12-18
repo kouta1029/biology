@@ -67,5 +67,10 @@
    1.5,
    -0.08
   ]
+ },
+ "render": {
+  "output_width": 1920,
+  "source_max_width": 1280,
+  "_note": "fetch_media.py は 1280x720 のプロキシ（crf23）から切り出し（crf20）、Remotion は 1920x1080 で書き出す"
  }
 }

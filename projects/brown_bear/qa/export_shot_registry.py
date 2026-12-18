@@ -58,6 +58,24 @@ for k, rs in DISSOLVE.items():
 
 import numpy as np
 _VI = np.load(BB / "edit" / "visual_index.npz")
+# 画面いっぱいに使う範囲の元素材の幅（px）。台帳の download_url・proxy_vf の crop から。
+# Commons（cx）は原本を確かめられていないので、プロキシの幅（原本が 720p 以上なら 1280）を下限として置く
+SOURCE_WIDTH = {**{k: 1280 for k in ("nps01", "nps02", "nps19", "nps20")}, **{f"us0{i}": 948 for i in range(1, 8)}, "cx30": 1429,
+                **{k: 1920 for k in ("ext01", "ext02", "ext05", "ext08", "ext09", "ext14", "ext15")}, "ext10": 1440, "ext11": 2160,
+                "ext16": 2160, "ext17": 1080, "ext18": 1080, "ext12": 3072,
+                **{k: 1280 for k in ("cx01", "cx02", "cx03", "cx04", "cx05", "cx10", "cx12", "cx13", "cx14", "cx16", "cx19", "cx20", "cx22")}}
+SOURCE_WIDTH_EXACT = {k for k in SOURCE_WIDTH if not k.startswith("cx")} | {"cx30"}
+# 中身のタグ（台帳の behaviors が素材全体に付いていて粗いものを、区間ごとに付け直す）。台帳の qc_note_ja から
+TAGS = {"cx30": ["coast"], "ext12": ["coast"], "ext17": ["coast"], "ext18": ["coast"], "cx12": ["coast"], "nps01": ["snow"]}
+TAGS_REMOVE = {"cx02": ["run", "rear_fight"], "cx04": ["rear_fight"], "us01": ["social", "threat", "forage"], "us03": ["mark", "forage"],
+               "cx30": ["social", "forage"]}
+TAGS_BY_RANGE = {
+    "cx02": [[8, 10, ["run", "charge"]], [15, 17, ["rear_fight"]], [17, 20, ["run"]]],
+    "cx04": [[16, 43, ["rear_fight", "fight"]]],
+    "us01": [[43.5, 53.5, ["carcass", "cubs"]], [60.5, 296, ["threat", "charge", "cubs", "fight"]]],
+    "us03": [[0, 59.6, ["mark", "rear"]], [59.6, 137, ["forage", "dig"]]],
+    "cx30": [[54.5, 61.8, ["rear"]], [61.8, 73.2, ["social"]]],
+}
 clips = {}
 for cid in sorted(set(SEGS) | set(BANNED)):
     a = LED.get(cid, {})
@@ -76,6 +94,10 @@ for cid in sorted(set(SEGS) | set(BANNED)):
         "zoomable": cid not in NOSTRONG and cid not in ZOOMED,
         "prezoomed": cid in ZOOMED,
         "no_flip": cid in NOFLIP,
+        **({"source_width": SOURCE_WIDTH[cid], "source_width_exact": cid in SOURCE_WIDTH_EXACT} if cid in SOURCE_WIDTH else {}),
+        **({"tags": TAGS[cid]} if cid in TAGS else {}),
+        **({"tags_remove": TAGS_REMOVE[cid]} if cid in TAGS_REMOVE else {}),
+        **({"tags_by_range": TAGS_BY_RANGE[cid]} if cid in TAGS_BY_RANGE else {}),
         **({"banned": {"severity": BANNED[cid][0], "reason": BANNED[cid][1]}} if cid in BANNED else {}),
     }
 out = {"_note": "build_cutlist.py の SEGS/SHOT_CUTS/DISSOLVE/SCENE/FIXEDCAM/NOSTRONG/ZOOMED と素材台帳から export_shot_registry.py で生成。素材の性質の宣言だけを持つ", "clips": clips}
