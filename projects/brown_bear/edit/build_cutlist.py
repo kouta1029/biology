@@ -64,7 +64,7 @@ PLAN = {
     "B25": (["cx04", "cx22", "cx12"], "MatchupTeaser", 4),
     "B26": (["cx04", "cx22"], "MatchupCard", 4),
     "B27": (["cx22", "nps19", "nps20"], "VideoOnly", 4),
-    "B28": (["cx04", "cx12"], "MatchupCard", 4),
+    "B28": (["cx02", "cx12", "cx04"], "MatchupCard", 4),
     "B29": (["cx05", "cx12"], "RoleTeaser", 4),
     "B30": (["cx13"], "SilhouetteReveal", 0),
     "B31": (["cx04", "cx13", "cx05"], "MatchupCard", 4),

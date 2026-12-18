@@ -1096,13 +1096,13 @@
    "component": "MatchupCard",
    "cuts": [
     {
-     "clip": "cx04",
-     "in_sec": 33.14,
+     "clip": "cx02",
+     "in_sec": 24.14,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 410.136,
-     "src": "raw_footage_proxy/Grizzly_bears_Ursus_arctos_in_Alaska_720p.mp4",
-     "credit": "映像：Jerry Harlin / CC BY 3.0"
+     "src": "raw_footage_proxy/Brown_bear_fishing_for_salmon_--_Crescent_Lake_Alaska_-_August_2015_720p.mp4",
+     "credit": "映像：Mike's Birds / CC BY-SA 2.0"
     },
     {
      "clip": "cx12",
@@ -1115,7 +1115,7 @@
     },
     {
      "clip": "cx04",
-     "in_sec": 37.64,
+     "in_sec": 33.14,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 418.136,
@@ -1123,31 +1123,31 @@
      "credit": "映像：Jerry Harlin / CC BY 3.0"
     },
     {
+     "clip": "cx02",
+     "in_sec": 0.7,
+     "dur_sec": 4,
+     "rate": 1.0,
+     "start_sec": 422.136,
+     "src": "raw_footage_proxy/Brown_bear_fishing_for_salmon_--_Crescent_Lake_Alaska_-_August_2015_720p.mp4",
+     "credit": "映像：Mike's Birds / CC BY-SA 2.0"
+    },
+    {
      "clip": "cx12",
      "in_sec": 4.5,
      "dur_sec": 4,
      "rate": 1.0,
-     "start_sec": 422.136,
+     "start_sec": 426.136,
      "src": "raw_footage_proxy/Polar_bears_in_Alaska_720p.mp4",
      "credit": "映像：Kiliii Yuyan / CC BY 3.0"
     },
     {
      "clip": "cx04",
-     "in_sec": 42.14,
-     "dur_sec": 4,
-     "rate": 1.0,
-     "start_sec": 426.136,
-     "src": "raw_footage_proxy/Grizzly_bears_Ursus_arctos_in_Alaska_720p.mp4",
-     "credit": "映像：Jerry Harlin / CC BY 3.0"
-    },
-    {
-     "clip": "cx12",
-     "in_sec": 15,
+     "in_sec": 37.64,
      "dur_sec": 3.49,
      "rate": 1.0,
      "start_sec": 430.136,
-     "src": "raw_footage_proxy/Polar_bears_in_Alaska_720p.mp4",
-     "credit": "映像：Kiliii Yuyan / CC BY 3.0"
+     "src": "raw_footage_proxy/Grizzly_bears_Ursus_arctos_in_Alaska_720p.mp4",
+     "credit": "映像：Jerry Harlin / CC BY 3.0"
     }
    ]
   },
@@ -1168,7 +1168,7 @@
     },
     {
      "clip": "cx12",
-     "in_sec": 0.7,
+     "in_sec": 15,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 438.064,
@@ -1186,7 +1186,7 @@
     },
     {
      "clip": "cx12",
-     "in_sec": 15,
+     "in_sec": 0.7,
      "dur_sec": 4.63,
      "rate": 1.0,
      "start_sec": 446.064,
@@ -1230,7 +1230,7 @@
    "cuts": [
     {
      "clip": "cx04",
-     "in_sec": 46.64,
+     "in_sec": 41.63,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 458.883,
@@ -1257,7 +1257,7 @@
     },
     {
      "clip": "cx04",
-     "in_sec": 51.14,
+     "in_sec": 46.13,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 470.883,
@@ -1292,7 +1292,7 @@
    "cuts": [
     {
      "clip": "cx04",
-     "in_sec": 55.64,
+     "in_sec": 50.63,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 483.985,
@@ -1310,7 +1310,7 @@
     },
     {
      "clip": "cx04",
-     "in_sec": 60.14,
+     "in_sec": 55.13,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 491.985,
@@ -1328,7 +1328,7 @@
     },
     {
      "clip": "cx04",
-     "in_sec": 0.7,
+     "in_sec": 59.63,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 499.985,
@@ -1363,7 +1363,7 @@
     },
     {
      "clip": "cx04",
-     "in_sec": 5.2,
+     "in_sec": 0.7,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 512.99,
@@ -1381,7 +1381,7 @@
     },
     {
      "clip": "cx04",
-     "in_sec": 9.7,
+     "in_sec": 5.2,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 520.99,
@@ -1454,7 +1454,7 @@
     },
     {
      "clip": "cx04",
-     "in_sec": 14.2,
+     "in_sec": 9.7,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 553.367,
@@ -1463,7 +1463,7 @@
     },
     {
      "clip": "cx02",
-     "in_sec": 24.14,
+     "in_sec": 5.2,
      "dur_sec": 3.19,
      "rate": 1.0,
      "start_sec": 557.367,
@@ -1489,7 +1489,7 @@
     },
     {
      "clip": "cx04",
-     "in_sec": 18.7,
+     "in_sec": 14.2,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 566.556,
@@ -1498,7 +1498,7 @@
     },
     {
      "clip": "cx02",
-     "in_sec": 0.7,
+     "in_sec": 8.89,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 570.556,
@@ -1559,7 +1559,7 @@
    "cuts": [
     {
      "clip": "cx02",
-     "in_sec": 5.2,
+     "in_sec": 13.39,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 591.527,
@@ -1568,7 +1568,7 @@
     },
     {
      "clip": "cx04",
-     "in_sec": 23.2,
+     "in_sec": 18.7,
      "dur_sec": 4,
      "rate": 1.0,
      "start_sec": 595.527,
@@ -1586,7 +1586,7 @@
     },
     {
      "clip": "cx02",
-     "in_sec": 9.7,
+     "in_sec": 17.89,
      "dur_sec": 2.41,
      "rate": 1.0,
      "start_sec": 603.527,
