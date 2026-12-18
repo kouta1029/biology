@@ -76,8 +76,8 @@ PLAN = {
     "B34": (["cx03", "cx20", "cx19"], "MultiVideoCompare+WeightBar", 0),
     "B35": (["cx05"], "RoleVerdictCard", 0),
     "B36": (["cx03", "cx05"], "TierBoardScene", 0),
-    "B37": (["cx03", "nps01", "cx30"], "PatchNotesCard", 4),
-    "B38": (["cx02", "cx04", "cx01", "cx03", "nps01", "cx30"], "NextEpisodeSilhouette", 4),
+    "B37": (["cx03", "nps01", "cx30", "cx05"], "PatchNotesCard", 4),
+    "B38": (["cx02", "cx04", "cx01", "cx03", "nps01", "cx30", "cx05"], "NextEpisodeSilhouette", 4),
 }
 CREDIT = {
     "cx01": "映像：USFWS/NCTC（パブリックドメイン）", "cx02": "映像：Mike's Birds / CC BY-SA 2.0", "cx03": "映像：Jussy / CC BY 3.0",
@@ -115,7 +115,7 @@ for (_bid, _c), _st in RESERVED.items():
 
 _VI = np.load(os.path.join(BASE, "edit", "visual_index.npz")) if os.path.exists(os.path.join(BASE, "edit", "visual_index.npz")) else None
 _VN = {}
-SIM_T = 0.75  # これ以上なら「同じ画に見える」（2fps・32x18 の相関。cx04/nps01 の長回しで確かめた値）
+SIM_T = 0.70  # これ以上なら「同じ画に見える」（2fps・32x18 の相関。レビューで同じ画と指摘された組は 0.729〜0.996）
 
 
 def _vn(cid):
@@ -135,7 +135,32 @@ def vsim(cid, a, b, x, y):
     B = n[int(x * 2):max(int(y * 2), int(x * 2) + 1)]
     if len(A) == 0 or len(B) == 0:
         return 0.0
-    return float((A @ B.T / A.shape[1]).max(1).mean())
+    C = A @ B.T / A.shape[1]
+    return float(max(C.max(1).mean(), C.max(0).mean()))  # 両方向（片方の一部だけが同じ画でも拾う）
+
+
+NOSTRONG = {"nps01", "cx03", "cx30"}  # 動物が画面の一部を横切る/小さい素材（強い寄りで外れた）
+ZOOMED = {"cx05", "nps02"}  # コンポジション側で拡大済みの遠景素材（ZOOM）
+FOCUS_HALF = 0.5 / 1.9  # 1.9倍の寄りで見える範囲の半分
+
+
+def focus(cid, a, b, half=FOCUS_HALF):
+    """1.9倍の寄りで見せる範囲の中心（0〜1）。区間内のコマ差分（動き）がいちばん多い所を選ぶ"""
+    if _VI is None or cid not in _VI.files:
+        return [0.5, 0.5]
+    f = _VI[cid][int(a * 2):max(int(b * 2), int(a * 2) + 2)].astype(float)
+    m = np.abs(np.diff(f, axis=0)).mean(0) if len(f) > 1 else np.ones(f.shape[1:])
+    m = m + 0.15 * np.abs(f.mean(0) - f.mean())  # 動きが無ければ明暗のはっきりした所
+    H, W = m.shape
+    best = None
+    for cy in np.linspace(half, 1 - half, 7):
+        for cx in np.linspace(half, 1 - half, 9):
+            y0, y1 = int((cy - half) * H), int(round((cy + half) * H))
+            x0, x1 = int((cx - half) * W), int(round((cx + half) * W))
+            e = m[y0:y1, x0:x1].mean()
+            if best is None or e > best[0]:
+                best = (e, [round(float(cx), 3), round(float(cy), 3)])
+    return best[1]
 
 
 def take(cid, dur, peek=False):
@@ -146,7 +171,10 @@ def take(cid, dur, peek=False):
         pos = a
         while True:
             e = pos + dur
-            score = sum(dur for x, y in occ if (pos < y and x < e) or vsim(cid, pos, e, x, y) >= SIM_T)
+            hits = [1 for x, y in occ if (pos < y and x < e) or vsim(cid, pos, e, x, y) >= SIM_T]
+            score = dur * len(hits)
+            if cid in NOSTRONG and len(hits) >= 2:
+                score += 1000  # 3回目は強い寄りになるが、この素材は寄ると動物が外れやすいので避ける
             span = max(x for x, y in segs[-1:]) + 1000
             dist = (pos - cur) if pos >= cur else (pos - cur + span)
             key = (round(score, 2), dist)
@@ -212,6 +240,9 @@ for k, ln in enumerate(_lines):
             v = (pref or cands or [0])[0] if taken else 0
             if v:
                 c["variant"] = v  # 重なる既出の画と違う見せ方（反転・構図）。コンポジションの VARIANTS に対応
+            if v >= 4:
+                # 遠景素材（ZOOMED）は索引が拡大範囲だけなので、その中で 1.35 倍さらに寄せる位置
+                c["focus"] = focus(c["clip"], a, b_, 0.5 / 1.35 if c["clip"] in ZOOMED else FOCUS_HALF)  # 強い寄りは、動き（＝動物）のある所を狙う
         prev.append((a, b_, v))
         if "panel" not in c:
             c["start_sec"] = round(t, 3); t += c["dur_sec"]
