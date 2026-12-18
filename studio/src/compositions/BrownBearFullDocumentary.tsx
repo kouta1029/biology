@@ -39,15 +39,18 @@ const seg = (bid: string, j: number) => `media/bb/${bid}_${String(j).padStart(2,
 const segFrames = (c: Cut) => Math.max(30, Math.round(c.dur_sec * FPS));
 const shortCredit = (c: Cut) => c.credit;
 /** 同じ区間を再使用するときの見せ方（回数ごとに反転・構図を変え、同じ画が2度出ないようにする） */
-const VARIANTS = ["", "scaleX(-1)", "scaleX(-1) scale(1.35) translate(7%, 0)", "scale(1.35) translate(-7%, 0)", "scaleX(-1) scale(1.5) translate(0, 6%)", "scale(1.5) translate(6%, -4%)"];
+const VARIANTS = ["", "scaleX(-1)", "scaleX(-1) scale(1.35) translate(7%, 0)", "scale(1.35) translate(-7%, 0)", "scaleX(-1) scale(1.9) translate(-12%, 8%)", "scale(1.9) translate(12%, -8%)"];
 /** 遠景の素材は拡大して被写体を見せる（台帳の「拡大トリミング前提」） */
 const ZOOM: Record<string, { s: number; ty: number }> = { cx05: { s: 2.2, ty: -19 }, nps02: { s: 1.5, ty: -8 } };
 const cutTransform = (c: Cut) => {
   const v = c.variant ?? 0;
   const z = ZOOM[c.clip];
   // 拡大済みの遠景素材は、これ以上拡大せず反転だけで変える
-  const tx = [0, 0, -10, -10, 10, 10][v % 6];
-  const parts = z ? [v % 2 === 1 ? "scaleX(-1)" : "", `scale(${z.s}) translate(${tx}%, ${z.ty}%)`] : [VARIANTS[v % VARIANTS.length]];
+  // 向き（反転の有無）は VARIANTS と同じ。4・5 は3回目以降の使用なので、さらに寄せて見える範囲をずらす
+  const flip = [false, true, true, false, true, false][v % 6];
+  const tx = [0, 0, -10, -10, -14, 14][v % 6];
+  const zs = z ? (v % 6 >= 4 ? z.s * 1.35 : z.s) : 1;
+  const parts = z ? [flip ? "scaleX(-1)" : "", `scale(${zs}) translate(${tx}%, ${z.ty}%)`] : [VARIANTS[v % VARIANTS.length]];
   return parts.join(" ").trim() || undefined;
 };
 
