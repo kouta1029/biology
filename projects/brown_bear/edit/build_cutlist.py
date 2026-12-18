@@ -76,8 +76,8 @@ PLAN = {
     "B34": (["cx03", "cx20", "cx19"], "MultiVideoCompare+WeightBar", 0),
     "B35": (["cx05"], "RoleVerdictCard", 0),
     "B36": (["cx03", "cx05"], "TierBoardScene", 0),
-    "B37": (["cx03", "nps01", "cx30", "cx05"], "PatchNotesCard", 4),
-    "B38": (["cx02", "cx04", "cx01", "cx03", "nps01", "cx30", "cx05"], "NextEpisodeSilhouette", 4),
+    "B37": (["cx03", "cx30", "cx05"], "PatchNotesCard", 4),
+    "B38": (["cx02", "cx04", "cx01", "cx03", "cx30", "cx05"], "NextEpisodeSilhouette", 4),
 }
 CREDIT = {
     "cx01": "映像：USFWS/NCTC（パブリックドメイン）", "cx02": "映像：Mike's Birds / CC BY-SA 2.0", "cx03": "映像：Jussy / CC BY 3.0",
@@ -126,6 +126,17 @@ def _vn(cid):
     return _VN[cid]
 
 
+NEAR = 3.5  # 素材の時刻が3秒以内で隣り合う区間は、少し似ていれば（SIM_NEAR）同じ画とみなす（同じ長回しの続き）
+SIM_NEAR = 0.60
+
+
+def similar(cid, a, b, x, y):
+    if a < y and x < b:
+        return True
+    v = vsim(cid, a, b, x, y)
+    return v >= SIM_T or (a < y + NEAR and x < b + NEAR and v >= SIM_NEAR)
+
+
 def vsim(cid, a, b, x, y):
     """区間 [a,b] の各コマが、区間 [x,y] のどれかのコマとどれだけ似ているか（平均）。索引が無ければ区間の重なりで代用"""
     if _VI is None or cid not in _VI.files:
@@ -171,9 +182,9 @@ def take(cid, dur, peek=False):
         pos = a
         while True:
             e = pos + dur
-            hits = [1 for x, y in occ if (pos < y and x < e) or vsim(cid, pos, e, x, y) >= SIM_T]
+            hits = [1 for x, y in occ if similar(cid, pos, e, x, y)]
             score = dur * len(hits)
-            if cid in NOSTRONG and len(hits) >= 2:
+            if (cid in NOSTRONG and len(hits) >= 2) or len(hits) >= 3:  # 4回目以降は見せ方が尽きる
                 score += 1000  # 3回目は強い寄りになるが、この素材は寄ると動物が外れやすいので避ける
             span = max(x for x, y in segs[-1:]) + 1000
             dist = (pos - cur) if pos >= cur else (pos - cur + span)
@@ -228,7 +239,8 @@ for k, ln in enumerate(_lines):
     for ci, c in enumerate(cuts):
         a, b_ = c["in_sec"], c["in_sec"] + c["dur_sec"] * c["rate"]
         prev = USED.setdefault(c["clip"], [])
-        taken = {v for x, y, v in prev if (a < y and x < b_) or vsim(c["clip"], a, b_, x, y) >= SIM_T}  # 区間が違っても同じ画に見えるものを含む
+        taken = {v for x, y, v in prev if similar(c["clip"], a, b_, x, y)}
+        taken |= {v for x, y, v in prev if v >= 4 and abs(x - a) < 15}  # 近い時刻の強い寄りは同じ構図になりやすい  # 区間が違っても同じ画に見えるものを含む
         v = 0
         fixed_orient = "panel" in c or (comp.split("(")[0] == "OverlayStatusHud" and ci == 0) or (comp == "MatchupCard" and ci <= 1)
         if c["clip"] not in NOFLIP:
