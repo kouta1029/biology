@@ -1,0 +1,57 @@
+{
+  "project_name": "ecological-archive-11-gray-wolf",
+  "script_path": "../../script/narration_v0_1_voicevox.txt",
+  "full_mp4": "C:/Users/akasofukouta/Documents/生態アーカイブ/studio/out/gray-wolf-final-master.mp4",
+  "custom_pre_render_cmd": "cmd /c \"cd /d C:/Users/akasofukouta/Documents/生態アーカイブ/studio && npx tsc --noEmit --types node\"",
+  "lufs_min": -15.3,
+  "lufs_max": -13.8,
+  "true_peak_max": -1.0,
+  "freeze_min_sec": 15.0,
+  "silence_min_sec": 4.0,
+  "ng_words": [
+    "殺害",
+    "自殺",
+    "虐殺",
+    "グロテスク",
+    "血みどろ",
+    "惨殺",
+    "必ず儲かる",
+    "絶対治る",
+    "癌が消える",
+    "100%効果"
+  ],
+  "tts_risky_patterns": [
+    [
+      "(?<![ァ-ヴー])Tier(?![ァ-ヴー])",
+      "英字Tier"
+    ],
+    [
+      "(?m)^[^#\\[\\n][^\\n]*[A-Za-z]",
+      "英字の残り"
+    ],
+    [
+      "(?m)^[^#\\[\\n][^\\n]*\\d+\\.\\d+",
+      "小数（VOICEVOXの小数読み）"
+    ],
+    [
+      "咬合力",
+      "こうごうりょく誤読防止"
+    ],
+    [
+      "後脚",
+      "こうきゃく誤読防止"
+    ],
+    [
+      "栄養段階",
+      "えいようだんかい誤読防止"
+    ],
+    [
+      "実効耐久",
+      "じっこうたいきゅう誤読防止"
+    ],
+    [
+      "外因",
+      "がいいん誤読防止"
+    ]
+  ]
+}

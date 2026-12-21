@@ -1,0 +1,1316 @@
+{
+  "project": "11_gray_wolf",
+  "version": "v0_1",
+  "fps": 30,
+  "total_sec": 481.957,
+  "ratio_estimate": {
+    "real_video_pct": 90.1,
+    "diagram_pct": 9.9
+  },
+  "diagram_ranges": [
+    {
+      "id": "D1_weight_compare",
+      "startSec": 141.56,
+      "endSec": 152.5,
+      "label": "体重比較（オオカミ vs ヒグマ vs バイソン）"
+    },
+    {
+      "id": "D2_pack_success_chart",
+      "startSec": 165.28,
+      "endSec": 178.0,
+      "label": "狩猟成功率・最適頭数（エルク vs バイソン）"
+    },
+    {
+      "id": "D3_cascade_flow",
+      "startSec": 307.0,
+      "endSec": 320.0,
+      "label": "イエローストーン栄養段階カスケード"
+    },
+    {
+      "id": "D4_final_tier_board",
+      "startSec": 418.0,
+      "endSec": 430.0,
+      "label": "最終評価ボード（単体 79.5 → 群れ 88.5 S）"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "B01",
+      "chapter": "P1",
+      "start_sec": 0.3,
+      "end_sec": 8.076,
+      "diagram_id": null,
+      "cuts": [
+        {
+          "clip": "nps_wolf_01",
+          "src": "raw/nps_wolf_01.mp4",
+          "in_sec": 1.7,
+          "start_sec": 0.3,
+          "dur_sec": 3.8,
+          "credit": "NPS/Neal Herbert",
+          "topic": "wolf_pack"
+        },
+        {
+          "clip": "nps_wolf_03",
+          "src": "raw/nps_wolf_03.mp4",
+          "in_sec": 3.4,
+          "start_sec": 4.1,
+          "dur_sec": 3.8,
+          "credit": "NPS/Neal Herbert",
+          "topic": "wolf_pack"
+        },
+        {
+          "clip": "nps_wolf_04",
+          "src": "raw/nps_wolf_04.mp4",
+          "in_sec": 5.1,
+          "start_sec": 7.9,
+          "dur_sec": 0.176,
+          "credit": "NPS/Neal Herbert",
+          "topic": "wolf_pack"
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "chapter": "P1",
+      "start_sec": 8.496,
+      "end_sec": 17.732,
+      "diagram_id": null,
+      "cuts": [
+        {
+          "clip": "nps_wolf_01",
+          "src": "raw/nps_wolf_01.mp4",
+          "in_sec": 1.7,
+          "start_sec": 8.496,
+          "dur_sec": 3.8,
+          "credit": "NPS/Neal Herbert",
+          "topic": "wolf_close"
+        },
+        {
+          "clip": "nps_wolf_03",
+          "src": "raw/nps_wolf_03.mp4",
+          "in_sec": 3.4,
+          "start_sec": 12.296,
+          "dur_sec": 3.8,
+          "credit": "NPS/Neal Herbert",
+          "topic": "wolf_close"
+        },
+        {
+          "clip": "nps_wolf_04",
+          "src": "raw/nps_wolf_04.mp4",
+          "in_sec": 5.1,
+          "start_sec": 16.096,
+          "dur_sec": 1.636,
+          "credit": "NPS/Neal Herbert",
+          "topic": "wolf_close"
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "chapter": "P1",
+      "start_sec": 18.152,
+      "end_sec": 27.816,
+      "diagram_id": null,
+      "cuts": [
+        {
+          "clip": "nps_wolf_06",
+          "src": "raw/nps_wolf_06.mp4",
+          "in_sec": 1.7,
+          "start_sec": 18.152,
+          "dur_sec": 3.8,
+          "credit": "NPS/Neal Herbert",
+          "topic": "wolf_snow"
+        },
+        {
+          "clip": "px_wolf_04",
+          "src": "raw/px_wolf_04.mp4",
+          "in_sec": 3.4,
+          "start_sec": 21.952,
+          "dur_sec": 3.8,
+          "credit": "Nicky Pe / Pexels",
+          "topic": "wolf_snow"
+        },
+        {
+          "clip": "nps_wolf_06",
+          "src": "raw/nps_wolf_06.mp4",
+          "in_sec": 5.1,
+          "start_sec": 25.752,
+          "dur_sec": 2.064,
+          "credit": "NPS/Neal Herbert",
+          "topic": "wolf_snow"
+        }
+      ]
+    },
+    {
+      "id": "B04",
+      "chapter": "P1",
+      "start_sec": 28.236,
+      "end_sec": 39.415,
+      "diagram_id": null,
+      "cuts": [
+        {
+          "clip": "nps_wolf_05",
+          "src": "raw/nps_wolf_05.mp4",
+          "in_sec": 6.8,
+          "start_sec": 28.236,
+          "dur_sec": 5.8,
+          "credit": "NPS/Neal Herbert",
+          "topic": "wolf_pack"
+        },
+        {
+          "clip": "px_wolf_01",
+          "src": "raw/px_wolf_01.mp4",
+          "in_sec": 1.38,
+          "start_sec": 34.036,
+          "dur_sec": 5.379,
+          "credit": "Nicky Pe / Pexels",
+          "topic": "wolf_pack"
+        }
+      ]
+    },
+    {
+      "id": "B05",
+      "chapter": "P2",
+      "start_sec": 40.465,
+      "end_sec": 50.246,
+      "diagram_id": null,
+      "cuts": [
+        {
+          "clip": "nps_wolf_05",
+          "src": "raw/nps_wolf_05.mp4",
+          "in_sec": 6.8,
+          "start_sec": 40.465,
+          "dur_sec": 5.8,
+          "credit": "NPS/Neal Herbert",
+          "topic": "wolf_close"
+        },
+        {
+          "clip": "nps_wolf_06",
+          "src": "raw/nps_wolf_06.mp4",
+          "in_sec": 8.5,
+          "start_sec": 46.265,
+          "dur_sec": 3.981,
+          "credit": "NPS/Neal Herbert",
+          "topic": "wolf_close"
+        }
+      ]
+    },
+    {
+      "id": "B06",
+      "chapter": "P2",
+      "start_sec": 50.666,
+      "end_sec": 66.921,
+      "diagram_id": null,
+      "cuts": [
+        {
+          "clip": "nps_prey_11",
+          "src": "raw/nps_prey_11.mp4",
+          "in_sec": 1.7,
+          "start_sec": 50.666,
+          "dur_sec": 5.8,
+          "credit": "NPS/Neal Herbert",
+          "topic": "elk"
+        },
+        {
+          "clip": "px_elk_01",
+          "src": "raw/px_elk_01.mp4",
+          "in_sec": 3.4,
+          "start_sec": 56.466,
+          "dur_sec": 5.8,
+          "credit": "Ligden E / Pexels",
+          "topic": "elk"
+        },
+        {
+          "clip": "px_elk_02",
+          "src": "raw/px_elk_02.mp4",
+          "in_sec": 5.1,
+          "start_sec": 62.266,
+          "dur_sec": 4.655,
+          "credit": "Dean Diemert / Pexels",
+          "topic": "elk"
+        }
+      ]
+    },
+    {
+      "id": "B07",
+      "chapter": "P2",
+      "start_sec": 67.341,
+      "end_sec": 72.162,
+      "diagram_id": null,
+      "cuts": [
+        {
+          "clip": "px_wolf_01",
+          "src": "raw/px_wolf_01.mp4",
+          "in_sec": 2.52,
+          "start_sec": 67.341,
+          "dur_sec": 4.821,
+          "credit": "Nicky Pe / Pexels",
+          "topic": "wolf_close"
+        }
+      ]
+    },
+    {
+      "id": "B08",
+      "chapter": "P2",
+      "start_sec": 72.862,
+      "end_sec": 91.091,
+      "diagram_id": null,
+      "cuts": [
+        {
+          "clip": "px_wolf_02",
+          "src": "raw/px_wolf_02.mp4",
+          "in_sec": 10.2,
+          "start_sec": 72.862,
+          "dur_sec": 5.8,
+          "credit": "Nicky Pe / Pexels",
+          "topic": "wolf_pack"
+        },
+        {
+          "clip": "px_wolf_03",
+          "src": "raw/px_wolf_03.mp4",
+          "in_sec": 11.9,
+          "start_sec": 78.662,
+          "dur_sec": 5.8,
+          "credit": "Nicky Pe / Pexels",
+          "topic": "wolf_pack"
+        },
+        {
+          "clip": "nps_wolf_01",
+          "src": "raw/nps_wolf_01.mp4",
+          "in_sec": 5.9,
+          "start_sec": 84.462,
+          "dur_sec": 5.8,
+          "credit": "NPS/Neal Herbert",
+          "topic": "wolf_pack"
+        },
+        {
+          "clip": "nps_wolf_03",
+          "src": "raw/nps_wolf_03.mp4",
+          "in_sec": 4.63,
+          "start_sec": 90.262,
+          "dur_sec": 0.829,
+          "credit": "NPS/Neal Herbert",
+          "topic": "wolf_pack"
+        }
+      ]
+    },
+    {
+      "id": "B09",
+      "chapter": "P3",
+      "start_sec": 92.141,
+      "end_sec": 101.357,
+      "diagram_id": null,
+      "cuts": [
+        {
+          "clip": "nps_wolf_01",
+          "src": "raw/nps_wolf_01.mp4",
+          "in_sec": 1.7,
+          "start_sec": 92.141,
+          "dur_sec": 5.8,
+          "credit": "NPS/Neal Herbert",
+          "topic": "grizzly"
+        },
+        {
+          "clip": "nps_wolf_01",
+          "src": "raw/nps_wolf_01.mp4",
+          "in_sec": 3.4,
+          "start_sec": 97.941,
+          "dur_sec": 3.416,
+          "credit": "NPS/Neal Herbert",
+          "topic": "grizzly"
+        }
+      ]
+    },
+    {
+      "id": "B10",
+      "chapter": "P3",
+      "start_sec": 101.777,
+      "end_sec": 110.364,
+      "diagram_id": null,
+      "cuts": [
+        {
+          "clip": "nps_wolf_01",
+          "src": "raw/nps_wolf_01.mp4",
+          "in_sec": 5.1,
+          "start_sec": 101.777,
+          "dur_sec": 5.8,
+          "credit": "NPS/Neal Herbert",
+          "topic": "grizzly"
+        },
+        {
+          "clip": "nps_wolf_01",
+          "src": "raw/nps_wolf_01.mp4",
+          "in_sec": 6.8,
+          "start_sec": 107.577,
+          "dur_sec": 2.787,
+          "credit": "NPS/Neal Herbert",
+          "topic": "grizzly"
+        }
+      ]
+    },
+    {
+      "id": "B11",
+      "chapter": "P3",
+      "start_sec": 110.784,
+      "end_sec": 126.303,
+      "diagram_id": null,
+      "cuts": [
+        {
+          "clip": "nps_wolf_01",
+          "src": "raw/nps_wolf_01.mp4",
+          "in_sec": 0.8,
+          "start_sec": 110.784,
+          "dur_sec": 5.8,
+          "credit": "NPS/Neal Herbert",
+          "topic": "grizzly"
+        },
+        {
+          "clip": "nps_wolf_01",
+          "src": "raw/nps_wolf_01.mp4",
+          "in_sec": 2.5,
+          "start_sec": 116.584,
+          "dur_sec": 5.8,
+          "credit": "NPS/Neal Herbert",
+          "topic": "grizzly"
+        },
+        {
+          "clip": "nps_wolf_01",
+          "src": "raw/nps_wolf_01.mp4",
+          "in_sec": 2.32,
+          "start_sec": 122.384,
+          "dur_sec": 3.919,
+          "credit": "NPS/Neal Herbert",
+          "topic": "grizzly"
+        }
+      ]
+    },
+    {
+      "id": "B12",
+      "chapter": "P3",
+      "start_sec": 126.723,
+      "end_sec": 134.541,
+      "diagram_id": null,
+      "cuts": [
+        {
+          "clip": "px_wolf_02",
+          "src": "raw/px_wolf_02.mp4",
+          "in_sec": 11.9,
+          "start_sec": 126.723,
+          "dur_sec": 5.8,
+          "credit": "Nicky Pe / Pexels",
+          "topic": "wolf_close"
+        },
+        {
+          "clip": "px_wolf_03",
+          "src": "raw/px_wolf_03.mp4",
+          "in_sec": 13.6,
+          "start_sec": 132.523,
+          "dur_sec": 2.018,
+          "credit": "Nicky Pe / Pexels",
+          "topic": "wolf_close"
+        }
+      ]
+    },
+    {
+      "id": "B13",
+      "chapter": "P3",
+      "start_sec": 135.241,
+      "end_sec": 140.863,
+      "diagram_id": null,
+      "cuts": [
+        {
+          "clip": "nps_wolf_04",
+          "src": "raw/nps_wolf_04.mp4",
+          "in_sec": 17.0,
+          "start_sec": 135.241,
+          "dur_sec": 5.622,
+          "credit": "NPS/Neal Herbert",
+          "topic": "wolf_pack"
+        }
+      ]
+    },
+    {
+      "id": "B14",
+      "chapter": "P3",
+      "start_sec": 141.563,
+      "end_sec": 149.328,
+      "diagram_id": "D1_weight_compare",
+      "cuts": [
+        {
+          "clip": "nps_prey_04",
+          "src": "raw/nps_prey_04.mp4",
+          "in_sec": 1.7,
+          "start_sec": 141.563,
+          "dur_sec": 5.8,
+          "credit": "NPS/Neal Herbert",
+          "topic": "bison"
+        },
+        {
+          "clip": "nps_prey_05",
+          "src": "raw/nps_prey_05.mp4",
+          "in_sec": 3.4,
+          "start_sec": 147.363,
+          "dur_sec": 1.965,
+          "credit": "NPS/Neal Herbert",
+          "topic": "bison"
+        }
+      ]
+    },
+    {
+      "id": "B15",
+      "chapter": "P3",
+      "start_sec": 149.748,
+      "end_sec": 164.584,
+      "diagram_id": null,
+      "cuts": [
+        {
+          "clip": "px_elk_03",
+          "src": "raw/px_elk_03.mp4",
+          "in_sec": 0.1,
+          "start_sec": 149.748,
+          "dur_sec": 5.8,
+          "credit": "AP Vibes / Pexels",
+          "topic": "elk"
+        },
+        {
+          "clip": "nps_prey_11",
+          "src": "raw/nps_prey_11.mp4",
+          "in_sec": 8.5,
+          "start_sec": 155.548,
+          "dur_sec": 5.8,
+          "credit": "NPS/Neal Herbert",
+          "topic": "elk"
+        },
+        {
+          "clip": "px_elk_01",
+          "src": "raw/px_elk_01.mp4",
+          "in_sec": 10.2,
+          "start_sec": 161.348,
+          "dur_sec": 3.236,
+          "credit": "Ligden E / Pexels",
+          "topic": "elk"
+        }
+      ]
+    },
+    {
+      "id": "B16",
+      "chapter": "P3",
+      "start_sec": 165.284,
+      "end_sec": 184.569,
+      "diagram_id": "D2_pack_success_chart",
+      "cuts": [
+        {
+          "clip": "nps_prey_07",
+          "src": "raw/nps_prey_07.mp4",
+          "in_sec": 5.1,
+          "start_sec": 165.284,
+          "dur_sec": 5.8,
+          "credit": "NPS/Neal Herbert",
+          "topic": "bison"
+        },
+        {
+          "clip": "px_bison_01",
+          "src": "raw/px_bison_01.mp4",
+          "in_sec": 6.8,
+          "start_sec": 171.084,
+          "dur_sec": 5.8,
+          "credit": "John Foster Rossi / Pexels",
+          "topic": "bison"
+        },
+        {
+          "clip": "px_bison_02",
+          "src": "raw/px_bison_02.mp4",
+          "in_sec": 0.4,
+          "start_sec": 176.884,
+          "dur_sec": 5.8,
+          "credit": "Roger Holzberg / Pexels",
+          "topic": "bison"
+        },
+        {
+          "clip": "px_bison_03",
+          "src": "raw/px_bison_03.mp4",
+          "in_sec": 2.97,
+          "start_sec": 182.684,
+          "dur_sec": 1.885,
+          "credit": "David Solce / Pexels",
+          "topic": "bison"
+        }
+      ]
+    },
+    {
+      "id": "B17",
+      "chapter": "P3",
+      "start_sec": 184.989,
+      "end_sec": 197.843,
+      "diagram_id": null,
+      "cuts": [
+        {
+          "clip": "nps_prey_04",
+          "src": "raw/nps_prey_04.mp4",
+          "in_sec": 11.9,
+          "start_sec": 184.989,
+          "dur_sec": 5.8,
+          "credit": "NPS/Neal Herbert",
+          "topic": "bison"
+        },
+        {
+          "clip": "nps_prey_05",
+          "src": "raw/nps_prey_05.mp4",
+          "in_sec": 13.6,
+          "start_sec": 190.789,
+          "dur_sec": 5.8,
+          "credit": "NPS/Neal Herbert",
+          "topic": "bison"
+        },
+        {
+          "clip": "nps_prey_07",
+          "src": "raw/nps_prey_07.mp4",
+          "in_sec": 15.3,
+          "start_sec": 196.589,
+          "dur_sec": 1.254,
+          "credit": "NPS/Neal Herbert",
+          "topic": "bison"
+        }
+      ]
+    },
+    {
+      "id": "B18",
+      "chapter": "P3",
+      "start_sec": 198.263,
+      "end_sec": 208.844,
+      "diagram_id": null,
+      "cuts": [
+        {
+          "clip": "nps_wolf_05",
+          "src": "raw/nps_wolf_05.mp4",
+          "in_sec": 3.0,
+          "start_sec": 198.263,
+          "dur_sec": 5.8,
+          "credit": "NPS/Neal Herbert",
+          "topic": "wolf_pack"
+        },
+        {
+          "clip": "px_wolf_01",
+          "src": "raw/px_wolf_01.mp4",
+          "in_sec": 4.96,
+          "start_sec": 204.063,
+          "dur_sec": 4.781,
+          "credit": "Nicky Pe / Pexels",
+          "topic": "wolf_pack"
+        }
+      ]
+    },
+    {
+      "id": "B19",
+      "chapter": "P4",
+      "start_sec": 209.894,
+      "end_sec": 217.841,
+      "diagram_id": null,
+      "cuts": [
+        {
+          "clip": "px_wolf_04",
+          "src": "raw/px_wolf_04.mp4",
+          "in_sec": 6.8,
+          "start_sec": 209.894,
+          "dur_sec": 5.8,
+          "credit": "Nicky Pe / Pexels",
+          "topic": "wolf_snow"
+        },
+        {
+          "clip": "nps_wolf_06",
+          "src": "raw/nps_wolf_06.mp4",
+          "in_sec": 8.5,
+          "start_sec": 215.694,
+          "dur_sec": 2.147,
+          "credit": "NPS/Neal Herbert",
+          "topic": "wolf_snow"
+        }
+      ]
+    },
+    {
+      "id": "B20",
+      "chapter": "P4",
+      "start_sec": 218.261,
+      "end_sec": 230.815,
+      "diagram_id": null,
+      "cuts": [
+        {
+          "clip": "px_wolf_02",
+          "src": "raw/px_wolf_02.mp4",
+          "in_sec": 8.4,
+          "start_sec": 218.261,
+          "dur_sec": 5.8,
+          "credit": "Nicky Pe / Pexels",
+          "topic": "wolf_pack"
+        },
+        {
+          "clip": "px_wolf_03",
+          "src": "raw/px_wolf_03.mp4",
+          "in_sec": 0.1,
+          "start_sec": 224.061,
+          "dur_sec": 5.8,
+          "credit": "Nicky Pe / Pexels",
+          "topic": "wolf_pack"
+        },
+        {
+          "clip": "nps_wolf_01",
+          "src": "raw/nps_wolf_01.mp4",
+          "in_sec": 0.41,
+          "start_sec": 229.861,
+          "dur_sec": 0.954,
+          "credit": "NPS/Neal Herbert",
+          "topic": "wolf_pack"
+        }
+      ]
+    },
+    {
+      "id": "B21",
+      "chapter": "P4",
+      "start_sec": 231.235,
+      "end_sec": 247.373,
+      "diagram_id": null,
+      "cuts": [
+        {
+          "clip": "px_elk_02",
+          "src": "raw/px_elk_02.mp4",
+          "in_sec": 11.9,
+          "start_sec": 231.235,
+          "dur_sec": 5.8,
+          "credit": "Dean Diemert / Pexels",
+          "topic": "elk"
+        },
+        {
+          "clip": "px_elk_03",
+          "src": "raw/px_elk_03.mp4",
+          "in_sec": 0.2,
+          "start_sec": 237.035,
+          "dur_sec": 5.8,
+          "credit": "AP Vibes / Pexels",
+          "topic": "elk"
+        },
+        {
+          "clip": "nps_prey_11",
+          "src": "raw/nps_prey_11.mp4",
+          "in_sec": 15.3,
+          "start_sec": 242.835,
+          "dur_sec": 4.538,
+          "credit": "NPS/Neal Herbert",
+          "topic": "elk"
+        }
+      ]
+    },
+    {
+      "id": "B22",
+      "chapter": "P4",
+      "start_sec": 247.793,
+      "end_sec": 254.459,
+      "diagram_id": null,
+      "cuts": [
+        {
+          "clip": "nps_wolf_03",
+          "src": "raw/nps_wolf_03.mp4",
+          "in_sec": 4.4,
+          "start_sec": 247.793,
+          "dur_sec": 5.8,
+          "credit": "NPS/Neal Herbert",
+          "topic": "wolf_pack"
+        },
+        {
+          "clip": "nps_wolf_04",
+          "src": "raw/nps_wolf_04.mp4",
+          "in_sec": 1.27,
+          "start_sec": 253.593,
+          "dur_sec": 0.866,
+          "credit": "NPS/Neal Herbert",
+          "topic": "wolf_pack"
+        }
+      ]
+    },
+    {
+      "id": "B23",
+      "chapter": "P4",
+      "start_sec": 254.879,
+      "end_sec": 266.783,
+      "diagram_id": null,
+      "cuts": [
+        {
+          "clip": "px_wolf_04",
+          "src": "raw/px_wolf_04.mp4",
+          "in_sec": 15.3,
+          "start_sec": 254.879,
+          "dur_sec": 5.8,
+          "credit": "Nicky Pe / Pexels",
+          "topic": "wolf_close"
+        },
+        {
+          "clip": "px_wolf_05",
+          "src": "raw/px_wolf_05.mp4",
+          "in_sec": 8.3,
+          "start_sec": 260.679,
+          "dur_sec": 5.8,
+          "credit": "Nicky Pe / Pexels",
+          "topic": "wolf_close"
+        },
+        {
+          "clip": "px_wolf_06",
+          "src": "raw/px_wolf_06.mp4",
+          "in_sec": 5.5,
+          "start_sec": 266.479,
+          "dur_sec": 0.304,
+          "credit": "Nicky Pe / Pexels",
+          "topic": "wolf_close"
+        }
+      ]
+    },
+    {
+      "id": "B24",
+      "chapter": "P4",
+      "start_sec": 267.203,
+      "end_sec": 279.353,
+      "diagram_id": null,
+      "cuts": [
+        {
+          "clip": "nps_wolf_05",
+          "src": "raw/nps_wolf_05.mp4",
+          "in_sec": 14.9,
+          "start_sec": 267.203,
+          "dur_sec": 5.8,
+          "credit": "NPS/Neal Herbert",
+          "topic": "wolf_pack"
+        },
+        {
+          "clip": "px_wolf_01",
+          "src": "raw/px_wolf_01.mp4",
+          "in_sec": 5.5,
+          "start_sec": 273.003,
+          "dur_sec": 5.8,
+          "credit": "Nicky Pe / Pexels",
+          "topic": "wolf_pack"
+        },
+        {
+          "clip": "px_wolf_02",
+          "src": "raw/px_wolf_02.mp4",
+          "in_sec": 15.05,
+          "start_sec": 278.803,
+          "dur_sec": 0.55,
+          "credit": "Nicky Pe / Pexels",
+          "topic": "wolf_pack"
+        }
+      ]
+    },
+    {
+      "id": "B25",
+      "chapter": "P4",
+      "start_sec": 279.773,
+      "end_sec": 295.783,
+      "diagram_id": null,
+      "cuts": [
+        {
+          "clip": "px_wolf_03",
+          "src": "raw/px_wolf_03.mp4",
+          "in_sec": 12.0,
+          "start_sec": 279.773,
+          "dur_sec": 5.8,
+          "credit": "Nicky Pe / Pexels",
+          "topic": "wolf_pack"
+        },
+        {
+          "clip": "nps_wolf_01",
+          "src": "raw/nps_wolf_01.mp4",
+          "in_sec": 6.6,
+          "start_sec": 285.573,
+          "dur_sec": 5.8,
+          "credit": "NPS/Neal Herbert",
+          "topic": "wolf_pack"
+        },
+        {
+          "clip": "nps_wolf_03",
+          "src": "raw/nps_wolf_03.mp4",
+          "in_sec": 3.65,
+          "start_sec": 291.373,
+          "dur_sec": 4.41,
+          "credit": "NPS/Neal Herbert",
+          "topic": "wolf_pack"
+        }
+      ]
+    },
+    {
+      "id": "B26",
+      "chapter": "P5",
+      "start_sec": 296.833,
+      "end_sec": 306.455,
+      "diagram_id": null,
+      "cuts": [
+        {
+          "clip": "nps_wolf_03",
+          "src": "raw/nps_wolf_03.mp4",
+          "in_sec": 1.7,
+          "start_sec": 296.833,
+          "dur_sec": 5.8,
+          "credit": "NPS/Neal Herbert",
+          "topic": "river"
+        },
+        {
+          "clip": "nps_wolf_04",
+          "src": "raw/nps_wolf_04.mp4",
+          "in_sec": 3.4,
+          "start_sec": 302.633,
+          "dur_sec": 3.822,
+          "credit": "NPS/Neal Herbert",
+          "topic": "river"
+        }
+      ]
+    },
+    {
+      "id": "B27",
+      "chapter": "P5",
+      "start_sec": 306.875,
+      "end_sec": 320.091,
+      "diagram_id": "D3_cascade_flow",
+      "cuts": [
+        {
+          "clip": "px_elk_01",
+          "src": "raw/px_elk_01.mp4",
+          "in_sec": 5.3,
+          "start_sec": 306.875,
+          "dur_sec": 5.8,
+          "credit": "Ligden E / Pexels",
+          "topic": "elk"
+        },
+        {
+          "clip": "px_elk_02",
+          "src": "raw/px_elk_02.mp4",
+          "in_sec": 18.7,
+          "start_sec": 312.675,
+          "dur_sec": 5.8,
+          "credit": "Dean Diemert / Pexels",
+          "topic": "elk"
+        },
+        {
+          "clip": "px_elk_03",
+          "src": "raw/px_elk_03.mp4",
+          "in_sec": 9.52,
+          "start_sec": 318.475,
+          "dur_sec": 1.616,
+          "credit": "AP Vibes / Pexels",
+          "topic": "elk"
+        }
+      ]
+    },
+    {
+      "id": "B28",
+      "chapter": "P5",
+      "start_sec": 320.511,
+      "end_sec": 332.233,
+      "diagram_id": null,
+      "cuts": [
+        {
+          "clip": "px_beaver_01",
+          "src": "raw/px_beaver_01.mp4",
+          "in_sec": 1.7,
+          "start_sec": 320.511,
+          "dur_sec": 5.8,
+          "credit": "Petr Ganaj / Pexels",
+          "topic": "beaver"
+        },
+        {
+          "clip": "px_beaver_01",
+          "src": "raw/px_beaver_01.mp4",
+          "in_sec": 3.4,
+          "start_sec": 326.311,
+          "dur_sec": 5.8,
+          "credit": "Petr Ganaj / Pexels",
+          "topic": "beaver"
+        }
+      ]
+    },
+    {
+      "id": "B29",
+      "chapter": "P5",
+      "start_sec": 332.933,
+      "end_sec": 350.235,
+      "diagram_id": null,
+      "cuts": [
+        {
+          "clip": "nps_wolf_05",
+          "src": "raw/nps_wolf_05.mp4",
+          "in_sec": 5.1,
+          "start_sec": 332.933,
+          "dur_sec": 5.8,
+          "credit": "NPS/Neal Herbert",
+          "topic": "river"
+        },
+        {
+          "clip": "nps_prey_05",
+          "src": "raw/nps_prey_05.mp4",
+          "in_sec": 6.8,
+          "start_sec": 338.733,
+          "dur_sec": 5.8,
+          "credit": "NPS/Neal Herbert",
+          "topic": "river"
+        },
+        {
+          "clip": "px_river_01",
+          "src": "raw/px_river_01.mp4",
+          "in_sec": 0.9,
+          "start_sec": 344.533,
+          "dur_sec": 5.702,
+          "credit": "Physical Pixel / Pexels",
+          "topic": "river"
+        }
+      ]
+    },
+    {
+      "id": "B30",
+      "chapter": "P5",
+      "start_sec": 350.655,
+      "end_sec": 364.157,
+      "diagram_id": null,
+      "cuts": [
+        {
+          "clip": "nps_wolf_04",
+          "src": "raw/nps_wolf_04.mp4",
+          "in_sec": 18.1,
+          "start_sec": 350.655,
+          "dur_sec": 5.8,
+          "credit": "NPS/Neal Herbert",
+          "topic": "wolf_pack"
+        },
+        {
+          "clip": "nps_wolf_05",
+          "src": "raw/nps_wolf_05.mp4",
+          "in_sec": 11.1,
+          "start_sec": 356.455,
+          "dur_sec": 5.8,
+          "credit": "NPS/Neal Herbert",
+          "topic": "wolf_pack"
+        },
+        {
+          "clip": "px_wolf_01",
+          "src": "raw/px_wolf_01.mp4",
+          "in_sec": 1.81,
+          "start_sec": 362.255,
+          "dur_sec": 1.902,
+          "credit": "Nicky Pe / Pexels",
+          "topic": "wolf_pack"
+        }
+      ]
+    },
+    {
+      "id": "B31",
+      "chapter": "P5",
+      "start_sec": 364.857,
+      "end_sec": 371.545,
+      "diagram_id": null,
+      "cuts": [
+        {
+          "clip": "px_wolf_04",
+          "src": "raw/px_wolf_04.mp4",
+          "in_sec": 10.2,
+          "start_sec": 364.857,
+          "dur_sec": 5.8,
+          "credit": "Nicky Pe / Pexels",
+          "topic": "wolf_snow"
+        },
+        {
+          "clip": "nps_wolf_06",
+          "src": "raw/nps_wolf_06.mp4",
+          "in_sec": 11.9,
+          "start_sec": 370.657,
+          "dur_sec": 0.888,
+          "credit": "NPS/Neal Herbert",
+          "topic": "wolf_snow"
+        }
+      ]
+    },
+    {
+      "id": "B32",
+      "chapter": "P5",
+      "start_sec": 371.965,
+      "end_sec": 386.899,
+      "diagram_id": null,
+      "cuts": [
+        {
+          "clip": "px_wolf_02",
+          "src": "raw/px_wolf_02.mp4",
+          "in_sec": 4.8,
+          "start_sec": 371.965,
+          "dur_sec": 5.8,
+          "credit": "Nicky Pe / Pexels",
+          "topic": "wolf_pack"
+        },
+        {
+          "clip": "px_wolf_03",
+          "src": "raw/px_wolf_03.mp4",
+          "in_sec": 0.2,
+          "start_sec": 377.765,
+          "dur_sec": 5.8,
+          "credit": "Nicky Pe / Pexels",
+          "topic": "wolf_pack"
+        },
+        {
+          "clip": "nps_wolf_01",
+          "src": "raw/nps_wolf_01.mp4",
+          "in_sec": 8.64,
+          "start_sec": 383.565,
+          "dur_sec": 3.334,
+          "credit": "NPS/Neal Herbert",
+          "topic": "wolf_pack"
+        }
+      ]
+    },
+    {
+      "id": "B33",
+      "chapter": "P5",
+      "start_sec": 387.599,
+      "end_sec": 402.799,
+      "diagram_id": null,
+      "cuts": [
+        {
+          "clip": "nps_wolf_03",
+          "src": "raw/nps_wolf_03.mp4",
+          "in_sec": 5.4,
+          "start_sec": 387.599,
+          "dur_sec": 5.8,
+          "credit": "NPS/Neal Herbert",
+          "topic": "wolf_pack"
+        },
+        {
+          "clip": "nps_wolf_04",
+          "src": "raw/nps_wolf_04.mp4",
+          "in_sec": 7.3,
+          "start_sec": 393.399,
+          "dur_sec": 5.8,
+          "credit": "NPS/Neal Herbert",
+          "topic": "wolf_pack"
+        },
+        {
+          "clip": "nps_wolf_05",
+          "src": "raw/nps_wolf_05.mp4",
+          "in_sec": 0.7,
+          "start_sec": 399.199,
+          "dur_sec": 3.6,
+          "credit": "NPS/Neal Herbert",
+          "topic": "wolf_pack"
+        }
+      ]
+    },
+    {
+      "id": "B34",
+      "chapter": "P5",
+      "start_sec": 403.219,
+      "end_sec": 414.428,
+      "diagram_id": null,
+      "cuts": [
+        {
+          "clip": "px_wolf_07",
+          "src": "raw/px_wolf_07.mp4",
+          "in_sec": 1.7,
+          "start_sec": 403.219,
+          "dur_sec": 5.8,
+          "credit": "Nicky Pe / Pexels",
+          "topic": "wolf_close"
+        },
+        {
+          "clip": "px_wolf_08",
+          "src": "raw/px_wolf_08.mp4",
+          "in_sec": 3.92,
+          "start_sec": 409.019,
+          "dur_sec": 5.409,
+          "credit": "Nicky Pe / Pexels",
+          "topic": "wolf_close"
+        }
+      ]
+    },
+    {
+      "id": "B35",
+      "chapter": "P6",
+      "start_sec": 415.478,
+      "end_sec": 417.515,
+      "diagram_id": null,
+      "cuts": [
+        {
+          "clip": "px_wolf_04",
+          "src": "raw/px_wolf_04.mp4",
+          "in_sec": 13.6,
+          "start_sec": 415.478,
+          "dur_sec": 2.037,
+          "credit": "Nicky Pe / Pexels",
+          "topic": "wolf_snow"
+        }
+      ]
+    },
+    {
+      "id": "B36",
+      "chapter": "P6",
+      "start_sec": 417.935,
+      "end_sec": 437.583,
+      "diagram_id": "D4_final_tier_board",
+      "cuts": [
+        {
+          "clip": "px_wolf_01",
+          "src": "raw/px_wolf_01.mp4",
+          "in_sec": 2.5,
+          "start_sec": 417.935,
+          "dur_sec": 5.8,
+          "credit": "Nicky Pe / Pexels",
+          "topic": "wolf_pack"
+        },
+        {
+          "clip": "px_wolf_02",
+          "src": "raw/px_wolf_02.mp4",
+          "in_sec": 3.0,
+          "start_sec": 423.735,
+          "dur_sec": 5.8,
+          "credit": "Nicky Pe / Pexels",
+          "topic": "wolf_pack"
+        },
+        {
+          "clip": "px_wolf_03",
+          "src": "raw/px_wolf_03.mp4",
+          "in_sec": 12.1,
+          "start_sec": 429.535,
+          "dur_sec": 5.8,
+          "credit": "Nicky Pe / Pexels",
+          "topic": "wolf_pack"
+        },
+        {
+          "clip": "nps_wolf_01",
+          "src": "raw/nps_wolf_01.mp4",
+          "in_sec": 4.94,
+          "start_sec": 435.335,
+          "dur_sec": 2.248,
+          "credit": "NPS/Neal Herbert",
+          "topic": "wolf_pack"
+        }
+      ]
+    },
+    {
+      "id": "B37",
+      "chapter": "P6",
+      "start_sec": 438.003,
+      "end_sec": 449.758,
+      "diagram_id": null,
+      "cuts": [
+        {
+          "clip": "nps_wolf_06",
+          "src": "raw/nps_wolf_06.mp4",
+          "in_sec": 4.6,
+          "start_sec": 438.003,
+          "dur_sec": 5.8,
+          "credit": "NPS/Neal Herbert",
+          "topic": "wolf_snow"
+        },
+        {
+          "clip": "px_wolf_04",
+          "src": "raw/px_wolf_04.mp4",
+          "in_sec": 17.0,
+          "start_sec": 443.803,
+          "dur_sec": 5.8,
+          "credit": "Nicky Pe / Pexels",
+          "topic": "wolf_snow"
+        },
+        {
+          "clip": "nps_wolf_06",
+          "src": "raw/nps_wolf_06.mp4",
+          "in_sec": 2.36,
+          "start_sec": 449.603,
+          "dur_sec": 0.155,
+          "credit": "NPS/Neal Herbert",
+          "topic": "wolf_snow"
+        }
+      ]
+    },
+    {
+      "id": "B38",
+      "chapter": "P6",
+      "start_sec": 450.178,
+      "end_sec": 462.018,
+      "diagram_id": null,
+      "cuts": [
+        {
+          "clip": "nps_wolf_03",
+          "src": "raw/nps_wolf_03.mp4",
+          "in_sec": 0.2,
+          "start_sec": 450.178,
+          "dur_sec": 5.8,
+          "credit": "NPS/Neal Herbert",
+          "topic": "wolf_pack"
+        },
+        {
+          "clip": "nps_wolf_04",
+          "src": "raw/nps_wolf_04.mp4",
+          "in_sec": 19.2,
+          "start_sec": 455.978,
+          "dur_sec": 5.8,
+          "credit": "NPS/Neal Herbert",
+          "topic": "wolf_pack"
+        },
+        {
+          "clip": "nps_wolf_05",
+          "src": "raw/nps_wolf_05.mp4",
+          "in_sec": 2.52,
+          "start_sec": 461.778,
+          "dur_sec": 0.24,
+          "credit": "NPS/Neal Herbert",
+          "topic": "wolf_pack"
+        }
+      ]
+    },
+    {
+      "id": "B39",
+      "chapter": "P6",
+      "start_sec": 462.438,
+      "end_sec": 470.385,
+      "diagram_id": null,
+      "cuts": [
+        {
+          "clip": "px_wolf_04",
+          "src": "raw/px_wolf_04.mp4",
+          "in_sec": 20.4,
+          "start_sec": 462.438,
+          "dur_sec": 5.8,
+          "credit": "Nicky Pe / Pexels",
+          "topic": "wolf_snow"
+        },
+        {
+          "clip": "nps_wolf_06",
+          "src": "raw/nps_wolf_06.mp4",
+          "in_sec": 7.75,
+          "start_sec": 468.238,
+          "dur_sec": 2.147,
+          "credit": "NPS/Neal Herbert",
+          "topic": "wolf_snow"
+        }
+      ]
+    },
+    {
+      "id": "B40",
+      "chapter": "P6",
+      "start_sec": 470.805,
+      "end_sec": 480.757,
+      "diagram_id": null,
+      "cuts": [
+        {
+          "clip": "nps_wolf_01",
+          "src": "raw/nps_wolf_01.mp4",
+          "in_sec": 5.9,
+          "start_sec": 470.805,
+          "dur_sec": 5.8,
+          "credit": "NPS/Neal Herbert",
+          "topic": "grizzly"
+        },
+        {
+          "clip": "nps_wolf_01",
+          "src": "raw/nps_wolf_01.mp4",
+          "in_sec": 5.95,
+          "start_sec": 476.605,
+          "dur_sec": 4.152,
+          "credit": "NPS/Neal Herbert",
+          "topic": "grizzly"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "project": "11_gray_wolf",
+  "fps": 30,
+  "totalSec": 481.96,
+  "diagramRanges": [
+    { "id": "D1_weight_compare", "startSec": 141.56, "endSec": 152.5, "label": "体重比較（オオカミ vs ヒグマ vs バイソン）" },
+    { "id": "D2_pack_success_chart", "startSec": 165.28, "endSec": 178.0, "label": "狩猟成功率・最適頭数（エルク vs バイソン）" },
+    { "id": "D3_cascade_flow", "startSec": 307.0, "endSec": 320.0, "label": "イエローストーン栄養段階カスケード" },
+    { "id": "D4_final_tier_board", "startSec": 418.0, "endSec": 430.0, "label": "最終評価ボード（単体 79.5 → 群れ 88.5 S）" }
+  ],
+  "silenceBreaks": [
+    { "startSec": 91.6, "durationSec": 0.45, "muteAmbience": true },
+    { "startSec": 141.0, "durationSec": 0.45, "muteAmbience": true },
+    { "startSec": 296.3, "durationSec": 0.45, "muteAmbience": true },
+    { "startSec": 364.3, "durationSec": 0.45, "muteAmbience": true },
+    { "startSec": 414.9, "durationSec": 0.45, "muteAmbience": true }
+  ],
+  "overlays": [
+    { "id": "ov_01", "type": "action_hud", "variant": "badge", "startSec": 1.2, "durationSec": 3.5, "badgeText": "単体 B? / 群れ S?", "accent": "amber", "anchor": "top-right", "sfx": "notify" },
+    { "id": "ov_02", "type": "stat_pop", "startSec": 8.8, "durationSec": 3.2, "label": "成獣体重", "value": "30-60kg", "ratio": 0.25, "accent": "cyan", "anchor": "top-left", "sfx": "notify" },
+    { "id": "ov_03", "type": "skill_toast", "startSec": 15.2, "durationSec": 2.6, "tag": "DEBUFF", "title": "タイマン不利", "accent": "rose", "anchor": "top-left", "sfx": "debuff" },
+    { "id": "ov_04", "type": "stat_pop", "startSec": 34.5, "durationSec": 3.5, "label": "評価ルール", "value": "火力・体格・機動・知能", "accent": "cyan", "anchor": "top-right", "sfx": "notify" },
+    { "id": "ov_05", "type": "stat_pop", "startSec": 40.8, "durationSec": 3.8, "label": "PHY 体格", "value": "68", "ratio": 0.68, "accent": "amber", "anchor": "top-left", "sfx": "notify" },
+    { "id": "ov_06", "type": "stat_pop", "startSec": 51.0, "durationSec": 3.5, "label": "HNT 単体火力", "value": "72", "ratio": 0.72, "accent": "amber", "anchor": "top-left", "sfx": "notify" },
+    { "id": "ov_07", "type": "stat_pop", "startSec": 60.5, "durationSec": 3.6, "label": "ソロ対エルク", "value": "成功率 約2%", "ratio": 0.02, "accent": "rose", "anchor": "top-right", "sfx": "debuff" },
+    { "id": "ov_08", "type": "stat_pop", "startSec": 74.0, "durationSec": 3.5, "label": "MOB 機動持久", "value": "90", "ratio": 0.90, "accent": "emerald", "anchor": "top-left", "sfx": "buff" },
+    { "id": "ov_09", "type": "stat_pop", "startSec": 83.0, "durationSec": 3.5, "label": "最高時速", "value": "50-60km", "ratio": 0.75, "accent": "cyan", "anchor": "top-right", "sfx": "notify" },
+    { "id": "ov_10", "type": "action_hud", "variant": "hp_pair", "startSec": 93.0, "durationSec": 3.8, "leftName": "オオカミ", "leftHp": 0.42, "rightName": "ヒグマ", "rightHp": 0.95, "accent": "rose", "anchor": "top-right", "sfx": "impact" },
+    { "id": "ov_11", "type": "stat_pop", "startSec": 114.5, "durationSec": 3.8, "label": "強奪後の遅延", "value": "+約7.5時間", "accent": "rose", "anchor": "top-left", "sfx": "debuff" },
+    { "id": "ov_12", "type": "action_hud", "variant": "badge", "startSec": 135.8, "durationSec": 3.5, "badgeText": "パーティ編成解禁", "accent": "emerald", "anchor": "top-right", "sfx": "buff" },
+    { "id": "ov_13", "type": "stat_pop", "startSec": 154.0, "durationSec": 3.5, "label": "対エルク効率", "value": "4頭で頭打ち", "accent": "amber", "anchor": "top-left", "sfx": "notify" },
+    { "id": "ov_14", "type": "stat_pop", "startSec": 179.0, "durationSec": 3.5, "label": "対バイソン最適", "value": "9-13頭以上", "accent": "emerald", "anchor": "top-right", "sfx": "buff" },
+    { "id": "ov_15", "type": "skill_toast", "startSec": 186.0, "durationSec": 3.5, "tag": "ACTIVE", "title": "3役シフト連携", "accent": "cyan", "anchor": "top-left", "sfx": "buff" },
+    { "id": "ov_16", "type": "stat_pop", "startSec": 199.0, "durationSec": 3.6, "label": "HNT 群れ火力", "value": "72 → 92", "ratio": 0.92, "accent": "emerald", "anchor": "top-right", "sfx": "buff" },
+    { "id": "ov_17", "type": "skill_toast", "startSec": 210.5, "durationSec": 3.5, "tag": "PASSIVE", "title": "異次元の持久追走", "accent": "cyan", "anchor": "top-left", "sfx": "notify" },
+    { "id": "ov_18", "type": "stat_pop", "startSec": 220.0, "durationSec": 3.5, "label": "1日の移動距離", "value": "20-50km+", "accent": "emerald", "anchor": "top-right", "sfx": "notify" },
+    { "id": "ov_19", "type": "skill_toast", "startSec": 248.5, "durationSec": 3.5, "tag": "PASSIVE", "title": "家族ユニット社会", "accent": "amber", "anchor": "top-left", "sfx": "notify" },
+    { "id": "ov_20", "type": "action_hud", "variant": "badge", "startSec": 258.0, "durationSec": 3.5, "badgeText": "アルファ説は誤解", "accent": "rose", "anchor": "top-right", "sfx": "debuff" },
+    { "id": "ov_21", "type": "stat_pop", "startSec": 297.5, "durationSec": 3.5, "label": "再導入開始", "value": "1995年", "accent": "cyan", "anchor": "top-left", "sfx": "notify" },
+    { "id": "ov_22", "type": "action_hud", "variant": "badge", "startSec": 333.8, "durationSec": 3.8, "badgeText": "2024年研究の留保", "accent": "amber", "anchor": "top-right", "sfx": "notify" },
+    { "id": "ov_23", "type": "stat_pop", "startSec": 374.0, "durationSec": 3.8, "label": "自然死因トップ", "value": "同種間 50%超", "ratio": 0.52, "accent": "rose", "anchor": "top-left", "sfx": "impact" },
+    { "id": "ov_24", "type": "stat_pop", "startSec": 389.0, "durationSec": 3.5, "label": "抗争の致死率", "value": "10%未満", "ratio": 0.1, "accent": "amber", "anchor": "top-right", "sfx": "notify" },
+    { "id": "ov_25", "type": "stat_pop", "startSec": 438.5, "durationSec": 3.5, "label": "外因ペナルティ", "value": "該当なし", "accent": "emerald", "anchor": "top-left", "sfx": "buff" },
+    { "id": "ov_26", "type": "action_hud", "variant": "badge", "startSec": 451.0, "durationSec": 3.8, "badgeText": "タクティカル指揮官", "accent": "emerald", "anchor": "top-right", "sfx": "buff" }
+  ]
+}
