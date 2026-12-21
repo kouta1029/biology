@@ -23,6 +23,8 @@ import { GamifyLookDevComposition } from "./GamifyLookDev";
 import { BrownBearKitPreview } from "./BrownBearKitPreview";
 import { BrownBearFullDocumentaryComposition } from "./BrownBearFullDocumentary";
 import { GrayWolfChapter1 } from "./GrayWolfChapter1";
+import { GrayWolfFull } from "./GrayWolfFull";
+import grayWolfFullData from "../data/grayWolfFullData.json";
 import brownBearTimeline from "../data/brownBearTimeline.json";
 import { DeepseaTierFullDocumentaryComposition } from "./DeepseaTierFullDocumentary";
 import { DeepseaTierShortsComposition } from "./DeepseaTierShorts";
@@ -471,6 +473,14 @@ export const RemotionRoot: React.FC = () => {
         id="GrayWolf-Chapter1"
         component={GrayWolfChapter1}
         durationInFrames={1200}
+        fps={TOKENS.video.fps}
+        width={TOKENS.video.width}
+        height={TOKENS.video.height}
+      />
+      <Composition
+        id="GrayWolf-Full"
+        component={GrayWolfFull}
+        durationInFrames={grayWolfFullData.totalFrames}
         fps={TOKENS.video.fps}
         width={TOKENS.video.width}
         height={TOKENS.video.height}
