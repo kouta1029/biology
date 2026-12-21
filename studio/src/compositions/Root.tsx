@@ -22,6 +22,7 @@ import { ImmortalFullDocumentaryComposition } from "./ImmortalFullDocumentary";
 import { GamifyLookDevComposition } from "./GamifyLookDev";
 import { BrownBearKitPreview } from "./BrownBearKitPreview";
 import { BrownBearFullDocumentaryComposition } from "./BrownBearFullDocumentary";
+import { GrayWolfChapter1 } from "./GrayWolfChapter1";
 import brownBearTimeline from "../data/brownBearTimeline.json";
 import { DeepseaTierFullDocumentaryComposition } from "./DeepseaTierFullDocumentary";
 import { DeepseaTierShortsComposition } from "./DeepseaTierShorts";
@@ -465,6 +466,14 @@ export const RemotionRoot: React.FC = () => {
         fps={TOKENS.video.fps}
         width={1080}
         height={1920}
+      />
+      <Composition
+        id="GrayWolf-Chapter1"
+        component={GrayWolfChapter1}
+        durationInFrames={1200}
+        fps={TOKENS.video.fps}
+        width={TOKENS.video.width}
+        height={TOKENS.video.height}
       />
     </>
   );
