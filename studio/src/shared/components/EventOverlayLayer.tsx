@@ -302,7 +302,10 @@ const ActionHudView: React.FC<{ ev: ActionHudOverlay; durationFrames: number }> 
   );
 };
 
-export const EventOverlayLayer: React.FC<{ events: OverlayEvent[] }> = ({ events }) => {
+export const EventOverlayLayer: React.FC<{ events: OverlayEvent[]; scale?: number }> = ({
+  events,
+  scale = 1.18,
+}) => {
   const { fps } = useVideoConfig();
 
   const { normalized, warnings } = useMemo(
@@ -319,21 +322,35 @@ export const EventOverlayLayer: React.FC<{ events: OverlayEvent[] }> = ({ events
       {normalized.map((ev) => {
         const from = Math.round(ev.startSec * fps);
         const durationInFrames = Math.max(1, Math.round(ev.durationSec * fps));
+        const origin =
+          ev.anchor === "top-right"
+            ? "top right"
+            : ev.anchor === "mid-left"
+            ? "center left"
+            : "top left";
 
         return (
           <Sequence key={ev.id} from={from} durationInFrames={durationInFrames}>
-            {ev.type === "stat_pop" && (
-              <StatPopView ev={ev} durationFrames={durationInFrames} />
-            )}
-            {ev.type === "skill_toast" && (
-              <SkillToastView ev={ev} durationFrames={durationInFrames} />
-            )}
-            {ev.type === "callout" && (
-              <CalloutView ev={ev} durationFrames={durationInFrames} />
-            )}
-            {ev.type === "action_hud" && (
-              <ActionHudView ev={ev} durationFrames={durationInFrames} />
-            )}
+            <AbsoluteFill
+              style={{
+                pointerEvents: "none",
+                transform: `scale(${scale})`,
+                transformOrigin: origin,
+              }}
+            >
+              {ev.type === "stat_pop" && (
+                <StatPopView ev={ev} durationFrames={durationInFrames} />
+              )}
+              {ev.type === "skill_toast" && (
+                <SkillToastView ev={ev} durationFrames={durationInFrames} />
+              )}
+              {ev.type === "callout" && (
+                <CalloutView ev={ev} durationFrames={durationInFrames} />
+              )}
+              {ev.type === "action_hud" && (
+                <ActionHudView ev={ev} durationFrames={durationInFrames} />
+              )}
+            </AbsoluteFill>
           </Sequence>
         );
       })}

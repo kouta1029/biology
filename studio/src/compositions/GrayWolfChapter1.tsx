@@ -21,6 +21,7 @@ interface CutItem {
   credit: string;
   zoomFrom?: number;
   zoomTo?: number;
+  origin?: string;
 }
 
 interface SubItem {
@@ -64,7 +65,7 @@ const CH1_CUTS: CutItem[] = [
     zoomFrom: 1.0,
     zoomTo: 1.05,
   },
-  // B02中盤: ヒグマやトラと正面から殴り合えば、まず勝てない（実映像: オオカミ＋ヒグマ）
+  // B02中盤: ヒグマやトラと正面から殴り合えば、まず勝てない（実映像: オオカミ＋ヒグマ・スマホ向けに中央2頭へ寄り）
   {
     id: "c04_vs_grizzly",
     src: "gray_wolf_ch1/nps_wolf_01.mp4",
@@ -72,8 +73,9 @@ const CH1_CUTS: CutItem[] = [
     endSec: 15.24,
     trimStartSec: 1.0,
     credit: "NPS / Neal Herbert（PD）",
-    zoomFrom: 1.02,
-    zoomTo: 1.08,
+    zoomFrom: 1.14,
+    zoomTo: 1.26,
+    origin: "44% 58%",
   },
   // B02後半（ツッコミ）: 単体スペックだけなら、わりと凡人
   {
@@ -86,27 +88,27 @@ const CH1_CUTS: CutItem[] = [
     zoomFrom: 1.05,
     zoomTo: 1.0,
   },
-  // B03前半: それなのに、なぜ北半球の生態系を塗り替えるほどの影響力を持てるのか（雪の冬林）
+  // B03前半: 最終ランクと天敵は後半へ（イエローストーン群れ）
   {
-    id: "c06_northern_snow",
-    src: "gray_wolf_ch1/px_wolf_04.mp4",
+    id: "c06_lamar_pack_a",
+    src: "gray_wolf_ch1/nps_wolf_04.mp4",
     startSec: 18.0,
-    endSec: 23.2,
+    endSec: 23.0,
+    trimStartSec: 2.0,
+    credit: "NPS / Neal Herbert（PD）",
+    zoomFrom: 1.0,
+    zoomTo: 1.06,
+  },
+  // B03後半: 最終ランクと、最大の天敵の正体は後半で明かす（雪の冬林）
+  {
+    id: "c07_northern_snow",
+    src: "gray_wolf_ch1/px_wolf_04.mp4",
+    startSec: 23.0,
+    endSec: 28.0,
     trimStartSec: 2.0,
     credit: "Nicky Pe / Pexels",
     zoomFrom: 1.0,
     zoomTo: 1.06,
-  },
-  // B03後半: 最終ランクと、最大の天敵の正体は後半で明かす（イエローストーン群れ）
-  {
-    id: "c07_lamar_pack_a",
-    src: "gray_wolf_ch1/nps_wolf_04.mp4",
-    startSec: 23.2,
-    endSec: 28.0,
-    trimStartSec: 2.0,
-    credit: "NPS / Neal Herbert（PD）",
-    zoomFrom: 1.0,
-    zoomTo: 1.05,
   },
   // B04前半: 今回のテーマ。単体B級で生態系の王になれたのか
   {
@@ -132,15 +134,15 @@ const CH1_CUTS: CutItem[] = [
   },
 ];
 
-/** 第1章のイベント連動UI（1〜4秒・12文字以内・同時1要素） */
+/** 第1章のイベント連動UI（1〜4秒・12文字以内・同時1要素・ネタバレ回避・重複回避） */
 const CH1_OVERLAYS: OverlayEvent[] = [
   {
     id: "ch1_ov_01",
     type: "action_hud",
     variant: "badge",
     startSec: 0.9,
-    durationSec: 3.4,
-    badgeText: "単体 B? / 群れ S?",
+    durationSec: 3.0,
+    badgeText: "タイマン評価：中堅",
     accent: "amber",
     anchor: "top-right",
     sfx: "notify",
@@ -169,12 +171,23 @@ const CH1_OVERLAYS: OverlayEvent[] = [
     sfx: "debuff",
   },
   {
+    id: "ch1_ov_mystery",
+    type: "action_hud",
+    variant: "badge",
+    startSec: 23.3,
+    durationSec: 3.2,
+    badgeText: "最終：？ / 天敵：？",
+    accent: "amber",
+    anchor: "top-right",
+    sfx: "notify",
+  },
+  {
     id: "ch1_ov_04",
     type: "stat_pop",
     startSec: 34.4,
-    durationSec: 3.8,
-    label: "評価4軸",
-    value: "火力・体格・機動・知能",
+    durationSec: 3.0,
+    label: "4軸解析",
+    value: "HNT / PHY / MOB / IQ",
     accent: "cyan",
     anchor: "top-right",
     sfx: "notify",
@@ -249,6 +262,7 @@ const VideoShot: React.FC<{ cut: CutItem }> = ({ cut }) => {
           height: "100%",
           objectFit: "cover",
           transform: `scale(${scale})`,
+          transformOrigin: cut.origin ?? "50% 50%",
           filter: "contrast(1.06) saturate(0.95) brightness(0.94)",
         }}
       />
@@ -286,8 +300,8 @@ export const GrayWolfChapter1: React.FC = () => {
         }}
       />
 
-      {/* Layer 2: 1〜4秒 イベント連動ミニマルUIオーバーレイ */}
-      <EventOverlayLayer events={CH1_OVERLAYS} />
+      {/* Layer 2: 1〜4秒 イベント連動ミニマルUIオーバーレイ（スマホ向けに1.2倍拡大） */}
+      <EventOverlayLayer events={CH1_OVERLAYS} scale={1.2} />
 
       {/* Layer 3: 重要語ハイライト字幕（§8.2 常時表示） */}
       {activeSub ? <HighlightedSubtitle text={activeSub.text} fontSize={34} bottom={56} /> : null}
@@ -311,9 +325,16 @@ export const GrayWolfChapter1: React.FC = () => {
         </div>
       ) : null}
 
-      {/* Layer 4: 音（ナレーション＋オリジナルSE＋環境音アンビエンス -28dB） */}
+      {/* Layer 4: 音（ナレーション＋オリジナルSE＋環境音アンビエンス -28dB／ツッコミ直前0.3秒完全カット） */}
       <Audio src={staticFile("gray_wolf_ch1/narration_ch1.wav")} volume={1.0} />
-      <Audio src={staticFile("audio/ambience/winter_wind_snow_loop.wav")} volume={0.04} />
+      <Audio
+        src={staticFile("audio/ambience/winter_wind_snow_loop.wav")}
+        volume={(f) => {
+          const t = f / fps;
+          if (t >= 14.94 && t < 15.24) return 0; // ツッコミ直前の0.3秒ブレイク
+          return 0.068;
+        }}
+      />
       <Sequence from={Math.round(0.9 * fps)} durationInFrames={15}>
         <Audio src={staticFile("audio/sfx/hud_notify.wav")} volume={0.28} />
       </Sequence>
@@ -321,10 +342,13 @@ export const GrayWolfChapter1: React.FC = () => {
         <Audio src={staticFile("audio/sfx/hud_notify.wav")} volume={0.26} />
       </Sequence>
       <Sequence from={Math.round(15.24 * fps)} durationInFrames={20}>
-        <Audio src={staticFile("audio/sfx/sfx_tsukkomi.wav")} volume={0.38} />
+        <Audio src={staticFile("audio/sfx/sfx_tsukkomi.wav")} volume={0.42} />
       </Sequence>
       <Sequence from={Math.round(15.28 * fps)} durationInFrames={20}>
-        <Audio src={staticFile("audio/sfx/hud_debuff.wav")} volume={0.26} />
+        <Audio src={staticFile("audio/sfx/hud_debuff.wav")} volume={0.28} />
+      </Sequence>
+      <Sequence from={Math.round(23.3 * fps)} durationInFrames={15}>
+        <Audio src={staticFile("audio/sfx/hud_notify.wav")} volume={0.26} />
       </Sequence>
       <Sequence from={Math.round(34.4 * fps)} durationInFrames={15}>
         <Audio src={staticFile("audio/sfx/hud_notify.wav")} volume={0.26} />
