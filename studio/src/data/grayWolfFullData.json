@@ -1,14 +1,14 @@
 {
-  "totalSec": 486.016,
-  "totalFrames": 14580,
+  "totalSec": 493.562,
+  "totalFrames": 14807,
   "fps": 30,
   "chapterStarts": {
-    "act1End": 90.86,
-    "act2End": 295.05
+    "act1End": 91.2,
+    "act2End": 299.81
   },
   "ratio": {
-    "realVideoPct": 90.3,
-    "diagramPct": 9.7
+    "realVideoPct": 90.5,
+    "diagramPct": 9.5
   },
   "cuts": [
     {
@@ -119,7 +119,7 @@
       "id": "c_ch1_09",
       "src": "gray_wolf_full/px_wolf_03.mp4",
       "startSec": 33.4,
-      "endSec": 39.273,
+      "endSec": 39.433,
       "trimStartSec": 2.5,
       "zoomFrom": 1.0,
       "zoomTo": 1.06,
@@ -131,8 +131,8 @@
     {
       "id": "c_B05_010",
       "src": "gray_wolf_full/nps_w_howl.mp4",
-      "startSec": 39.273,
-      "endSec": 45.073,
+      "startSec": 39.433,
+      "endSec": 45.233,
       "trimStartSec": 1.0,
       "zoomFrom": 1.24,
       "zoomTo": 1.3,
@@ -144,8 +144,8 @@
     {
       "id": "c_B05_011",
       "src": "gray_wolf_full/nps_w_play.mp4",
-      "startSec": 45.073,
-      "endSec": 49.475,
+      "startSec": 45.233,
+      "endSec": 49.635,
       "trimStartSec": 1.0,
       "zoomFrom": 1.24,
       "zoomTo": 1.3,
@@ -157,8 +157,8 @@
     {
       "id": "c_B06_012",
       "src": "gray_wolf_full/nps_elk_autumn.mp4",
-      "startSec": 49.475,
-      "endSec": 55.275,
+      "startSec": 49.635,
+      "endSec": 55.435,
       "trimStartSec": 2.0,
       "zoomFrom": 1.0,
       "zoomTo": 1.06,
@@ -170,8 +170,8 @@
     {
       "id": "c_B06_013",
       "src": "gray_wolf_full/nps_elk_herd.mp4",
-      "startSec": 55.275,
-      "endSec": 61.075,
+      "startSec": 55.435,
+      "endSec": 61.235,
       "trimStartSec": 2.0,
       "zoomFrom": 1.0,
       "zoomTo": 1.06,
@@ -183,8 +183,8 @@
     {
       "id": "c_B06_014",
       "src": "gray_wolf_full/px_elk_03.mp4",
-      "startSec": 61.075,
-      "endSec": 66.057,
+      "startSec": 61.235,
+      "endSec": 66.377,
       "trimStartSec": 0.5,
       "zoomFrom": 1.0,
       "zoomTo": 1.06,
@@ -196,8 +196,8 @@
     {
       "id": "c_B07_015",
       "src": "gray_wolf_full/nps_w_family.mp4",
-      "startSec": 66.057,
-      "endSec": 71.578,
+      "startSec": 66.377,
+      "endSec": 71.918,
       "trimStartSec": 1.0,
       "zoomFrom": 1.24,
       "zoomTo": 1.3,
@@ -209,8 +209,8 @@
     {
       "id": "c_B08_016",
       "src": "gray_wolf_full/nps_w_pups1.mp4",
-      "startSec": 71.578,
-      "endSec": 77.378,
+      "startSec": 71.918,
+      "endSec": 77.718,
       "trimStartSec": 1.0,
       "zoomFrom": 1.22,
       "zoomTo": 1.28,
@@ -222,8 +222,8 @@
     {
       "id": "c_B08_017",
       "src": "gray_wolf_full/nps_w_pups2.mp4",
-      "startSec": 77.378,
-      "endSec": 83.178,
+      "startSec": 77.718,
+      "endSec": 83.518,
       "trimStartSec": 1.0,
       "zoomFrom": 1.22,
       "zoomTo": 1.28,
@@ -235,8 +235,8 @@
     {
       "id": "c_B08_018",
       "src": "gray_wolf_full/px_wolf_11.mp4",
-      "startSec": 83.178,
-      "endSec": 87.017,
+      "startSec": 83.518,
+      "endSec": 87.358,
       "trimStartSec": 0.5,
       "zoomFrom": 1.0,
       "zoomTo": 1.06,
@@ -248,8 +248,8 @@
     {
       "id": "c_B08_019",
       "src": "gray_wolf_full/px_wolf_12.mp4",
-      "startSec": 87.017,
-      "endSec": 90.857,
+      "startSec": 87.358,
+      "endSec": 91.197,
       "trimStartSec": 0.5,
       "zoomFrom": 1.0,
       "zoomTo": 1.06,
@@ -261,8 +261,8 @@
     {
       "id": "c_B09_020",
       "src": "gray_wolf_full/nps_grizzly_steals.mp4",
-      "startSec": 90.857,
-      "endSec": 96.657,
+      "startSec": 91.197,
+      "endSec": 96.997,
       "trimStartSec": 6.0,
       "zoomFrom": 1.32,
       "zoomTo": 1.38,
@@ -274,8 +274,8 @@
     {
       "id": "c_B09_021",
       "src": "gray_wolf_full/nps_grizzly_spring.mp4",
-      "startSec": 96.657,
-      "endSec": 100.493,
+      "startSec": 96.997,
+      "endSec": 100.833,
       "trimStartSec": 2.0,
       "zoomFrom": 1.0,
       "zoomTo": 1.06,
@@ -287,8 +287,8 @@
     {
       "id": "c_B10_022",
       "src": "gray_wolf_full/nps_grizzly_steals.mp4",
-      "startSec": 100.493,
-      "endSec": 106.293,
+      "startSec": 100.833,
+      "endSec": 106.633,
       "trimStartSec": 38.25,
       "zoomFrom": 1.32,
       "zoomTo": 1.38,
@@ -300,8 +300,8 @@
     {
       "id": "c_B10_023",
       "src": "gray_wolf_full/nps_grizzly_spring.mp4",
-      "startSec": 106.293,
-      "endSec": 109.5,
+      "startSec": 106.633,
+      "endSec": 109.84,
       "trimStartSec": 26.47,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
@@ -313,8 +313,8 @@
     {
       "id": "c_B11_024",
       "src": "gray_wolf_full/nps_wolf_01.mp4",
-      "startSec": 109.5,
-      "endSec": 115.3,
+      "startSec": 109.84,
+      "endSec": 115.64,
       "trimStartSec": 4.83,
       "zoomFrom": 1.16,
       "zoomTo": 1.28,
@@ -326,8 +326,8 @@
     {
       "id": "c_B11_025",
       "src": "gray_wolf_full/nps_grizzly_steals.mp4",
-      "startSec": 115.3,
-      "endSec": 121.1,
+      "startSec": 115.64,
+      "endSec": 121.44,
       "trimStartSec": 22.68,
       "zoomFrom": 1.32,
       "zoomTo": 1.38,
@@ -339,9 +339,9 @@
     {
       "id": "c_B11_026",
       "src": "gray_wolf_full/nps_grizzly_spring.mp4",
-      "startSec": 121.1,
-      "endSec": 125.293,
-      "trimStartSec": 14.36,
+      "startSec": 121.44,
+      "endSec": 125.793,
+      "trimStartSec": 14.31,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
       "origin": "50% 50%",
@@ -352,8 +352,8 @@
     {
       "id": "c_B12_027",
       "src": "gray_wolf_full/px_wolf_05.mp4",
-      "startSec": 125.293,
-      "endSec": 131.093,
+      "startSec": 125.793,
+      "endSec": 131.593,
       "trimStartSec": 0.5,
       "zoomFrom": 1.0,
       "zoomTo": 1.06,
@@ -365,8 +365,8 @@
     {
       "id": "c_B12_028",
       "src": "gray_wolf_full/nps_wolf_03.mp4",
-      "startSec": 131.093,
-      "endSec": 133.811,
+      "startSec": 131.593,
+      "endSec": 134.331,
       "trimStartSec": 0.5,
       "zoomFrom": 1.0,
       "zoomTo": 1.06,
@@ -378,8 +378,8 @@
     {
       "id": "c_B13_029",
       "src": "gray_wolf_full/nps_wolf_06.mp4",
-      "startSec": 133.811,
-      "endSec": 140.186,
+      "startSec": 134.331,
+      "endSec": 140.726,
       "trimStartSec": 1.0,
       "zoomFrom": 1.0,
       "zoomTo": 1.06,
@@ -391,8 +391,8 @@
     {
       "id": "c_B14_030",
       "src": "gray_wolf_full/px_bison_01.mp4",
-      "startSec": 140.186,
-      "endSec": 144.279,
+      "startSec": 140.726,
+      "endSec": 144.819,
       "trimStartSec": 2.0,
       "zoomFrom": 1.0,
       "zoomTo": 1.06,
@@ -404,8 +404,8 @@
     {
       "id": "c_B14_031",
       "src": "gray_wolf_full/nps_prey_04.mp4",
-      "startSec": 144.279,
-      "endSec": 148.371,
+      "startSec": 144.819,
+      "endSec": 148.911,
       "trimStartSec": 2.0,
       "zoomFrom": 1.0,
       "zoomTo": 1.06,
@@ -417,8 +417,8 @@
     {
       "id": "c_B15_032",
       "src": "gray_wolf_full/px_elk_01.mp4",
-      "startSec": 148.371,
-      "endSec": 154.171,
+      "startSec": 148.911,
+      "endSec": 154.711,
       "trimStartSec": 0.5,
       "zoomFrom": 1.0,
       "zoomTo": 1.06,
@@ -430,8 +430,8 @@
     {
       "id": "c_B15_033",
       "src": "gray_wolf_full/nps_prey_11.mp4",
-      "startSec": 154.171,
-      "endSec": 159.971,
+      "startSec": 154.711,
+      "endSec": 160.511,
       "trimStartSec": 1.0,
       "zoomFrom": 1.0,
       "zoomTo": 1.06,
@@ -443,9 +443,9 @@
     {
       "id": "c_B15_034",
       "src": "gray_wolf_full/px_elk_03.mp4",
-      "startSec": 159.971,
-      "endSec": 163.633,
-      "trimStartSec": 5.28,
+      "startSec": 160.511,
+      "endSec": 164.204,
+      "trimStartSec": 5.26,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
       "origin": "50% 50%",
@@ -456,8 +456,8 @@
     {
       "id": "c_B16_035",
       "src": "gray_wolf_full/nps_prey_07.mp4",
-      "startSec": 163.633,
-      "endSec": 169.433,
+      "startSec": 164.204,
+      "endSec": 170.004,
       "trimStartSec": 1.0,
       "zoomFrom": 1.0,
       "zoomTo": 1.06,
@@ -469,8 +469,8 @@
     {
       "id": "c_B16_036",
       "src": "gray_wolf_full/px_bison_02.mp4",
-      "startSec": 169.433,
-      "endSec": 175.233,
+      "startSec": 170.004,
+      "endSec": 175.804,
       "trimStartSec": 0.5,
       "zoomFrom": 1.0,
       "zoomTo": 1.06,
@@ -482,8 +482,8 @@
     {
       "id": "c_B16_037",
       "src": "gray_wolf_full/nps_prey_05.mp4",
-      "startSec": 175.233,
-      "endSec": 179.286,
+      "startSec": 175.804,
+      "endSec": 179.857,
       "trimStartSec": 1.0,
       "zoomFrom": 1.0,
       "zoomTo": 1.06,
@@ -495,8 +495,8 @@
     {
       "id": "c_B16_038",
       "src": "gray_wolf_full/px_bison_03.mp4",
-      "startSec": 179.286,
-      "endSec": 183.339,
+      "startSec": 179.857,
+      "endSec": 183.909,
       "trimStartSec": 0.2,
       "zoomFrom": 1.0,
       "zoomTo": 1.06,
@@ -508,8 +508,8 @@
     {
       "id": "c_B17_039",
       "src": "gray_wolf_full/px_bison_01.mp4",
-      "startSec": 183.339,
-      "endSec": 189.139,
+      "startSec": 183.909,
+      "endSec": 189.709,
       "trimStartSec": 31.35,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
@@ -521,8 +521,8 @@
     {
       "id": "c_B17_040",
       "src": "gray_wolf_full/nps_prey_04.mp4",
-      "startSec": 189.139,
-      "endSec": 192.875,
+      "startSec": 189.709,
+      "endSec": 193.446,
       "trimStartSec": 22.68,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
@@ -534,8 +534,8 @@
     {
       "id": "c_B17_041",
       "src": "gray_wolf_full/nps_prey_07.mp4",
-      "startSec": 192.875,
-      "endSec": 196.612,
+      "startSec": 193.446,
+      "endSec": 197.183,
       "trimStartSec": 15.3,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
@@ -547,8 +547,8 @@
     {
       "id": "c_B18_042",
       "src": "gray_wolf_full/wm_wolf_snow_a.mp4",
-      "startSec": 196.612,
-      "endSec": 202.412,
+      "startSec": 197.183,
+      "endSec": 202.983,
       "trimStartSec": 8.0,
       "zoomFrom": 1.0,
       "zoomTo": 1.06,
@@ -560,8 +560,8 @@
     {
       "id": "c_B18_043",
       "src": "gray_wolf_full/px_wolf_01.mp4",
-      "startSec": 202.412,
-      "endSec": 208.243,
+      "startSec": 202.983,
+      "endSec": 208.814,
       "trimStartSec": 4.02,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
@@ -573,8 +573,8 @@
     {
       "id": "c_B19_044",
       "src": "gray_wolf_full/px_wolf_10.mp4",
-      "startSec": 208.243,
-      "endSec": 214.043,
+      "startSec": 208.814,
+      "endSec": 214.614,
       "trimStartSec": 0.5,
       "zoomFrom": 1.0,
       "zoomTo": 1.06,
@@ -586,8 +586,8 @@
     {
       "id": "c_B19_045",
       "src": "gray_wolf_full/wm_wolf_snow_b.mp4",
-      "startSec": 214.043,
-      "endSec": 216.61,
+      "startSec": 214.614,
+      "endSec": 217.181,
       "trimStartSec": 2.0,
       "zoomFrom": 1.0,
       "zoomTo": 1.06,
@@ -599,8 +599,8 @@
     {
       "id": "c_B20_046",
       "src": "gray_wolf_full/px_wolf_08.mp4",
-      "startSec": 216.61,
-      "endSec": 222.41,
+      "startSec": 217.181,
+      "endSec": 222.981,
       "trimStartSec": 0.5,
       "zoomFrom": 1.0,
       "zoomTo": 1.06,
@@ -612,8 +612,8 @@
     {
       "id": "c_B20_047",
       "src": "gray_wolf_full/px_wolf_09.mp4",
-      "startSec": 222.41,
-      "endSec": 229.585,
+      "startSec": 222.981,
+      "endSec": 230.155,
       "trimStartSec": 0.5,
       "zoomFrom": 1.0,
       "zoomTo": 1.06,
@@ -625,8 +625,8 @@
     {
       "id": "c_B21_048",
       "src": "gray_wolf_full/px_elk_02.mp4",
-      "startSec": 229.585,
-      "endSec": 235.385,
+      "startSec": 230.155,
+      "endSec": 235.955,
       "trimStartSec": 1.0,
       "zoomFrom": 1.0,
       "zoomTo": 1.06,
@@ -638,8 +638,8 @@
     {
       "id": "c_B21_049",
       "src": "gray_wolf_full/px_elk_01.mp4",
-      "startSec": 235.385,
-      "endSec": 241.185,
+      "startSec": 235.955,
+      "endSec": 241.755,
       "trimStartSec": 6.94,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
@@ -651,9 +651,9 @@
     {
       "id": "c_B21_050",
       "src": "gray_wolf_full/nps_prey_11.mp4",
-      "startSec": 241.185,
-      "endSec": 246.007,
-      "trimStartSec": 21.64,
+      "startSec": 241.755,
+      "endSec": 246.737,
+      "trimStartSec": 21.54,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
       "origin": "50% 50%",
@@ -664,8 +664,8 @@
     {
       "id": "c_B22_051",
       "src": "gray_wolf_full/nps_w_play.mp4",
-      "startSec": 246.007,
-      "endSec": 253.093,
+      "startSec": 246.737,
+      "endSec": 253.824,
       "trimStartSec": 6.4,
       "zoomFrom": 1.24,
       "zoomTo": 1.3,
@@ -677,8 +677,8 @@
     {
       "id": "c_B23_052",
       "src": "gray_wolf_full/px_wolf_06.mp4",
-      "startSec": 253.093,
-      "endSec": 258.893,
+      "startSec": 253.824,
+      "endSec": 259.624,
       "trimStartSec": 4.62,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
@@ -690,8 +690,8 @@
     {
       "id": "c_B23_053",
       "src": "gray_wolf_full/px_wolf_02.mp4",
-      "startSec": 258.893,
-      "endSec": 265.417,
+      "startSec": 259.624,
+      "endSec": 266.148,
       "trimStartSec": 7.89,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
@@ -703,8 +703,8 @@
     {
       "id": "c_B24_054",
       "src": "gray_wolf_full/nps_w_family.mp4",
-      "startSec": 265.417,
-      "endSec": 271.217,
+      "startSec": 266.148,
+      "endSec": 271.948,
       "trimStartSec": 7.15,
       "zoomFrom": 1.24,
       "zoomTo": 1.3,
@@ -716,9 +716,9 @@
     {
       "id": "c_B24_055",
       "src": "gray_wolf_full/nps_w_pups1.mp4",
-      "startSec": 271.217,
-      "endSec": 277.987,
-      "trimStartSec": 8.91,
+      "startSec": 271.948,
+      "endSec": 277.748,
+      "trimStartSec": 9.47,
       "zoomFrom": 1.22,
       "zoomTo": 1.28,
       "origin": "50% 50%",
@@ -727,11 +727,11 @@
       "darkGrade": false
     },
     {
-      "id": "c_B25_056",
+      "id": "c_B24_056",
       "src": "gray_wolf_full/nps_w_pups2.mp4",
-      "startSec": 277.987,
-      "endSec": 283.787,
-      "trimStartSec": 9.47,
+      "startSec": 277.748,
+      "endSec": 282.751,
+      "trimStartSec": 9.93,
       "zoomFrom": 1.22,
       "zoomTo": 1.28,
       "origin": "50% 50%",
@@ -742,8 +742,8 @@
     {
       "id": "c_B25_057",
       "src": "gray_wolf_full/nps_w_play.mp4",
-      "startSec": 283.787,
-      "endSec": 289.587,
+      "startSec": 282.751,
+      "endSec": 288.551,
       "trimStartSec": 4.18,
       "zoomFrom": 1.24,
       "zoomTo": 1.3,
@@ -755,9 +755,9 @@
     {
       "id": "c_B25_058",
       "src": "gray_wolf_full/nps_w_family.mp4",
-      "startSec": 289.587,
-      "endSec": 295.047,
-      "trimStartSec": 4.28,
+      "startSec": 288.551,
+      "endSec": 294.351,
+      "trimStartSec": 4.18,
       "zoomFrom": 1.24,
       "zoomTo": 1.3,
       "origin": "50% 50%",
@@ -766,10 +766,23 @@
       "darkGrade": false
     },
     {
-      "id": "c_B26_059",
+      "id": "c_B25_059",
+      "src": "gray_wolf_full/nps_w_pups1.mp4",
+      "startSec": 294.351,
+      "endSec": 299.812,
+      "trimStartSec": 5.48,
+      "zoomFrom": 1.22,
+      "zoomTo": 1.28,
+      "origin": "50% 50%",
+      "credit": "NPS（PD）",
+      "flipX": false,
+      "darkGrade": false
+    },
+    {
+      "id": "c_B26_060",
       "src": "gray_wolf_full/px_river_01.mp4",
-      "startSec": 295.047,
-      "endSec": 300.847,
+      "startSec": 299.812,
+      "endSec": 305.612,
       "trimStartSec": 0.5,
       "zoomFrom": 1.0,
       "zoomTo": 1.06,
@@ -779,10 +792,10 @@
       "darkGrade": false
     },
     {
-      "id": "c_B26_060",
+      "id": "c_B26_061",
       "src": "gray_wolf_full/nps_prey_05.mp4",
-      "startSec": 300.847,
-      "endSec": 305.089,
+      "startSec": 305.612,
+      "endSec": 309.853,
       "trimStartSec": 9.21,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
@@ -792,10 +805,10 @@
       "darkGrade": false
     },
     {
-      "id": "c_B27_061",
+      "id": "c_B27_062",
       "src": "gray_wolf_full/nps_elk_autumn.mp4",
-      "startSec": 305.089,
-      "endSec": 310.889,
+      "startSec": 309.853,
+      "endSec": 315.653,
       "trimStartSec": 38.89,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
@@ -805,10 +818,10 @@
       "darkGrade": false
     },
     {
-      "id": "c_B27_062",
+      "id": "c_B27_063",
       "src": "gray_wolf_full/nps_elk_herd.mp4",
-      "startSec": 310.889,
-      "endSec": 314.807,
+      "startSec": 315.653,
+      "endSec": 319.571,
       "trimStartSec": 31.86,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
@@ -818,10 +831,10 @@
       "darkGrade": false
     },
     {
-      "id": "c_B27_063",
+      "id": "c_B27_064",
       "src": "gray_wolf_full/px_elk_02.mp4",
-      "startSec": 314.807,
-      "endSec": 318.725,
+      "startSec": 319.571,
+      "endSec": 323.489,
       "trimStartSec": 15.2,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
@@ -831,10 +844,10 @@
       "darkGrade": false
     },
     {
-      "id": "c_B28_064",
+      "id": "c_B28_065",
       "src": "gray_wolf_full/nps_beaver_glacier.mp4",
-      "startSec": 318.725,
-      "endSec": 331.147,
+      "startSec": 323.489,
+      "endSec": 335.932,
       "trimStartSec": 6.5,
       "zoomFrom": 1.0,
       "zoomTo": 1.06,
@@ -844,10 +857,10 @@
       "darkGrade": false
     },
     {
-      "id": "c_B29_065",
+      "id": "c_B29_066",
       "src": "gray_wolf_full/px_river_01.mp4",
-      "startSec": 331.147,
-      "endSec": 336.947,
+      "startSec": 335.932,
+      "endSec": 341.732,
       "trimStartSec": 2.3,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
@@ -857,10 +870,10 @@
       "darkGrade": false
     },
     {
-      "id": "c_B29_066",
+      "id": "c_B29_067",
       "src": "gray_wolf_full/px_elk_03.mp4",
-      "startSec": 336.947,
-      "endSec": 342.747,
+      "startSec": 341.732,
+      "endSec": 347.532,
       "trimStartSec": 2.33,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
@@ -870,10 +883,10 @@
       "darkGrade": false
     },
     {
-      "id": "c_B29_067",
+      "id": "c_B29_068",
       "src": "gray_wolf_full/px_elk_02.mp4",
-      "startSec": 342.747,
-      "endSec": 348.869,
+      "startSec": 347.532,
+      "endSec": 353.653,
       "trimStartSec": 7.68,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
@@ -883,10 +896,10 @@
       "darkGrade": false
     },
     {
-      "id": "c_B30_068",
+      "id": "c_B30_069",
       "src": "gray_wolf_full/nps_w_howl.mp4",
-      "startSec": 348.869,
-      "endSec": 354.669,
+      "startSec": 353.653,
+      "endSec": 359.453,
       "trimStartSec": 7.15,
       "zoomFrom": 1.24,
       "zoomTo": 1.3,
@@ -896,10 +909,10 @@
       "darkGrade": false
     },
     {
-      "id": "c_B30_069",
+      "id": "c_B30_070",
       "src": "gray_wolf_full/wm_wolf_river.mp4",
-      "startSec": 354.669,
-      "endSec": 358.755,
+      "startSec": 359.453,
+      "endSec": 363.549,
       "trimStartSec": 4,
       "zoomFrom": 1.0,
       "zoomTo": 1.06,
@@ -909,10 +922,10 @@
       "darkGrade": false
     },
     {
-      "id": "c_B30_070",
+      "id": "c_B30_071",
       "src": "gray_wolf_full/px_wolf_11.mp4",
-      "startSec": 358.755,
-      "endSec": 362.84,
+      "startSec": 363.549,
+      "endSec": 367.645,
       "trimStartSec": 7.35,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
@@ -922,11 +935,11 @@
       "darkGrade": false
     },
     {
-      "id": "c_B31_071",
+      "id": "c_B31_072",
       "src": "gray_wolf_full/px_wolf_07.mp4",
-      "startSec": 362.84,
-      "endSec": 369.948,
-      "trimStartSec": 10.45,
+      "startSec": 367.645,
+      "endSec": 371.349,
+      "trimStartSec": 12.42,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
       "origin": "50% 50%",
@@ -935,49 +948,23 @@
       "darkGrade": false
     },
     {
-      "id": "c_B32_072",
+      "id": "c_B31_073",
       "src": "gray_wolf_full/nps_wolf_04.mp4",
-      "startSec": 369.948,
-      "endSec": 375.748,
-      "trimStartSec": 13.37,
+      "startSec": 371.349,
+      "endSec": 375.053,
+      "trimStartSec": 14.58,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
       "origin": "50% 50%",
       "credit": "NPS / Neal Herbert（PD）",
       "flipX": false,
-      "darkGrade": true
-    },
-    {
-      "id": "c_B32_073",
-      "src": "gray_wolf_full/px_wolf_04.mp4",
-      "startSec": 375.748,
-      "endSec": 381.548,
-      "trimStartSec": 14.11,
-      "zoomFrom": 1.14,
-      "zoomTo": 1.2,
-      "origin": "50% 50%",
-      "credit": "Nicky Pe / Pexels",
-      "flipX": true,
-      "darkGrade": true
+      "darkGrade": false
     },
     {
       "id": "c_B32_074",
-      "src": "gray_wolf_full/nps_wolf_05.mp4",
-      "startSec": 381.548,
-      "endSec": 385.581,
-      "trimStartSec": 10.7,
-      "zoomFrom": 1.14,
-      "zoomTo": 1.2,
-      "origin": "50% 50%",
-      "credit": "NPS / Neal Herbert（PD）",
-      "flipX": false,
-      "darkGrade": true
-    },
-    {
-      "id": "c_B33_075",
-      "src": "gray_wolf_full/px_wolf_03.mp4",
-      "startSec": 385.581,
-      "endSec": 391.381,
+      "src": "gray_wolf_full/px_wolf_04.mp4",
+      "startSec": 375.053,
+      "endSec": 380.853,
       "trimStartSec": 14.11,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
@@ -987,11 +974,24 @@
       "darkGrade": true
     },
     {
-      "id": "c_B33_076",
-      "src": "gray_wolf_full/px_wolf_12.mp4",
-      "startSec": 391.381,
-      "endSec": 397.181,
-      "trimStartSec": 6.94,
+      "id": "c_B32_075",
+      "src": "gray_wolf_full/nps_wolf_05.mp4",
+      "startSec": 380.853,
+      "endSec": 386.653,
+      "trimStartSec": 9.68,
+      "zoomFrom": 1.14,
+      "zoomTo": 1.2,
+      "origin": "50% 50%",
+      "credit": "NPS / Neal Herbert（PD）",
+      "flipX": false,
+      "darkGrade": true
+    },
+    {
+      "id": "c_B32_076",
+      "src": "gray_wolf_full/px_wolf_03.mp4",
+      "startSec": 386.653,
+      "endSec": 390.706,
+      "trimStartSec": 15.12,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
       "origin": "50% 50%",
@@ -1001,10 +1001,10 @@
     },
     {
       "id": "c_B33_077",
-      "src": "gray_wolf_full/px_wolf_05.mp4",
-      "startSec": 397.181,
-      "endSec": 402.865,
-      "trimStartSec": 5.27,
+      "src": "gray_wolf_full/px_wolf_12.mp4",
+      "startSec": 390.706,
+      "endSec": 396.506,
+      "trimStartSec": 6.94,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
       "origin": "50% 50%",
@@ -1013,11 +1013,24 @@
       "darkGrade": true
     },
     {
-      "id": "c_B34_078",
+      "id": "c_B33_078",
+      "src": "gray_wolf_full/px_wolf_05.mp4",
+      "startSec": 396.506,
+      "endSec": 402.306,
+      "trimStartSec": 5.2,
+      "zoomFrom": 1.14,
+      "zoomTo": 1.2,
+      "origin": "50% 50%",
+      "credit": "Nicky Pe / Pexels",
+      "flipX": true,
+      "darkGrade": true
+    },
+    {
+      "id": "c_B33_079",
       "src": "gray_wolf_full/nps_wolf_03.mp4",
-      "startSec": 402.865,
-      "endSec": 408.665,
-      "trimStartSec": 3.46,
+      "startSec": 402.306,
+      "endSec": 406.891,
+      "trimStartSec": 4.16,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
       "origin": "50% 50%",
@@ -1026,11 +1039,11 @@
       "darkGrade": true
     },
     {
-      "id": "c_B34_079",
+      "id": "c_B34_080",
       "src": "gray_wolf_full/nps_wolf_06.mp4",
-      "startSec": 408.665,
-      "endSec": 415.011,
-      "trimStartSec": 5.67,
+      "startSec": 406.891,
+      "endSec": 412.691,
+      "trimStartSec": 5.99,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
       "origin": "50% 50%",
@@ -1039,24 +1052,24 @@
       "darkGrade": true
     },
     {
-      "id": "c_B35_080",
+      "id": "c_B34_081",
       "src": "gray_wolf_full/wm_wolf_snow_a.mp4",
-      "startSec": 415.011,
-      "endSec": 417.468,
-      "trimStartSec": 13.19,
+      "startSec": 412.691,
+      "endSec": 419.207,
+      "trimStartSec": 10.83,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
       "origin": "50% 50%",
       "credit": "Yellowstone NPS / Wikimedia（PD）",
       "flipX": true,
-      "darkGrade": false
+      "darkGrade": true
     },
     {
-      "id": "c_B36_081",
+      "id": "c_B35_082",
       "src": "gray_wolf_full/px_wolf_10.mp4",
-      "startSec": 417.468,
-      "endSec": 423.268,
-      "trimStartSec": 5.2,
+      "startSec": 419.207,
+      "endSec": 425.014,
+      "trimStartSec": 5.19,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
       "origin": "50% 50%",
@@ -1065,10 +1078,10 @@
       "darkGrade": false
     },
     {
-      "id": "c_B36_082",
+      "id": "c_B36_083",
       "src": "gray_wolf_full/wm_wolf_snow_b.mp4",
-      "startSec": 423.268,
-      "endSec": 429.068,
+      "startSec": 425.014,
+      "endSec": 430.814,
       "trimStartSec": 7.57,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
@@ -1078,10 +1091,10 @@
       "darkGrade": false
     },
     {
-      "id": "c_B36_083",
+      "id": "c_B36_084",
       "src": "gray_wolf_full/px_wolf_01.mp4",
-      "startSec": 429.068,
-      "endSec": 434.868,
+      "startSec": 430.814,
+      "endSec": 436.614,
       "trimStartSec": 2.33,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
@@ -1091,11 +1104,11 @@
       "darkGrade": false
     },
     {
-      "id": "c_B36_084",
+      "id": "c_B36_085",
       "src": "gray_wolf_full/px_wolf_06.mp4",
-      "startSec": 434.868,
-      "endSec": 437.536,
-      "trimStartSec": 3.57,
+      "startSec": 436.614,
+      "endSec": 442.414,
+      "trimStartSec": 2.63,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
       "origin": "50% 50%",
@@ -1104,11 +1117,11 @@
       "darkGrade": false
     },
     {
-      "id": "c_B37_085",
+      "id": "c_B36_086",
       "src": "gray_wolf_full/px_wolf_02.mp4",
-      "startSec": 437.536,
-      "endSec": 443.336,
-      "trimStartSec": 4.78,
+      "startSec": 442.414,
+      "endSec": 445.082,
+      "trimStartSec": 5.72,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
       "origin": "50% 50%",
@@ -1117,23 +1130,10 @@
       "darkGrade": false
     },
     {
-      "id": "c_B37_086",
-      "src": "gray_wolf_full/px_wolf_03.mp4",
-      "startSec": 443.336,
-      "endSec": 450.319,
-      "trimStartSec": 7.43,
-      "zoomFrom": 1.14,
-      "zoomTo": 1.2,
-      "origin": "50% 50%",
-      "credit": "Nicky Pe / Pexels",
-      "flipX": true,
-      "darkGrade": false
-    },
-    {
-      "id": "c_B38_087",
+      "id": "c_B37_087",
       "src": "gray_wolf_full/px_wolf_11.mp4",
-      "startSec": 450.319,
-      "endSec": 456.119,
+      "startSec": 445.082,
+      "endSec": 450.882,
       "trimStartSec": 3.53,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
@@ -1143,11 +1143,24 @@
       "darkGrade": false
     },
     {
-      "id": "c_B38_088",
+      "id": "c_B37_088",
+      "src": "gray_wolf_full/px_wolf_03.mp4",
+      "startSec": 450.882,
+      "endSec": 457.865,
+      "trimStartSec": 7.43,
+      "zoomFrom": 1.14,
+      "zoomTo": 1.2,
+      "origin": "50% 50%",
+      "credit": "Nicky Pe / Pexels",
+      "flipX": true,
+      "darkGrade": false
+    },
+    {
+      "id": "c_B38_089",
       "src": "gray_wolf_full/px_wolf_04.mp4",
-      "startSec": 456.119,
-      "endSec": 463.197,
-      "trimStartSec": 7.4,
+      "startSec": 457.865,
+      "endSec": 463.665,
+      "trimStartSec": 7.78,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
       "origin": "50% 50%",
@@ -1156,11 +1169,11 @@
       "darkGrade": false
     },
     {
-      "id": "c_B39_089",
+      "id": "c_B38_090",
       "src": "gray_wolf_full/px_wolf_12.mp4",
-      "startSec": 463.197,
-      "endSec": 468.997,
-      "trimStartSec": 3.83,
+      "startSec": 463.665,
+      "endSec": 470.743,
+      "trimStartSec": 3.45,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
       "origin": "50% 50%",
@@ -1169,11 +1182,11 @@
       "darkGrade": false
     },
     {
-      "id": "c_B39_090",
+      "id": "c_B39_091",
       "src": "gray_wolf_full/px_wolf_05.mp4",
-      "startSec": 468.997,
-      "endSec": 471.564,
-      "trimStartSec": 3.9,
+      "startSec": 470.743,
+      "endSec": 476.543,
+      "trimStartSec": 2.93,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
       "origin": "50% 50%",
@@ -1182,10 +1195,23 @@
       "darkGrade": false
     },
     {
-      "id": "c_B40_091",
+      "id": "c_B39_092",
+      "src": "gray_wolf_full/px_wolf_08.mp4",
+      "startSec": 476.543,
+      "endSec": 479.11,
+      "trimStartSec": 7.07,
+      "zoomFrom": 1.14,
+      "zoomTo": 1.2,
+      "origin": "50% 50%",
+      "credit": "Nicky Pe / Pexels",
+      "flipX": true,
+      "darkGrade": false
+    },
+    {
+      "id": "c_B40_093",
       "src": "gray_wolf_full/nps_grizzly_spring.mp4",
-      "startSec": 471.564,
-      "endSec": 486.016,
+      "startSec": 479.11,
+      "endSec": 493.562,
       "trimStartSec": 14.0,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
@@ -1217,408 +1243,413 @@
       "text": "単体スペックだけなら、わりと{{red:凡人}}。"
     },
     {
-      "startSec": 18.006,
-      "endSec": 23.77,
+      "startSec": 18.166,
+      "endSec": 23.93,
       "text": "それなのに、なぜ北半球の生態系を塗り替えるほどの影響力を持てるのか。"
     },
     {
-      "startSec": 23.77,
-      "endSec": 27.67,
+      "startSec": 23.93,
+      "endSec": 27.83,
       "text": "最終ランクと、最大の天敵の正体は後半で明かす。"
     },
     {
-      "startSec": 28.09,
-      "endSec": 29.313,
+      "startSec": 28.25,
+      "endSec": 29.473,
       "text": "今回のテーマ。"
     },
     {
-      "startSec": 29.313,
-      "endSec": 34.554,
+      "startSec": 29.473,
+      "endSec": 34.714,
       "text": "タイリクオオカミはなぜ「単体{{red:B級}}」で生態系の王になれたのか。"
     },
     {
-      "startSec": 34.554,
-      "endSec": 38.223,
+      "startSec": 34.714,
+      "endSec": 38.383,
       "text": "火力、体格、機動、知能の4軸で見ていこう。"
     },
     {
-      "startSec": 39.273,
-      "endSec": 40.577,
+      "startSec": 39.433,
+      "endSec": 40.737,
       "text": "まず体格は68。"
     },
     {
-      "startSec": 40.577,
-      "endSec": 49.055,
+      "startSec": 40.737,
+      "endSec": 49.215,
       "text": "北方の大型オスでも多くは40〜60キロ前後で、\n400キロを超える{{cyan:ヒグマ}}とは装甲の厚みがまるで違う。"
     },
     {
-      "startSec": 49.475,
-      "endSec": 50.485,
+      "startSec": 49.635,
+      "endSec": 50.645,
       "text": "火力は72。"
     },
     {
-      "startSec": 50.485,
-      "endSec": 57.388,
+      "startSec": 50.645,
+      "endSec": 57.548,
       "text": "大きな獲物を押さえるため、\n体重あたりの咬合力はイヌ科の中でも高めに調整されている。"
     },
     {
-      "startSec": 57.388,
-      "endSec": 63.28,
+      "startSec": 57.548,
+      "endSec": 63.44,
       "text": "それでも、1頭で成獣の{{cyan:エルク}}を倒せる確率は、\nなんとおよそ{{red:2パーセント}}。"
     },
     {
-      "startSec": 63.28,
-      "endSec": 65.637,
+      "startSec": 63.44,
+      "endSec": 65.797,
       "text": "ソロプレイの勝率、{{red:ほぼ絶望}}。"
     },
     {
-      "startSec": 66.057,
-      "endSec": 70.878,
+      "startSec": 66.377,
+      "endSec": 71.198,
       "text": "進化は結果論だが、\nこの種は単体の破壊力にポイントを振らなかった。"
     },
     {
-      "startSec": 71.578,
-      "endSec": 73.282,
+      "startSec": 71.918,
+      "endSec": 73.622,
       "text": "では、何が強いのか。"
     },
     {
-      "startSec": 73.282,
-      "endSec": 80.607,
+      "startSec": 73.622,
+      "endSec": 80.947,
       "text": "答えは機動力90、そして単体でも88、\n群れの連携が乗れば96まで跳ね上がる知能にある。"
     },
     {
-      "startSec": 80.607,
-      "endSec": 89.807,
+      "startSec": 80.947,
+      "endSec": 90.147,
       "text": "短い距離なら時速{{cyan:50キロから60キロ}}で走り、\n何より1日に{{cyan:20キロから50キロ}}以上を移動し続ける持久力がある。"
     },
     {
-      "startSec": 90.857,
-      "endSec": 93.873,
+      "startSec": 91.197,
+      "endSec": 94.213,
       "text": "とはいえ、1頭ではやはり限界がある。"
     },
     {
-      "startSec": 93.873,
-      "endSec": 97.057,
+      "startSec": 94.213,
+      "endSec": 97.397,
       "text": "ここで現実のマッチアップを見てみよう。"
     },
     {
-      "startSec": 97.057,
-      "endSec": 100.073,
+      "startSec": 97.397,
+      "endSec": 100.413,
       "text": "対戦相手は、北半球の重戦車{{cyan:ヒグマ}}だ。"
     },
     {
-      "startSec": 100.493,
-      "endSec": 109.08,
+      "startSec": 100.833,
+      "endSec": 109.42,
       "text": "{{cyan:イエローストーン}}の調査では、オオカミが{{cyan:エルク}}を仕留めても、\n{{cyan:ヒグマ}}に横取りされるケースが何度も記録されている。"
     },
     {
-      "startSec": 109.5,
-      "endSec": 117.833,
+      "startSec": 109.84,
+      "endSec": 118.173,
       "text": "しかも{{cyan:ヒグマ}}に獲物を横取りされたり居座られたりすると、\nオオカミは次の狩りまでの間隔が平均およそ{{red:7.5時間}}も長くなる。"
     },
     {
-      "startSec": 117.833,
-      "endSec": 122.143,
+      "startSec": 118.173,
+      "endSec": 122.483,
       "text": "危険な狩りをすぐやり直すコストを避けていると考えられている。"
     },
     {
-      "startSec": 122.143,
-      "endSec": 124.873,
+      "startSec": 122.483,
+      "endSec": 125.213,
       "text": "要するに、{{cyan:ヒグマ}}にとっての無料配達員。"
     },
     {
-      "startSec": 125.293,
-      "endSec": 129.503,
+      "startSec": 125.793,
+      "endSec": 130.003,
       "text": "1対1では{{cyan:ヒグマ}}に勝てず、\nソロの狩り勝率も{{red:2パーセント}}。"
     },
     {
-      "startSec": 129.503,
-      "endSec": 133.111,
+      "startSec": 130.003,
+      "endSec": 133.611,
       "text": "ここまでの数字だけ見れば、どう見ても{{red:Bランク}}だ。"
     },
     {
-      "startSec": 133.811,
-      "endSec": 139.486,
+      "startSec": 134.331,
+      "endSec": 140.006,
       "text": "だが、オオカミの真価は「パーティ編成」に入った瞬間にバグり始める。"
     },
     {
-      "startSec": 140.186,
-      "endSec": 141.381,
+      "startSec": 140.726,
+      "endSec": 141.921,
       "text": "ここからが本番。"
     },
     {
-      "startSec": 141.381,
-      "endSec": 147.951,
+      "startSec": 141.921,
+      "endSec": 148.491,
       "text": "体重およそ{{cyan:900キロ}}、\nオオカミの{{cyan:20倍}}近い巨体を持つ{{cyan:バイソン}}を相手にしたときのデータだ。"
     },
     {
-      "startSec": 148.371,
-      "endSec": 152.51,
+      "startSec": 148.911,
+      "endSec": 153.053,
       "text": "{{cyan:エルク}}相手なら、狩りの成功率は{{cyan:4頭前後}}で頭打ちになる。"
     },
     {
-      "startSec": 152.51,
-      "endSec": 159.867,
+      "startSec": 153.053,
+      "endSec": 160.416,
       "text": "それ以上頭数が増えても、後ろで見ているだけのサボり個体が出て、\n1頭あたりの貢献度が下がるからだ。"
     },
     {
-      "startSec": 159.867,
-      "endSec": 162.933,
+      "startSec": 160.416,
+      "endSec": 163.484,
       "text": "人間社会のグループ課題でもよくあるやつ。"
     },
     {
-      "startSec": 163.633,
-      "endSec": 172.849,
+      "startSec": 164.204,
+      "endSec": 173.42,
       "text": "ところが、{{cyan:エルク}}の3倍以上も倒しにくく、\n反撃の蹴りや角で命を落とす危険も高い{{cyan:バイソン}}相手になると、話は別だ。"
     },
     {
-      "startSec": 172.849,
-      "endSec": 174.897,
+      "startSec": 173.42,
+      "endSec": 175.468,
       "text": "単体での勝率はほぼゼロ。"
     },
     {
-      "startSec": 174.897,
-      "endSec": 182.919,
+      "startSec": 175.468,
+      "endSec": 183.489,
       "text": "だが、{{cyan:9頭から13頭}}以上の大きな群れで連携すると、\nみんなが本気で動き出し、成功率が跳ね上がる。"
     },
     {
-      "startSec": 183.339,
-      "endSec": 190.46,
+      "startSec": 183.909,
+      "endSec": 191.031,
       "text": "正面で角を引きつける前衛、背後から後脚や腰を狙う遊撃、\n疲れるまで追い立てる持久役。"
     },
     {
-      "startSec": 190.46,
-      "endSec": 196.192,
+      "startSec": 191.031,
+      "endSec": 196.763,
       "text": "体重{{cyan:20倍}}のレイドボスを、\n役割分担と交代攻撃でじわじわと削り切る。"
     },
     {
-      "startSec": 196.612,
-      "endSec": 199.423,
+      "startSec": 197.183,
+      "endSec": 199.994,
       "text": "これがスキル1、常時パーティ連携。"
     },
     {
-      "startSec": 199.423,
-      "endSec": 207.193,
+      "startSec": 199.994,
+      "endSec": 207.764,
       "text": "単体火力72のキャラが、強敵を前にして本気のパーティを組むだけで、\n実質火力92クラスに化ける。"
     },
     {
-      "startSec": 208.243,
-      "endSec": 210.492,
+      "startSec": 208.814,
+      "endSec": 211.063,
       "text": "スキル2は、異次元の持久追走。"
     },
     {
-      "startSec": 210.492,
-      "endSec": 216.19,
+      "startSec": 211.063,
+      "endSec": 216.761,
       "text": "ネコ科のトラやチーターが短期決戦のアサシンなら、\nオオカミは長距離ランナーだ。"
     },
     {
-      "startSec": 216.61,
-      "endSec": 224.173,
+      "startSec": 217.181,
+      "endSec": 224.744,
       "text": "通常のパトロールでも時速8〜10キロ前後で延々と移動し、\n獲物を見つければ何キロも追い続ける。"
     },
     {
-      "startSec": 224.173,
-      "endSec": 229.165,
+      "startSec": 224.744,
+      "endSec": 229.735,
       "text": "瞬発力で一度振り切られても、\n匂いと足跡をたどって再び距離を詰める。"
     },
     {
-      "startSec": 229.585,
-      "endSec": 236.831,
+      "startSec": 230.155,
+      "endSec": 237.401,
       "text": "草食動物の多くは、全速力のスプリントは速くてもすぐ体温が上がり、\n持久戦になるとスタミナが切れる。"
     },
     {
-      "startSec": 236.831,
-      "endSec": 242.266,
+      "startSec": 237.401,
+      "endSec": 242.836,
       "text": "獲物がオーバーヒートして動けなくなったところを、\n群れで包囲して仕留める。"
     },
     {
-      "startSec": 242.266,
-      "endSec": 245.587,
+      "startSec": 242.836,
+      "endSec": 246.157,
       "text": "勝つまで追いかけ回す、一番イヤなタイプの敵。"
     },
     {
-      "startSec": 246.007,
-      "endSec": 249.883,
+      "startSec": 246.737,
+      "endSec": 250.613,
       "text": "さらに、群れの仕組みそのものにも大きな誤解がある。"
     },
     {
-      "startSec": 249.883,
-      "endSec": 252.673,
+      "startSec": 250.613,
+      "endSec": 253.404,
       "text": "スキル3は、家族ベースの社会構造だ。"
     },
     {
-      "startSec": 253.093,
-      "endSec": 259.533,
+      "startSec": 253.824,
+      "endSec": 260.264,
       "text": "よく「一番強いオスが勝ち上がり、\nアルファになる」と言われがちだが、"
     },
     {
-      "startSec": 259.533,
-      "endSec": 264.997,
+      "startSec": 260.264,
+      "endSec": 265.728,
       "text": "実はこれ、昔の狭い飼育下での観察から\n広まった誤解だった。"
     },
     {
-      "startSec": 265.417,
-      "endSec": 277.567,
+      "startSec": 266.148,
+      "endSec": 277.736,
       "text": "野生の群れを長期調査した研究によって、実際の群れは力比べの寄せ集めではなく、\n「お父さんとお母さんの繁殖ペアと、その子どもたち」という家族ユニットだと分かっている。"
     },
     {
-      "startSec": 277.987,
-      "endSec": 283.84,
+      "startSec": 277.736,
+      "endSec": 282.171,
+      "text": "実態はゴリゴリの縦社会じゃなく、\nただのアットホームな家族経営。"
+    },
+    {
+      "startSec": 282.751,
+      "endSec": 288.604,
       "text": "父親が主に狩りや食料調達を引っ張り、\n母親が子育てと巣穴の防衛を担う。"
     },
     {
-      "startSec": 283.84,
-      "endSec": 290.898,
+      "startSec": 288.604,
+      "endSec": 295.663,
       "text": "狩りの技術も危険な相手の避け方も、\n親や年長個体から若い個体へそのまま引き継がれる。"
     },
     {
-      "startSec": 290.898,
-      "endSec": 293.997,
+      "startSec": 295.663,
+      "endSec": 298.762,
       "text": "経験値が次の世代へ継承される仕様だ。"
     },
     {
-      "startSec": 295.047,
-      "endSec": 304.669,
+      "startSec": 299.812,
+      "endSec": 309.433,
       "text": "そして、オオカミが「ただの強い肉食獣」を超えている理由が、\n{{cyan:1995年}}から始まった{{cyan:イエローストーン}}の再導入にある。"
     },
     {
-      "startSec": 305.089,
-      "endSec": 314.184,
+      "startSec": 309.853,
+      "endSec": 318.948,
       "text": "およそ70年ぶりにオオカミが戻ったあと、エサだった{{cyan:エルク}}の数が減り、\nさらにオオカミを警戒して見通しの悪い川辺に長居しなくなった。"
     },
     {
-      "startSec": 314.184,
-      "endSec": 318.305,
+      "startSec": 318.948,
+      "endSec": 323.069,
       "text": "すると、食べ尽くされていたヤナギやポプラが息を吹き返した。"
     },
     {
-      "startSec": 318.725,
-      "endSec": 324.508,
+      "startSec": 323.489,
+      "endSec": 329.272,
       "text": "木が戻れば、それをダムの材料にする{{cyan:ビーバー}}が増え、\n水辺の生き物まで増える。"
     },
     {
-      "startSec": 324.508,
-      "endSec": 330.447,
+      "startSec": 329.272,
+      "endSec": 335.212,
       "text": "頂点捕食者の復活が環境全体を作り変える、\n{{gold:栄養段階カスケード}}と呼ばれる現象だ。"
     },
     {
-      "startSec": 331.147,
-      "endSec": 334.096,
+      "startSec": 335.932,
+      "endSec": 338.881,
       "text": "ただし科学的には注意も必要だ。"
     },
     {
-      "startSec": 334.096,
-      "endSec": 341.764,
+      "startSec": 338.881,
+      "endSec": 346.549,
       "text": "{{cyan:2024年}}の20年規模の長期実験では、\n人間の狩猟や干ばつも大きく影響しており、"
     },
     {
-      "startSec": 341.764,
-      "endSec": 348.449,
+      "startSec": 346.549,
+      "endSec": 353.233,
       "text": "オオカミだけで川の地形まで\n自動回復したわけではないと指摘されている。"
     },
     {
-      "startSec": 348.869,
-      "endSec": 357.823,
+      "startSec": 353.653,
+      "endSec": 362.608,
       "text": "エサの行動を変え、食べ残しをカラスや{{cyan:ヒグマ}}に供給し、\n森のバランス全体を動かす影響力は規格外だ。"
     },
     {
-      "startSec": 357.823,
-      "endSec": 362.14,
+      "startSec": 362.608,
+      "endSec": 366.925,
       "text": "もはや1プレイヤーではなく、\nサーバーの環境調整パッチ。"
     },
     {
-      "startSec": 362.84,
-      "endSec": 366.429,
+      "startSec": 367.645,
+      "endSec": 371.234,
       "text": "では、そんなオオカミの最大の天敵は誰なのか。"
     },
     {
-      "startSec": 366.429,
-      "endSec": 369.528,
+      "startSec": 371.234,
+      "endSec": 374.333,
       "text": "{{cyan:ヒグマ}}か、{{cyan:バイソン}}か、それとも人間か。"
     },
     {
-      "startSec": 369.948,
-      "endSec": 379.582,
+      "startSec": 375.053,
+      "endSec": 384.687,
       "text": "意外なことに、{{cyan:イエローストーン}}のような自然環境で、\n大人のオオカミを最も多く殺しているのは、別の群れの「オオカミ自身」だ。"
     },
     {
-      "startSec": 379.582,
-      "endSec": 384.881,
+      "startSec": 384.687,
+      "endSec": 389.986,
       "text": "自然死因の{{red:50パーセント以上}}を、\n同種同士の縄張り争いが占めている。"
     },
     {
-      "startSec": 385.581,
-      "endSec": 392.219,
+      "startSec": 390.706,
+      "endSec": 397.116,
       "text": "ただし、群れ同士が鉢合わせても、\n実際に死に至るケースは{{red:10パーセント未満}}。"
     },
     {
-      "startSec": 392.219,
-      "endSec": 402.445,
-      "text": "勝敗を決めるのは体の大きさだけでなく、その場にいる頭数の差と、\n前線で戦える経験豊富な年長個体が何頭いるかだという。"
+      "startSec": 397.116,
+      "endSec": 406.471,
+      "text": "勝敗を決めるのは体格だけでなく、その場にいる頭数の差と、\n前線で戦える経験豊富な年長個体が何頭いるかだという。"
     },
     {
-      "startSec": 402.865,
-      "endSec": 411.304,
+      "startSec": 406.891,
+      "endSec": 415.46,
       "text": "最強のパーティの弱点は、同じ戦術を使うライバルパーティと、\n保護区の外での人間による駆除や生息地の分断だった。"
     },
     {
-      "startSec": 411.304,
-      "endSec": 413.961,
+      "startSec": 415.46,
+      "endSec": 418.157,
       "text": "身内同士の{{red:ガチPvP}}が一番キツい。"
     },
     {
-      "startSec": 415.011,
-      "endSec": 417.048,
-      "text": "ここで最終評価をまとめよう。"
+      "startSec": 419.207,
+      "endSec": 424.594,
+      "text": "では、単体{{red:B級}}だった{{red:凡人}}の最終ランクは、\nどこまで跳ね上がったのか。"
     },
     {
-      "startSec": 417.468,
-      "endSec": 422.532,
+      "startSec": 425.014,
+      "endSec": 430.078,
       "text": "単体スペックの平均は79.5で、\n{{red:B級}}からA級下位。"
     },
     {
-      "startSec": 422.532,
-      "endSec": 437.116,
+      "startSec": 430.078,
+      "endSec": 444.662,
       "text": "だが群れ運用を含めると、実効耐久74・火力92・機動92・\n連携知能96で、平均は{{gold:88.5}}まで跳ね上がる。"
     },
     {
-      "startSec": 437.536,
-      "endSec": 439.566,
+      "startSec": 445.082,
+      "endSec": 447.112,
       "text": "外因ペナルティの判定。"
     },
     {
-      "startSec": 439.566,
-      "endSec": 448.238,
+      "startSec": 447.112,
+      "endSec": 455.784,
       "text": "一部地域では人間との軋轢で数を減らしたが、\n再導入や保護で広域に分布を保つため、今回は該当なし。"
     },
     {
-      "startSec": 448.238,
-      "endSec": 449.899,
+      "startSec": 455.784,
+      "endSec": 457.445,
       "text": "最終ランクは{{gold:Sだ}}。"
     },
     {
-      "startSec": 450.319,
-      "endSec": 451.329,
+      "startSec": 457.865,
+      "endSec": 458.875,
       "text": "ロール判定。"
     },
     {
-      "startSec": 451.329,
-      "endSec": 456.716,
+      "startSec": 458.875,
+      "endSec": 464.262,
       "text": "正面から攻撃を受け止めるタンクでも、\n一撃必殺のアサシンでもない。"
     },
     {
-      "startSec": 456.716,
-      "endSec": 462.777,
+      "startSec": 464.262,
+      "endSec": 470.323,
       "text": "仲間と連携して環境ごと支配する、\n{{gold:パーティ特化型タクティカル・コマンダー}}。"
     },
     {
-      "startSec": 463.197,
-      "endSec": 471.144,
+      "startSec": 470.743,
+      "endSec": 478.69,
       "text": "単体では{{cyan:ヒグマ}}に獲物を奪われる中堅キャラが、\n仲間と持久戦を徹底するだけで北半球の主役に躍り出た。"
     },
     {
-      "startSec": 471.564,
-      "endSec": 481.516,
+      "startSec": 479.11,
+      "endSec": 489.062,
       "text": "そのオオカミから獲物を横取りしていた「北半球の略奪者」\n{{cyan:ヒグマ}}の真の実力は、こちらの動画で徹底検証している。"
     }
   ],
@@ -1661,7 +1692,7 @@
       "id": "ov04",
       "type": "action_hud",
       "variant": "badge",
-      "startSec": 22.81,
+      "startSec": 22.97,
       "durationSec": 3.2,
       "badgeText": "最終：？ / 天敵：？",
       "accent": "amber",
@@ -1671,7 +1702,7 @@
     {
       "id": "ov05",
       "type": "stat_pop",
-      "startSec": 33.89,
+      "startSec": 34.05,
       "durationSec": 3.0,
       "label": "4軸解析",
       "value": "HNT / PHY / MOB / IQ",
@@ -1682,7 +1713,7 @@
     {
       "id": "ov06",
       "type": "stat_pop",
-      "startSec": 39.57,
+      "startSec": 39.73,
       "durationSec": 3.5,
       "label": "PHY 体格",
       "value": "68",
@@ -1694,7 +1725,7 @@
     {
       "id": "ov07",
       "type": "stat_pop",
-      "startSec": 49.77,
+      "startSec": 49.93,
       "durationSec": 3.5,
       "label": "HNT 単体火力",
       "value": "72",
@@ -1706,7 +1737,7 @@
     {
       "id": "ov08",
       "type": "stat_pop",
-      "startSec": 58.98,
+      "startSec": 59.13,
       "durationSec": 3.4,
       "label": "ソロ対エルク",
       "value": "成功率 約2%",
@@ -1718,7 +1749,7 @@
     {
       "id": "ov09",
       "type": "stat_pop",
-      "startSec": 73.08,
+      "startSec": 73.42,
       "durationSec": 3.4,
       "label": "MOB 機動持久",
       "value": "90",
@@ -1730,7 +1761,7 @@
     {
       "id": "ov10",
       "type": "stat_pop",
-      "startSec": 82.08,
+      "startSec": 82.42,
       "durationSec": 3.4,
       "label": "1日移動距離",
       "value": "20-50km+",
@@ -1742,7 +1773,7 @@
       "id": "ov11",
       "type": "action_hud",
       "variant": "hp_pair",
-      "startSec": 91.46,
+      "startSec": 91.8,
       "durationSec": 3.8,
       "leftName": "オオカミ",
       "leftHp": 0.42,
@@ -1755,7 +1786,7 @@
     {
       "id": "ov12",
       "type": "stat_pop",
-      "startSec": 113.0,
+      "startSec": 113.34,
       "durationSec": 3.6,
       "label": "強奪後の遅延",
       "value": "+約7.5時間",
@@ -1767,7 +1798,7 @@
       "id": "ov13",
       "type": "action_hud",
       "variant": "badge",
-      "startSec": 134.21,
+      "startSec": 134.73,
       "durationSec": 3.2,
       "badgeText": "パーティ編成解禁",
       "accent": "emerald",
@@ -1777,7 +1808,7 @@
     {
       "id": "ov14",
       "type": "stat_pop",
-      "startSec": 151.17,
+      "startSec": 151.71,
       "durationSec": 3.4,
       "label": "対エルク効率",
       "value": "4頭で頭打ち",
@@ -1788,7 +1819,7 @@
     {
       "id": "ov15",
       "type": "skill_toast",
-      "startSec": 183.94,
+      "startSec": 184.51,
       "durationSec": 3.5,
       "tag": "ACTIVE",
       "title": "3役シフト連携",
@@ -1799,7 +1830,7 @@
     {
       "id": "ov16",
       "type": "stat_pop",
-      "startSec": 197.41,
+      "startSec": 197.98,
       "durationSec": 3.5,
       "label": "HNT 群れ火力",
       "value": "72 → 92",
@@ -1811,7 +1842,7 @@
     {
       "id": "ov17",
       "type": "skill_toast",
-      "startSec": 208.64,
+      "startSec": 209.21,
       "durationSec": 3.4,
       "tag": "PASSIVE",
       "title": "異次元の持久追走",
@@ -1822,7 +1853,7 @@
     {
       "id": "ov18",
       "type": "skill_toast",
-      "startSec": 246.61,
+      "startSec": 247.34,
       "durationSec": 3.4,
       "tag": "PASSIVE",
       "title": "家族ユニット社会",
@@ -1834,7 +1865,7 @@
       "id": "ov19",
       "type": "action_hud",
       "variant": "badge",
-      "startSec": 256.59,
+      "startSec": 257.32,
       "durationSec": 3.4,
       "badgeText": "アルファ説は誤解",
       "accent": "rose",
@@ -1844,7 +1875,7 @@
     {
       "id": "ov20",
       "type": "stat_pop",
-      "startSec": 296.25,
+      "startSec": 301.01,
       "durationSec": 3.4,
       "label": "再導入開始",
       "value": "1995年",
@@ -1856,7 +1887,7 @@
       "id": "ov21",
       "type": "action_hud",
       "variant": "badge",
-      "startSec": 332.15,
+      "startSec": 336.93,
       "durationSec": 3.6,
       "badgeText": "2024年研究の留保",
       "accent": "amber",
@@ -1866,7 +1897,7 @@
     {
       "id": "ov22",
       "type": "stat_pop",
-      "startSec": 371.95,
+      "startSec": 377.05,
       "durationSec": 3.6,
       "label": "自然死因トップ",
       "value": "同種間 50%超",
@@ -1878,7 +1909,7 @@
     {
       "id": "ov23",
       "type": "stat_pop",
-      "startSec": 386.78,
+      "startSec": 391.91,
       "durationSec": 3.4,
       "label": "抗争の致死率",
       "value": "10%未満",
@@ -1890,7 +1921,7 @@
     {
       "id": "ov24",
       "type": "stat_pop",
-      "startSec": 438.14,
+      "startSec": 445.68,
       "durationSec": 3.2,
       "label": "外因ペナルティ",
       "value": "該当なし",
@@ -1902,7 +1933,7 @@
       "id": "ov24b_final_s",
       "type": "action_hud",
       "variant": "badge",
-      "startSec": 447.6,
+      "startSec": 455.14,
       "durationSec": 3.6,
       "badgeText": "FINAL RANK: S",
       "accent": "amber",
@@ -1913,7 +1944,7 @@
       "id": "ov25",
       "type": "action_hud",
       "variant": "badge",
-      "startSec": 452.52,
+      "startSec": 460.06,
       "durationSec": 3.6,
       "badgeText": "タクティカル指揮官",
       "accent": "emerald",
@@ -1924,33 +1955,34 @@
   "diagrams": [
     {
       "id": "D1",
-      "startSec": 140.19,
-      "endSec": 150.45
+      "startSec": 140.73,
+      "endSec": 150.99
     },
     {
       "id": "D2",
-      "startSec": 164.63,
-      "endSec": 176.63
+      "startSec": 165.2,
+      "endSec": 177.2
     },
     {
       "id": "D3",
-      "startSec": 305.59,
-      "endSec": 318.31
+      "startSec": 310.35,
+      "endSec": 323.07
     },
     {
       "id": "D4",
-      "startSec": 418.47,
-      "endSec": 430.47
+      "startSec": 426.01,
+      "endSec": 438.01
     }
   ],
   "tsukkomiSec": [
     15.186,
-    63.376,
-    122.142,
-    160.565,
-    242.494,
-    358.556,
-    411.507
+    63.536,
+    122.482,
+    161.116,
+    243.064,
+    278.129,
+    363.34,
+    415.704
   ],
   "silenceBreaks": [
     {
@@ -1958,55 +1990,59 @@
       "durationSec": 0.3
     },
     {
-      "startSec": 63.076,
+      "startSec": 63.236,
       "durationSec": 0.3
     },
     {
-      "startSec": 121.842,
+      "startSec": 122.182,
       "durationSec": 0.3
     },
     {
-      "startSec": 160.265,
+      "startSec": 160.816,
       "durationSec": 0.3
     },
     {
-      "startSec": 242.194,
+      "startSec": 242.764,
       "durationSec": 0.3
     },
     {
-      "startSec": 358.256,
+      "startSec": 277.829,
       "durationSec": 0.3
     },
     {
-      "startSec": 411.207,
+      "startSec": 363.04,
       "durationSec": 0.3
     },
     {
-      "startSec": 90.407,
+      "startSec": 415.404,
+      "durationSec": 0.3
+    },
+    {
+      "startSec": 90.747,
       "durationSec": 0.45
     },
     {
-      "startSec": 139.736,
+      "startSec": 140.276,
       "durationSec": 0.45
     },
     {
-      "startSec": 294.597,
+      "startSec": 299.362,
       "durationSec": 0.45
     },
     {
-      "startSec": 362.39,
+      "startSec": 367.195,
       "durationSec": 0.45
     },
     {
-      "startSec": 414.561,
+      "startSec": 418.757,
       "durationSec": 0.45
     },
     {
-      "startSec": 369.248,
+      "startSec": 374.353,
       "durationSec": 0.7
     },
     {
-      "startSec": 447.15,
+      "startSec": 454.69,
       "durationSec": 0.45
     }
   ]
