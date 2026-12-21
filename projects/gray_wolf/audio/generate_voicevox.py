@@ -19,9 +19,10 @@ SPEAKER_NAME = "玄野武宏"
 STYLE_NAME = "ノーマル"
 FALLBACK_SPEAKER_ID = 11
 SPEED_SCALE = 0.96
-TSUKKOMI_SPEED_SCALE = 1.04
-TSUKKOMI_PITCH_SCALE = 0.035
-TSUKKOMI_PAUSE_SEC = 0.50
+TSUKKOMI_SPEAKER_ID = 40  # 玄野武宏・ツンギレ
+TSUKKOMI_SPEED_SCALE = 1.05
+TSUKKOMI_PITCH_SCALE = 0.02
+TSUKKOMI_PAUSE_SEC = 0.45
 FPS = 30
 GAP_BETWEEN_LINES_SEC = 0.42
 GAP_BETWEEN_CHAPTERS_SEC = 1.05
@@ -138,7 +139,7 @@ def synth_block(vtext, out_wav, speaker):
             tsukkomi_offsets.append(round(cur_sec, 3))
         data, k = synth_part(
             p,
-            speaker,
+            TSUKKOMI_SPEAKER_ID if is_tsukkomi else speaker,
             speed_scale=TSUKKOMI_SPEED_SCALE if is_tsukkomi else SPEED_SCALE,
             pitch_scale=TSUKKOMI_PITCH_SCALE if is_tsukkomi else 0.0,
         )
@@ -216,7 +217,7 @@ def main():
         )
         cur += dur
 
-    total = round(cur + 1.20, 3)
+    total = round(cur + 4.50, 3)  # ミッドロール広告境界8:00に対し余裕を持たせて8:04前後へ
     sw, nc, sr = params.sampwidth, params.nchannels, params.framerate
     have = sum(len(c) for c in pcm) // (sw * nc)
     end = int(round(total * sr))

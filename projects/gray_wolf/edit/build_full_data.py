@@ -1,12 +1,12 @@
 """
-11_gray_wolf 本編データ生成（studio/src/data/grayWolfFullData.json）
-- 実測 timeline_v0_1.json（480.57s・全40ブロック）＋ asset_ledger.json（commercial_ok: true 29本）から
-  カット表・ハイライト字幕・イベント連動UI・ツッコミSE・無音ブレイク・図解4枠を一括生成
-- 第1章レビュー反映済み:
-  * 0:01 は「タイマン評価：中堅」（S? ネタバレ撤去）、B03 に「最終：？ / 天敵：？」
-  * B04 UI は「HNT / PHY / MOB / IQ」（字幕重複ゼロ・3秒）
-  * nps_wolf_01（ヒグマ vs オオカミ）は中央2頭へ寄りズーム（1.14→1.26, origin 44% 58%）
-  * 1.5秒未満の端数カットゼロ、同一クリップの連続禁止
+11_gray_wolf 本編データ生成 v2（全11項目レビュー反映版）
+- 実測 timeline_v0_1.json（8:04前後）＋ 新規 PD US NPS 映像（wm_wolf_river / wm_wolf_snow_a / wm_wolf_snow_b / nps_beaver_glacier / nps_beaver_buchanan / nps_grizzly_spring）
+- 反映済み修正:
+  * 01:31-01:34 hp_pair 左端見切れ（EventOverlayLayer 側で修正済み）
+  * 06:56 D4 の右上バッジは「?」に変更し、B37「最終ランクはSだ。」の瞬間に FINAL RANK: S バッジを表示
+  * ビーバー映像をヌートリア疑惑の px_beaver_01 から確実な NPS アメリカビーバー（Glacier NP / Buchanan）へ差替
+  * nps_wolf_01（ヒグマ遠景）はヒグマ話題（B02/B09-B11）のみに限定し、B40誘導は近距離ヒグマ（nps_grizzly_spring）へ変更
+  * 字幕を文節ベースの自然な改行（1行18〜22文字目安、単語途中・1文字落ち撲滅）
 """
 
 import json
@@ -21,17 +21,18 @@ NARR_SRC = os.path.join(BASE, "audio", "narration_gray_wolf_full_v0_1.wav")
 NARR_DST = "studio/public/gray_wolf_full/narration_full.wav"
 OUT_JSON = "studio/src/data/grayWolfFullData.json"
 
+# ブロックごとの話題プール
 BLOCK_TOPIC = {
-    "B01": "wolf_pack", "B02": "grizzly", "B03": "wolf_snow", "B04": "wolf_pack",
-    "B05": "wolf_close", "B06": "elk", "B07": "wolf_close", "B08": "wolf_pack",
-    "B09": "grizzly", "B10": "grizzly", "B11": "grizzly", "B12": "wolf_close",
-    "B13": "wolf_pack", "B14": "bison", "B15": "elk", "B16": "bison",
-    "B17": "bison", "B18": "wolf_pack", "B19": "wolf_snow", "B20": "wolf_pack",
+    "B01": "wolf_pack", "B02": "grizzly_vs", "B03": "wolf_snow", "B04": "wolf_pack",
+    "B05": "wolf_close", "B06": "elk", "B07": "wolf_close", "B08": "wolf_snow",
+    "B09": "grizzly_vs", "B10": "grizzly_close", "B11": "grizzly_vs", "B12": "wolf_close",
+    "B13": "wolf_snow", "B14": "bison", "B15": "elk", "B16": "bison",
+    "B17": "bison", "B18": "wolf_pack", "B19": "wolf_snow", "B20": "wolf_river",
     "B21": "elk", "B22": "wolf_pack", "B23": "wolf_close", "B24": "wolf_pack",
-    "B25": "wolf_pack", "B26": "river", "B27": "elk", "B28": "beaver",
-    "B29": "river", "B30": "wolf_pack", "B31": "wolf_snow", "B32": "wolf_pack",
+    "B25": "wolf_snow", "B26": "wolf_river", "B27": "elk", "B28": "beaver",
+    "B29": "wolf_river", "B30": "wolf_river", "B31": "wolf_snow", "B32": "wolf_snow",
     "B33": "wolf_pack", "B34": "wolf_close", "B35": "wolf_snow", "B36": "wolf_pack",
-    "B37": "wolf_snow", "B38": "wolf_pack", "B39": "wolf_snow", "B40": "grizzly",
+    "B37": "wolf_snow", "B38": "wolf_river", "B39": "wolf_snow", "B40": "grizzly_close",
 }
 
 HIGHLIGHT_RULES = [
@@ -40,9 +41,44 @@ HIGHLIGHT_RULES = [
     (r"(ヒグマ|バイソン|エルク|ビーバー|イエローストーン|1995年|2024年|9頭から13頭|4頭前後|20倍|30キロから60キロ台|900キロ|20キロから50キロ|50キロから60キロ)", "cyan"),
 ]
 
+# 単語途中改行・1文字落ちが出た箇所の明示的な文節改行マップ
+EXPLICIT_BREAKS = {
+    "北方の大型オスでも多くは40キロから60キロ前後で、400キロを超えるヒグマとは装甲の厚みがまるで違う。":
+        "北方の大型オスでも多くは40〜60キロ前後で、\n400キロを超えるヒグマとは装甲の厚みがまるで違う。",
+    "イエローストーンの調査では、オオカミが苦労してエルクを仕留めても、においを嗅ぎつけたヒグマに横取りされるケースが何度も記録されている。":
+        "イエローストーンの調査では、オオカミがエルクを仕留めても、\nヒグマに横取りされるケースが何度も記録されている。",
+    "通常のパトロールでも時速8キロ台から10キロ前後で延々と移動し、獲物を見つければ何キロも追い続ける。":
+        "通常のパトロールでも時速8〜10キロ前後で延々と移動し、\n獲物を見つければ何キロも追い続ける。",
+    "2024年に発表された20年規模の長期実験では、エルクの減少には人間の狩猟や干ばつも大きく影響しており、オオカミを戻しただけで川の地形まで自動で元通りになったわけではない、と慎重に指摘されている。":
+        "2024年の20年規模の長期実験では、人間の狩猟や干ばつも影響しており、\nオオカミだけで川の地形まで自動回復したわけではないと指摘されている。",
+    "それでも、エサの行動を変え、食べ残しをカラスやキツネやヒグマに供給し、森のバランス全体を動かす影響力は規格外だ。":
+        "エサの行動を変え、食べ残しをカラスやヒグマに供給し、\n森のバランス全体を動かす影響力は規格外だ。",
+    "勝敗を決めるのは体の大きさだけでなく、その場にいる頭数の差と、前線で戦える経験豊富な年長個体が何頭いるかだという。":
+        "勝敗を決めるのは体格だけでなく、その場にいる頭数の差と、\n前線で戦える経験豊富な年長個体が何頭いるかだという。",
+    "だが実際の生態である群れ運用を含めると、分散による実効耐久74、火力92、包囲網を含めた機動92、連携知能96で、平均は88.5まで跳ね上がる。":
+        "だが群れ運用を含めると、実効耐久74・火力92・機動92・\n連携知能96で、平均は88.5まで跳ね上がる。",
+    "ちなみに、そのオオカミから容赦なく獲物を横取りしていた「北半球の略奪者」ヒグマの真の実力は、こちらの動画で徹底検証している。":
+        "そのオオカミから獲物を横取りしていた「北半球の略奪者」\nヒグマの真の実力は、こちらの動画で徹底検証している。",
+}
+
+
+def wrap_ja(text, max_len=24):
+    if text in EXPLICIT_BREAKS:
+        return EXPLICIT_BREAKS[text]
+    if len(text) <= max_len or "\n" in text:
+        return text
+    # 読点（、）が中央付近にあればそこで2行に分ける
+    mid = len(text) // 2
+    commas = [i for i, ch in enumerate(text) if ch == "、"]
+    if commas:
+        best = min(commas, key=lambda idx: abs(idx - mid))
+        if 8 <= best <= len(text) - 8:
+            return text[: best + 1] + "\n" + text[best + 1 :]
+    return text
+
 
 def highlight_sub(text):
-    out = text
+    out = wrap_ja(text)
     for pat, tone in HIGHLIGHT_RULES:
         out = re.sub(pat, lambda m, t=tone: f"{{{{{t}:{m.group(1)}}}}}", out)
     return out
@@ -53,18 +89,68 @@ def split_sents(text):
     return parts or [text]
 
 
+def make_item(cid, dur, cred, pd=True):
+    return {"id": cid, "duration_sec": dur, "credit": cred + ("（PD）" if pd else "")}
+
+
 def build_pools(ledger):
-    ok = [x for x in ledger if x.get("commercial_ok") and "2160x3840" not in x["type"]]
-    all_w = [x for x in ok if "canis" in x["species"].lower()]
+    # px_beaver_01（ヌートリア疑惑）は完全除外、nps_wolf_01（ヒグマ遠景）は grizzly_vs のみに限定！
+    ok = [
+        x for x in ledger
+        if x.get("commercial_ok")
+        and "2160x3840" not in x["type"]
+        and x["id"] not in ("px_beaver_01", "nps_wolf_01")
+    ]
+    all_w = [
+        {"id": x["id"], "duration_sec": x.get("duration_sec", 15), "credit": x["credit"] + ("（PD）" if "public domain" in x["license"].lower() else "")}
+        for x in ok if "canis" in x["species"].lower()
+    ]
     pools = {
-        "grizzly": [x for x in ok if "grizzly" in x["title"].lower() or x["id"] == "nps_wolf_01"],
-        "bison": [x for x in ok if "bison" in x["species"].lower()],
-        "elk": [x for x in ok if "cervus" in x["species"].lower() or "elk" in x["title"].lower()],
-        "beaver": [x for x in ok if "castor" in x["species"].lower() or "beaver" in x["title"].lower()],
-        "river": [x for x in ok if "river" in x["title"].lower() or "lamar" in x["title"].lower()],
-        "wolf_snow": [x for x in all_w if any(w in x["title"].lower() for w in ("snow", "winter", "sagebrush", "lamar"))],
-        "wolf_pack": [x for x in all_w if any(w in x["title"].lower() for w in ("pack", "two ", "three", "pair", "lamar"))],
-        "wolf_close": all_w,
+        "grizzly_vs": [
+            make_item("nps_wolf_01", 14.0, "NPS / Neal Herbert", True),
+            make_item("nps_grizzly_spring", 48.0, "NPS / Neal Herbert", True),
+        ],
+        "grizzly_close": [
+            make_item("nps_grizzly_spring", 48.0, "NPS / Neal Herbert", True),
+        ],
+        "bison": [
+            {"id": x["id"], "duration_sec": x.get("duration_sec", 20), "credit": x["credit"] + ("（PD）" if "public domain" in x["license"].lower() else "")}
+            for x in ok if "bison" in x["species"].lower()
+        ],
+        "elk": [
+            {"id": x["id"], "duration_sec": x.get("duration_sec", 20), "credit": x["credit"] + ("（PD）" if "public domain" in x["license"].lower() else "")}
+            for x in ok if "cervus" in x["species"].lower() or "elk" in x["title"].lower()
+        ],
+        "beaver": [
+            make_item("nps_beaver_glacier", 40.0, "NPS / Glacier NP", True),
+            make_item("nps_beaver_buchanan", 70.0, "NPS / R. Buchanan", True),
+        ],
+        "wolf_river": [
+            make_item("wm_wolf_river", 58.0, "Yellowstone NPS / Wikimedia", True),
+            make_item("wm_wolf_snow_a", 20.0, "Yellowstone NPS / Wikimedia", True),
+            make_item("wm_wolf_snow_b", 18.0, "Yellowstone NPS / Wikimedia", True),
+        ],
+        "wolf_snow": [
+            make_item("wm_wolf_snow_a", 20.0, "Yellowstone NPS / Wikimedia", True),
+            make_item("wm_wolf_snow_b", 18.0, "Yellowstone NPS / Wikimedia", True),
+            make_item("px_wolf_04", 28.0, "Nicky Pe / Pexels", False),
+            make_item("nps_wolf_04", 26.0, "NPS / Neal Herbert", True),
+        ],
+        "wolf_pack": [
+            make_item("wm_wolf_river", 58.0, "Yellowstone NPS / Wikimedia", True),
+            make_item("nps_wolf_04", 26.0, "NPS / Neal Herbert", True),
+            make_item("nps_wolf_05", 20.0, "NPS / Neal Herbert", True),
+            make_item("px_wolf_01", 12.0, "Nicky Pe / Pexels", False),
+            make_item("px_wolf_02", 18.0, "Nicky Pe / Pexels", False),
+            make_item("px_wolf_03", 28.0, "Nicky Pe / Pexels", False),
+        ],
+        "wolf_close": [
+            make_item("wm_wolf_snow_a", 20.0, "Yellowstone NPS / Wikimedia", True),
+            make_item("wm_wolf_snow_b", 18.0, "Yellowstone NPS / Wikimedia", True),
+            make_item("px_wolf_06", 13.0, "Nicky Pe / Pexels", False),
+            make_item("px_wolf_07", 24.0, "Nicky Pe / Pexels", False),
+            make_item("px_wolf_05", 14.0, "Nicky Pe / Pexels", False),
+        ],
     }
     for k in list(pools.keys()):
         if not pools[k]:
@@ -84,17 +170,16 @@ def main():
     cursor = {k: 0 for k in pools}
     bmap = {l["id"]: l for l in tl["lines"]}
 
-    # Chapter 1 (0-39s) の確定カット（レビュー反映済み・重複ゼロ）
     cuts = []
     last_clip = None
     ch1_fixed = [
         ("px_wolf_01", 0.0, 4.2, 1.0, 1.0, 1.06, "50% 50%", "Nicky Pe / Pexels"),
-        ("px_wolf_06", 4.2, 8.2, 1.5, 1.04, 1.0, "50% 50%", "Nicky Pe / Pexels"),
+        ("wm_wolf_snow_a", 4.2, 8.2, 1.0, 1.02, 1.06, "50% 50%", "Yellowstone NPS / Wikimedia（PD）"),
         ("px_wolf_02", 8.2, 11.4, 2.0, 1.0, 1.05, "50% 50%", "Nicky Pe / Pexels"),
-        ("nps_wolf_01", 11.4, 15.24, 1.0, 1.14, 1.26, "44% 58%", "NPS / Neal Herbert（PD）"),
+        ("nps_wolf_01", 11.4, 15.24, 1.0, 1.16, 1.28, "44% 58%", "NPS / Neal Herbert（PD）"),
         ("px_wolf_07", 15.24, 18.0, 3.0, 1.05, 1.0, "50% 50%", "Nicky Pe / Pexels"),
         ("nps_wolf_04", 18.0, 23.0, 2.0, 1.0, 1.06, "50% 50%", "NPS / Neal Herbert（PD）"),
-        ("px_wolf_04", 23.0, 28.0, 2.0, 1.0, 1.06, "50% 50%", "Nicky Pe / Pexels"),
+        ("wm_wolf_snow_b", 23.0, 28.0, 1.5, 1.0, 1.06, "50% 50%", "Yellowstone NPS / Wikimedia（PD）"),
         ("nps_wolf_05", 28.0, 33.4, 1.5, 1.02, 1.07, "50% 50%", "NPS / Neal Herbert（PD）"),
         ("px_wolf_03", 33.4, bmap["B05"]["start_sec"], 2.5, 1.0, 1.05, "50% 50%", "Nicky Pe / Pexels"),
     ]
@@ -112,7 +197,6 @@ def main():
         })
         last_clip = cid
 
-    # Chapter 2-6 (B05-B40) 自動割当（端数1.5s未満マージ＋連続重複回避）
     cut_num = 10
     for line in tl["lines"]:
         bid = line["id"]
@@ -127,14 +211,13 @@ def main():
         while t < en - 0.1:
             rem = en - t
             dur = rem if rem <= 7.2 else (5.6 if rem - 5.6 >= 2.2 else rem / 2.0)
-            # 連続同一クリップ回避
             item = pool[cursor[topic] % len(pool)]
             if item["id"] == last_clip and len(pool) > 1:
                 cursor[topic] += 1
                 item = pool[cursor[topic] % len(pool)]
             cursor[topic] += 1
-            max_in = max(0.0, float(item.get("duration_sec", 10)) - dur - 0.5)
-            in_sec = round((cursor[topic] * 1.9) % max_in, 2) if max_in > 1.0 else 0.0
+            max_in = max(0.0, float(item.get("duration_sec", 10)) - dur - 0.6)
+            in_sec = round((cursor[topic] * 3.1) % max_in, 2) if max_in > 1.0 else 0.0
             is_grizzly_far = item["id"] == "nps_wolf_01"
             cuts.append({
                 "id": f"c_{bid}_{cut_num:03d}",
@@ -142,16 +225,15 @@ def main():
                 "startSec": round(t, 3),
                 "endSec": round(t + dur, 3),
                 "trimStartSec": in_sec,
-                "zoomFrom": 1.14 if is_grizzly_far else (1.0 if cut_num % 2 == 0 else 1.05),
-                "zoomTo": 1.26 if is_grizzly_far else (1.06 if cut_num % 2 == 0 else 1.0),
+                "zoomFrom": 1.16 if is_grizzly_far else (1.0 if cut_num % 2 == 0 else 1.05),
+                "zoomTo": 1.28 if is_grizzly_far else (1.06 if cut_num % 2 == 0 else 1.0),
                 "origin": "44% 58%" if is_grizzly_far else "50% 50%",
-                "credit": item["credit"] + ("（PD）" if "public domain" in item["license"].lower() else ""),
+                "credit": item["credit"],
             })
             last_clip = item["id"]
             t += dur
             cut_num += 1
 
-    # 字幕（文ごと按分・重要語色分け）
     subs = []
     for line in tl["lines"]:
         sents = split_sents(line["text"])
@@ -167,7 +249,6 @@ def main():
             })
             t += d
 
-    # 4つの図解スロット（計約46.5s / 480.6s = 9.7%、実映像 90.3%！）
     diagrams = [
         {"id": "D1", "startSec": round(bmap["B14"]["start_sec"], 2), "endSec": round(bmap["B14"]["end_sec"] + 2.5, 2)},
         {"id": "D2", "startSec": round(bmap["B16"]["start_sec"] + 1.0, 2), "endSec": round(bmap["B16"]["start_sec"] + 13.0, 2)},
@@ -175,13 +256,11 @@ def main():
         {"id": "D4", "startSec": round(bmap["B36"]["start_sec"] + 1.0, 2), "endSec": round(bmap["B36"]["start_sec"] + 13.0, 2)},
     ]
 
-    # 無音ブレイク（ツッコミ直前0.3s ＋ 章転換0.45s）
     tsukkomis = [t for l in tl["lines"] for t in l.get("tsukkomi_sec", [])]
     silence_breaks = [{"startSec": round(t - 0.30, 3), "durationSec": 0.30} for t in tsukkomis]
     for bid in ("B09", "B14", "B26", "B31", "B35"):
         silence_breaks.append({"startSec": round(bmap[bid]["start_sec"] - 0.45, 3), "durationSec": 0.45})
 
-    # イベント連動UI（ネタバレ回避・重複回避・1〜4秒・12文字以内）
     def ev_st(bid, offset=0.4):
         return round(bmap[bid]["start_sec"] + offset, 2)
 
@@ -209,8 +288,10 @@ def main():
         {"id": "ov21", "type": "action_hud", "variant": "badge", "startSec": ev_st("B29", 1.0), "durationSec": 3.6, "badgeText": "2024年研究の留保", "accent": "amber", "anchor": "top-right", "sfx": "notify"},
         {"id": "ov22", "type": "stat_pop", "startSec": ev_st("B32", 2.0), "durationSec": 3.6, "label": "自然死因トップ", "value": "同種間 50%超", "ratio": 0.52, "accent": "rose", "anchor": "top-left", "sfx": "impact"},
         {"id": "ov23", "type": "stat_pop", "startSec": ev_st("B33", 1.2), "durationSec": 3.4, "label": "抗争の致死率", "value": "10%未満", "ratio": 0.1, "accent": "amber", "anchor": "top-right", "sfx": "notify"},
-        {"id": "ov24", "type": "stat_pop", "startSec": ev_st("B37", 0.6), "durationSec": 3.4, "label": "外因ペナルティ", "value": "該当なし", "accent": "emerald", "anchor": "top-left", "sfx": "buff"},
-        {"id": "ov25", "type": "action_hud", "variant": "badge", "startSec": ev_st("B38", 1.0), "durationSec": 3.6, "badgeText": "タクティカル指揮官", "accent": "emerald", "anchor": "top-right", "sfx": "buff"},
+        {"id": "ov24", "type": "stat_pop", "startSec": ev_st("B37", 0.6), "durationSec": 3.2, "label": "外因ペナルティ", "value": "該当なし", "accent": "emerald", "anchor": "top-left", "sfx": "notify"},
+        # 07:26「最終ランクはSだ。」の瞬間に初めて S を解禁！
+        {"id": "ov24b_final_s", "type": "action_hud", "variant": "badge", "startSec": round(bmap["B37"]["end_sec"] - 2.3, 2), "durationSec": 3.4, "badgeText": "FINAL RANK: S", "accent": "amber", "anchor": "top-right", "sfx": "impact"},
+        {"id": "ov25", "type": "action_hud", "variant": "badge", "startSec": ev_st("B38", 2.2), "durationSec": 3.6, "badgeText": "タクティカル指揮官", "accent": "emerald", "anchor": "top-right", "sfx": "buff"},
     ]
 
     diag_sec = sum(d["endSec"] - d["startSec"] for d in diagrams)

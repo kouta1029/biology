@@ -32,11 +32,11 @@ const ANCHOR_POS: Record<SafeAnchor, React.CSSProperties> = {
 };
 
 const glassStyle = (accent: AccentTone): React.CSSProperties => ({
-  backgroundColor: "rgba(15, 23, 42, 0.46)",
-  backdropFilter: "blur(8px)",
-  WebkitBackdropFilter: "blur(8px)",
-  border: `1.5px solid ${TONE_COLORS[accent].main}`,
-  boxShadow: `0 0 18px ${TONE_COLORS[accent].glow}, 0 8px 24px rgba(0,0,0,0.35)`,
+  backgroundColor: "rgba(15, 23, 42, 0.78)",
+  backdropFilter: "blur(10px)",
+  WebkitBackdropFilter: "blur(10px)",
+  border: `2px solid ${TONE_COLORS[accent].main}`,
+  boxShadow: `0 0 18px ${TONE_COLORS[accent].glow}, 0 8px 24px rgba(0,0,0,0.45)`,
   borderRadius: 10,
   color: "#F8FAFC",
   fontFamily: "'Noto Sans JP', 'Inter', sans-serif",
@@ -245,7 +245,7 @@ const ActionHudView: React.FC<{ ev: ActionHudOverlay; durationFrames: number }> 
           fontSize: 28,
           fontWeight: 900,
           letterSpacing: "0.08em",
-          color: TONE_COLORS[accent].main,
+          color: "#F8FAFC",
         }}
       >
         {ev.badgeText}
@@ -322,19 +322,22 @@ export const EventOverlayLayer: React.FC<{ events: OverlayEvent[]; scale?: numbe
       {normalized.map((ev) => {
         const from = Math.round(ev.startSec * fps);
         const durationInFrames = Math.max(1, Math.round(ev.durationSec * fps));
-        const origin =
-          ev.anchor === "top-right"
-            ? "top right"
-            : ev.anchor === "mid-left"
-            ? "center left"
-            : "top left";
+        const isFullWidthHp = ev.type === "action_hud" && ev.variant === "hp_pair";
+        const effectiveScale = isFullWidthHp ? 1.0 : scale;
+        const origin = isFullWidthHp
+          ? "top center"
+          : ev.anchor === "top-right"
+          ? "top right"
+          : ev.anchor === "mid-left"
+          ? "center left"
+          : "top left";
 
         return (
           <Sequence key={ev.id} from={from} durationInFrames={durationInFrames}>
             <AbsoluteFill
               style={{
                 pointerEvents: "none",
-                transform: `scale(${scale})`,
+                transform: `scale(${effectiveScale})`,
                 transformOrigin: origin,
               }}
             >

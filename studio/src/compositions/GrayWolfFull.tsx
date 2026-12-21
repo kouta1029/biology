@@ -186,7 +186,7 @@ const DiagramCascadeFlow: React.FC<{ progress: number }> = ({ progress }) => {
     { title: "オオカミ再導入", sub: "1995年〜", color: "#38BDF8" },
     { title: "エルク行動変化", sub: "川辺の滞留減", color: "#F59E0B" },
     { title: "ヤナギ・ポプラ回復", sub: "食害が軽減", color: "#10B981" },
-    { title: "ビーバー・水辺生態系", sub: "生息環境が変化", color: "#A78BFA" },
+    { title: "ビーバー・\n水辺の生態系", sub: "生息環境が変化", color: "#A78BFA" },
   ];
   return (
     <div style={{ width: 1440, textAlign: "center" }}>
@@ -213,7 +213,7 @@ const DiagramCascadeFlow: React.FC<{ progress: number }> = ({ progress }) => {
                   boxShadow: active ? `0 0 24px ${n.color}44` : "none",
                 }}
               >
-                <div style={{ fontSize: 28, fontWeight: 800, color: n.color, marginBottom: 10 }}>
+                <div style={{ fontSize: 26, fontWeight: 800, color: n.color, marginBottom: 10, whiteSpace: "pre-line", lineHeight: 1.3 }}>
                   {n.title}
                 </div>
                 <div style={{ fontSize: 22, color: "#E2E8F0" }}>{n.sub}</div>
@@ -260,7 +260,7 @@ const DiagramFinalTier: React.FC<{ progress: number }> = ({ progress }) => {
             transform: `scale(${0.85 + 0.15 * Math.min(1, progress * 1.6)})`,
           }}
         >
-          S
+          ?
         </div>
       </div>
       {axes.map((a) => (
