@@ -767,15 +767,15 @@
     },
     {
       "id": "c_B25_059",
-      "src": "gray_wolf_full/nps_w_pups1.mp4",
+      "src": "gray_wolf_full/nps_wolf_05.mp4",
       "startSec": 294.351,
       "endSec": 299.812,
-      "trimStartSec": 5.48,
-      "zoomFrom": 1.22,
-      "zoomTo": 1.28,
-      "origin": "50% 50%",
-      "credit": "NPS（PD）",
-      "flipX": false,
+      "trimStartSec": 15.6,
+      "zoomFrom": 1.16,
+      "zoomTo": 1.24,
+      "origin": "50% 60%",
+      "credit": "NPS / Neal Herbert（PD）",
+      "flipX": true,
       "darkGrade": false
     },
     {
