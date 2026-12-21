@@ -53,6 +53,7 @@ env/
 node_modules/
 studio/out/
 studio/.remotion/
+studio/.cache/
 studio/public/media/
 studio/public/audio/
 studio/public/models/*.glb

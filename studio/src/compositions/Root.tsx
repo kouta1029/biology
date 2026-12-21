@@ -24,6 +24,7 @@ import { BrownBearKitPreview } from "./BrownBearKitPreview";
 import { BrownBearFullDocumentaryComposition } from "./BrownBearFullDocumentary";
 import { GrayWolfChapter1 } from "./GrayWolfChapter1";
 import { GrayWolfFull } from "./GrayWolfFull";
+import { GrayWolfAudioOnly } from "./GrayWolfAudioOnly";
 import grayWolfFullData from "../data/grayWolfFullData.json";
 import brownBearTimeline from "../data/brownBearTimeline.json";
 import { DeepseaTierFullDocumentaryComposition } from "./DeepseaTierFullDocumentary";
@@ -484,6 +485,14 @@ export const RemotionRoot: React.FC = () => {
         fps={TOKENS.video.fps}
         width={TOKENS.video.width}
         height={TOKENS.video.height}
+      />
+      <Composition
+        id="GrayWolf-Audio"
+        component={GrayWolfAudioOnly}
+        durationInFrames={grayWolfFullData.totalFrames}
+        fps={TOKENS.video.fps}
+        width={320}
+        height={180}
       />
     </>
   );

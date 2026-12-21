@@ -6,6 +6,10 @@
   "scripts": {
     "dev": "remotion studio src/index.ts",
     "typecheck": "tsc --noEmit",
+    "precheck": "node scripts/build_video.mjs --precheck",
+    "render:draft": "node scripts/build_video.mjs --mode=draft",
+    "render:range": "node scripts/build_video.mjs",
+    "render:final": "node scripts/build_video.mjs --mode=final",
     "still:terrain": "remotion still src/index.ts LookDev-Terrain out/lookdev-terrain.png --frame=90 --gl=angle",
     "still:bio": "remotion still src/index.ts LookDev-BioMacro out/lookdev-bio.png --frame=120 --gl=angle",
     "still:xray": "remotion still src/index.ts LookDev-AnatomyXray out/lookdev-xray.png --frame=85 --gl=angle",
