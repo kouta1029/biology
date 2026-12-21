@@ -21,7 +21,8 @@
       "zoomTo": 1.06,
       "origin": "50% 50%",
       "credit": "Nicky Pe / Pexels",
-      "flipX": false
+      "flipX": false,
+      "darkGrade": false
     },
     {
       "id": "c_ch1_02",
@@ -33,7 +34,8 @@
       "zoomTo": 1.06,
       "origin": "50% 50%",
       "credit": "Nicky Pe / Pexels",
-      "flipX": false
+      "flipX": false,
+      "darkGrade": false
     },
     {
       "id": "c_ch1_03",
@@ -45,7 +47,8 @@
       "zoomTo": 1.06,
       "origin": "50% 50%",
       "credit": "Nicky Pe / Pexels",
-      "flipX": false
+      "flipX": false,
+      "darkGrade": false
     },
     {
       "id": "c_ch1_04",
@@ -57,7 +60,8 @@
       "zoomTo": 1.28,
       "origin": "44% 58%",
       "credit": "NPS / Neal Herbert（PD）",
-      "flipX": false
+      "flipX": false,
+      "darkGrade": false
     },
     {
       "id": "c_ch1_05",
@@ -69,7 +73,8 @@
       "zoomTo": 1.06,
       "origin": "50% 50%",
       "credit": "Nicky Pe / Pexels",
-      "flipX": false
+      "flipX": false,
+      "darkGrade": false
     },
     {
       "id": "c_ch1_06",
@@ -81,7 +86,8 @@
       "zoomTo": 1.06,
       "origin": "50% 50%",
       "credit": "NPS / Neal Herbert（PD）",
-      "flipX": false
+      "flipX": false,
+      "darkGrade": false
     },
     {
       "id": "c_ch1_07",
@@ -93,7 +99,8 @@
       "zoomTo": 1.06,
       "origin": "50% 50%",
       "credit": "Nicky Pe / Pexels",
-      "flipX": false
+      "flipX": false,
+      "darkGrade": false
     },
     {
       "id": "c_ch1_08",
@@ -105,7 +112,8 @@
       "zoomTo": 1.06,
       "origin": "50% 50%",
       "credit": "NPS / Neal Herbert（PD）",
-      "flipX": false
+      "flipX": false,
+      "darkGrade": false
     },
     {
       "id": "c_ch1_09",
@@ -117,55 +125,60 @@
       "zoomTo": 1.06,
       "origin": "50% 50%",
       "credit": "Nicky Pe / Pexels",
-      "flipX": false
+      "flipX": false,
+      "darkGrade": false
     },
     {
       "id": "c_B05_010",
-      "src": "gray_wolf_full/nps_w_closeup.mp4",
+      "src": "gray_wolf_full/nps_w_howl.mp4",
       "startSec": 39.273,
       "endSec": 45.073,
-      "trimStartSec": 1,
-      "zoomFrom": 1.0,
-      "zoomTo": 1.06,
+      "trimStartSec": 1.0,
+      "zoomFrom": 1.24,
+      "zoomTo": 1.3,
       "origin": "50% 50%",
       "credit": "NPS / T. Lewis（PD）",
-      "flipX": false
+      "flipX": false,
+      "darkGrade": false
     },
     {
       "id": "c_B05_011",
-      "src": "gray_wolf_full/nps_w_howl.mp4",
+      "src": "gray_wolf_full/nps_w_play.mp4",
       "startSec": 45.073,
       "endSec": 49.475,
-      "trimStartSec": 1,
-      "zoomFrom": 1.0,
-      "zoomTo": 1.06,
+      "trimStartSec": 1.0,
+      "zoomFrom": 1.24,
+      "zoomTo": 1.3,
       "origin": "50% 50%",
       "credit": "NPS / T. Lewis（PD）",
-      "flipX": false
+      "flipX": false,
+      "darkGrade": false
     },
     {
       "id": "c_B06_012",
       "src": "gray_wolf_full/nps_elk_autumn.mp4",
       "startSec": 49.475,
       "endSec": 55.275,
-      "trimStartSec": 2,
+      "trimStartSec": 2.0,
       "zoomFrom": 1.0,
       "zoomTo": 1.06,
       "origin": "50% 50%",
       "credit": "NPS（PD）",
-      "flipX": false
+      "flipX": false,
+      "darkGrade": false
     },
     {
       "id": "c_B06_013",
       "src": "gray_wolf_full/nps_elk_herd.mp4",
       "startSec": 55.275,
       "endSec": 61.075,
-      "trimStartSec": 2,
+      "trimStartSec": 2.0,
       "zoomFrom": 1.0,
       "zoomTo": 1.06,
       "origin": "50% 50%",
       "credit": "NPS / Ethan Crump（PD）",
-      "flipX": false
+      "flipX": false,
+      "darkGrade": false
     },
     {
       "id": "c_B06_014",
@@ -177,59 +190,64 @@
       "zoomTo": 1.06,
       "origin": "50% 50%",
       "credit": "AP Vibes / Pexels",
-      "flipX": false
+      "flipX": false,
+      "darkGrade": false
     },
     {
       "id": "c_B07_015",
-      "src": "gray_wolf_full/nps_w_play.mp4",
+      "src": "gray_wolf_full/nps_w_family.mp4",
       "startSec": 66.057,
       "endSec": 71.578,
-      "trimStartSec": 1,
-      "zoomFrom": 1.0,
-      "zoomTo": 1.06,
+      "trimStartSec": 1.0,
+      "zoomFrom": 1.24,
+      "zoomTo": 1.3,
       "origin": "50% 50%",
       "credit": "NPS / T. Lewis（PD）",
-      "flipX": false
+      "flipX": false,
+      "darkGrade": false
     },
     {
       "id": "c_B08_016",
-      "src": "gray_wolf_full/nps_w_family.mp4",
+      "src": "gray_wolf_full/nps_w_pups1.mp4",
       "startSec": 71.578,
       "endSec": 77.378,
-      "trimStartSec": 1,
-      "zoomFrom": 1.0,
-      "zoomTo": 1.06,
+      "trimStartSec": 1.0,
+      "zoomFrom": 1.22,
+      "zoomTo": 1.28,
       "origin": "50% 50%",
-      "credit": "NPS / T. Lewis（PD）",
-      "flipX": false
+      "credit": "NPS（PD）",
+      "flipX": false,
+      "darkGrade": false
     },
     {
       "id": "c_B08_017",
-      "src": "gray_wolf_full/nps_w_pups1.mp4",
+      "src": "gray_wolf_full/nps_w_pups2.mp4",
       "startSec": 77.378,
       "endSec": 83.178,
-      "trimStartSec": 1,
-      "zoomFrom": 1.0,
-      "zoomTo": 1.06,
+      "trimStartSec": 1.0,
+      "zoomFrom": 1.22,
+      "zoomTo": 1.28,
       "origin": "50% 50%",
       "credit": "NPS（PD）",
-      "flipX": false
+      "flipX": false,
+      "darkGrade": false
     },
     {
       "id": "c_B08_018",
-      "src": "gray_wolf_full/nps_w_pups2.mp4",
+      "src": "gray_wolf_full/px_wolf_11.mp4",
       "startSec": 83.178,
       "endSec": 87.017,
-      "trimStartSec": 1,
+      "trimStartSec": 0.5,
       "zoomFrom": 1.0,
       "zoomTo": 1.06,
       "origin": "50% 50%",
-      "credit": "NPS（PD）",
-      "flipX": false
+      "credit": "Nicky Pe / Pexels",
+      "flipX": false,
+      "darkGrade": false
     },
     {
       "id": "c_B08_019",
-      "src": "gray_wolf_full/px_wolf_08.mp4",
+      "src": "gray_wolf_full/px_wolf_12.mp4",
       "startSec": 87.017,
       "endSec": 90.857,
       "trimStartSec": 0.5,
@@ -237,95 +255,103 @@
       "zoomTo": 1.06,
       "origin": "50% 50%",
       "credit": "Nicky Pe / Pexels",
-      "flipX": false
+      "flipX": false,
+      "darkGrade": false
     },
     {
       "id": "c_B09_020",
       "src": "gray_wolf_full/nps_grizzly_steals.mp4",
       "startSec": 90.857,
       "endSec": 96.657,
-      "trimStartSec": 5,
-      "zoomFrom": 1.0,
-      "zoomTo": 1.06,
-      "origin": "50% 50%",
+      "trimStartSec": 6.0,
+      "zoomFrom": 1.32,
+      "zoomTo": 1.38,
+      "origin": "50% 0%",
       "credit": "NPS / Jacob W. Frank（PD）",
-      "flipX": false
+      "flipX": false,
+      "darkGrade": false
     },
     {
       "id": "c_B09_021",
       "src": "gray_wolf_full/nps_grizzly_spring.mp4",
       "startSec": 96.657,
       "endSec": 100.493,
-      "trimStartSec": 2,
+      "trimStartSec": 2.0,
       "zoomFrom": 1.0,
       "zoomTo": 1.06,
       "origin": "50% 50%",
       "credit": "NPS / Neal Herbert（PD）",
-      "flipX": false
+      "flipX": false,
+      "darkGrade": false
     },
     {
       "id": "c_B10_022",
       "src": "gray_wolf_full/nps_grizzly_steals.mp4",
       "startSec": 100.493,
       "endSec": 106.293,
-      "trimStartSec": 41.33,
-      "zoomFrom": 1.14,
-      "zoomTo": 1.2,
-      "origin": "50% 50%",
+      "trimStartSec": 38.25,
+      "zoomFrom": 1.32,
+      "zoomTo": 1.38,
+      "origin": "50% 0%",
       "credit": "NPS / Jacob W. Frank（PD）",
-      "flipX": false
+      "flipX": false,
+      "darkGrade": false
     },
     {
       "id": "c_B10_023",
       "src": "gray_wolf_full/nps_grizzly_spring.mp4",
       "startSec": 106.293,
       "endSec": 109.5,
-      "trimStartSec": 28.16,
+      "trimStartSec": 26.47,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
       "origin": "50% 50%",
       "credit": "NPS / Neal Herbert（PD）",
-      "flipX": false
+      "flipX": false,
+      "darkGrade": false
     },
     {
       "id": "c_B11_024",
       "src": "gray_wolf_full/nps_wolf_01.mp4",
       "startSec": 109.5,
       "endSec": 115.3,
-      "trimStartSec": 5.09,
+      "trimStartSec": 4.83,
       "zoomFrom": 1.16,
       "zoomTo": 1.28,
       "origin": "44% 58%",
       "credit": "NPS / Neal Herbert（PD）",
-      "flipX": false
+      "flipX": false,
+      "darkGrade": false
     },
     {
       "id": "c_B11_025",
       "src": "gray_wolf_full/nps_grizzly_steals.mp4",
       "startSec": 115.3,
       "endSec": 121.1,
-      "trimStartSec": 25.51,
-      "zoomFrom": 1.14,
-      "zoomTo": 1.2,
-      "origin": "50% 50%",
+      "trimStartSec": 22.68,
+      "zoomFrom": 1.32,
+      "zoomTo": 1.38,
+      "origin": "50% 0%",
       "credit": "NPS / Jacob W. Frank（PD）",
-      "flipX": false
+      "flipX": false,
+      "darkGrade": false
     },
     {
       "id": "c_B11_026",
       "src": "gray_wolf_full/nps_grizzly_spring.mp4",
       "startSec": 121.1,
       "endSec": 125.293,
-      "trimStartSec": 16.42,
+      "trimStartSec": 14.36,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
       "origin": "50% 50%",
       "credit": "NPS / Neal Herbert（PD）",
-      "flipX": false
+      "flipX": false,
+      "darkGrade": false
     },
     {
       "id": "c_B12_027",
-      "src": "gray_wolf_full/px_wolf_09.mp4",
+      "src": "gray_wolf_full/px_wolf_05.mp4",
       "startSec": 125.293,
       "endSec": 131.093,
       "trimStartSec": 0.5,
@@ -333,55 +359,60 @@
       "zoomTo": 1.06,
       "origin": "50% 50%",
       "credit": "Nicky Pe / Pexels",
-      "flipX": false
+      "flipX": false,
+      "darkGrade": false
     },
     {
       "id": "c_B12_028",
-      "src": "gray_wolf_full/px_wolf_11.mp4",
+      "src": "gray_wolf_full/nps_wolf_03.mp4",
       "startSec": 131.093,
       "endSec": 133.811,
       "trimStartSec": 0.5,
       "zoomFrom": 1.0,
       "zoomTo": 1.06,
       "origin": "50% 50%",
-      "credit": "Nicky Pe / Pexels",
-      "flipX": false
+      "credit": "NPS / Neal Herbert（PD）",
+      "flipX": false,
+      "darkGrade": false
     },
     {
       "id": "c_B13_029",
-      "src": "gray_wolf_full/px_wolf_12.mp4",
+      "src": "gray_wolf_full/nps_wolf_06.mp4",
       "startSec": 133.811,
       "endSec": 140.186,
-      "trimStartSec": 0.5,
+      "trimStartSec": 1.0,
       "zoomFrom": 1.0,
       "zoomTo": 1.06,
       "origin": "50% 50%",
-      "credit": "Nicky Pe / Pexels",
-      "flipX": false
+      "credit": "NPS / Neal Herbert（PD）",
+      "flipX": false,
+      "darkGrade": false
     },
     {
       "id": "c_B14_030",
       "src": "gray_wolf_full/px_bison_01.mp4",
       "startSec": 140.186,
       "endSec": 144.279,
-      "trimStartSec": 2,
+      "trimStartSec": 2.0,
       "zoomFrom": 1.0,
       "zoomTo": 1.06,
       "origin": "50% 50%",
       "credit": "John Foster Rossi / Pexels",
-      "flipX": false
+      "flipX": false,
+      "darkGrade": false
     },
     {
       "id": "c_B14_031",
       "src": "gray_wolf_full/nps_prey_04.mp4",
       "startSec": 144.279,
       "endSec": 148.371,
-      "trimStartSec": 2,
+      "trimStartSec": 2.0,
       "zoomFrom": 1.0,
       "zoomTo": 1.06,
       "origin": "50% 50%",
       "credit": "NPS / Neal Herbert（PD）",
-      "flipX": false
+      "flipX": false,
+      "darkGrade": false
     },
     {
       "id": "c_B15_032",
@@ -393,43 +424,47 @@
       "zoomTo": 1.06,
       "origin": "50% 50%",
       "credit": "Ligden E / Pexels",
-      "flipX": false
+      "flipX": false,
+      "darkGrade": false
     },
     {
       "id": "c_B15_033",
       "src": "gray_wolf_full/nps_prey_11.mp4",
       "startSec": 154.171,
       "endSec": 159.971,
-      "trimStartSec": 1,
+      "trimStartSec": 1.0,
       "zoomFrom": 1.0,
       "zoomTo": 1.06,
       "origin": "50% 50%",
       "credit": "NPS / Neal Herbert（PD）",
-      "flipX": false
+      "flipX": false,
+      "darkGrade": false
     },
     {
       "id": "c_B15_034",
       "src": "gray_wolf_full/px_elk_03.mp4",
       "startSec": 159.971,
       "endSec": 163.633,
-      "trimStartSec": 5.61,
+      "trimStartSec": 5.28,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
       "origin": "50% 50%",
       "credit": "AP Vibes / Pexels",
-      "flipX": true
+      "flipX": true,
+      "darkGrade": false
     },
     {
       "id": "c_B16_035",
       "src": "gray_wolf_full/nps_prey_07.mp4",
       "startSec": 163.633,
       "endSec": 169.433,
-      "trimStartSec": 1,
+      "trimStartSec": 1.0,
       "zoomFrom": 1.0,
       "zoomTo": 1.06,
       "origin": "50% 50%",
       "credit": "NPS / Neal Herbert（PD）",
-      "flipX": false
+      "flipX": false,
+      "darkGrade": false
     },
     {
       "id": "c_B16_036",
@@ -441,19 +476,21 @@
       "zoomTo": 1.06,
       "origin": "50% 50%",
       "credit": "Roger Holzberg / Pexels",
-      "flipX": false
+      "flipX": false,
+      "darkGrade": false
     },
     {
       "id": "c_B16_037",
       "src": "gray_wolf_full/nps_prey_05.mp4",
       "startSec": 175.233,
       "endSec": 179.286,
-      "trimStartSec": 1,
+      "trimStartSec": 1.0,
       "zoomFrom": 1.0,
       "zoomTo": 1.06,
       "origin": "50% 50%",
       "credit": "NPS / Neal Herbert（PD）",
-      "flipX": false
+      "flipX": false,
+      "darkGrade": false
     },
     {
       "id": "c_B16_038",
@@ -465,247 +502,268 @@
       "zoomTo": 1.06,
       "origin": "50% 50%",
       "credit": "David Solce / Pexels",
-      "flipX": false
+      "flipX": false,
+      "darkGrade": false
     },
     {
       "id": "c_B17_039",
       "src": "gray_wolf_full/px_bison_01.mp4",
       "startSec": 183.339,
       "endSec": 189.139,
-      "trimStartSec": 33.37,
+      "trimStartSec": 31.35,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
       "origin": "50% 50%",
       "credit": "John Foster Rossi / Pexels",
-      "flipX": true
+      "flipX": true,
+      "darkGrade": false
     },
     {
       "id": "c_B17_040",
       "src": "gray_wolf_full/nps_prey_04.mp4",
       "startSec": 189.139,
       "endSec": 192.875,
-      "trimStartSec": 24.11,
+      "trimStartSec": 22.68,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
       "origin": "50% 50%",
       "credit": "NPS / Neal Herbert（PD）",
-      "flipX": false
+      "flipX": false,
+      "darkGrade": false
     },
     {
       "id": "c_B17_041",
       "src": "gray_wolf_full/nps_prey_07.mp4",
       "startSec": 192.875,
       "endSec": 196.612,
-      "trimStartSec": 16.29,
+      "trimStartSec": 15.3,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
       "origin": "50% 50%",
       "credit": "NPS / Neal Herbert（PD）",
-      "flipX": false
+      "flipX": false,
+      "darkGrade": false
     },
     {
       "id": "c_B18_042",
-      "src": "gray_wolf_full/px_wolf_05.mp4",
+      "src": "gray_wolf_full/wm_wolf_snow_a.mp4",
       "startSec": 196.612,
       "endSec": 202.412,
-      "trimStartSec": 0.5,
+      "trimStartSec": 8.0,
       "zoomFrom": 1.0,
       "zoomTo": 1.06,
       "origin": "50% 50%",
-      "credit": "Nicky Pe / Pexels",
-      "flipX": false
+      "credit": "Yellowstone NPS / Wikimedia（PD）",
+      "flipX": false,
+      "darkGrade": false
     },
     {
       "id": "c_B18_043",
-      "src": "gray_wolf_full/nps_wolf_03.mp4",
+      "src": "gray_wolf_full/px_wolf_01.mp4",
       "startSec": 202.412,
       "endSec": 208.243,
-      "trimStartSec": 0.5,
-      "zoomFrom": 1.0,
-      "zoomTo": 1.06,
+      "trimStartSec": 4.02,
+      "zoomFrom": 1.14,
+      "zoomTo": 1.2,
       "origin": "50% 50%",
-      "credit": "NPS / Neal Herbert（PD）",
-      "flipX": false
+      "credit": "Nicky Pe / Pexels",
+      "flipX": true,
+      "darkGrade": false
     },
     {
       "id": "c_B19_044",
-      "src": "gray_wolf_full/nps_wolf_06.mp4",
+      "src": "gray_wolf_full/px_wolf_10.mp4",
       "startSec": 208.243,
       "endSec": 214.043,
-      "trimStartSec": 1,
-      "zoomFrom": 1.0,
-      "zoomTo": 1.06,
-      "origin": "50% 50%",
-      "credit": "NPS / Neal Herbert（PD）",
-      "flipX": false
-    },
-    {
-      "id": "c_B19_045",
-      "src": "gray_wolf_full/px_wolf_10.mp4",
-      "startSec": 214.043,
-      "endSec": 216.61,
       "trimStartSec": 0.5,
       "zoomFrom": 1.0,
       "zoomTo": 1.06,
       "origin": "50% 50%",
       "credit": "Gabriele Brancati / Pexels",
-      "flipX": false
+      "flipX": false,
+      "darkGrade": false
+    },
+    {
+      "id": "c_B19_045",
+      "src": "gray_wolf_full/wm_wolf_snow_b.mp4",
+      "startSec": 214.043,
+      "endSec": 216.61,
+      "trimStartSec": 2.0,
+      "zoomFrom": 1.0,
+      "zoomTo": 1.06,
+      "origin": "50% 50%",
+      "credit": "Yellowstone NPS / Wikimedia（PD）",
+      "flipX": false,
+      "darkGrade": false
     },
     {
       "id": "c_B20_046",
-      "src": "gray_wolf_full/wm_wolf_snow_a.mp4",
+      "src": "gray_wolf_full/px_wolf_08.mp4",
       "startSec": 216.61,
       "endSec": 222.41,
-      "trimStartSec": 6,
+      "trimStartSec": 0.5,
       "zoomFrom": 1.0,
       "zoomTo": 1.06,
       "origin": "50% 50%",
-      "credit": "Yellowstone NPS / Wikimedia（PD）",
-      "flipX": false
+      "credit": "Nicky Pe / Pexels",
+      "flipX": false,
+      "darkGrade": false
     },
     {
       "id": "c_B20_047",
-      "src": "gray_wolf_full/wm_wolf_snow_b.mp4",
+      "src": "gray_wolf_full/px_wolf_09.mp4",
       "startSec": 222.41,
       "endSec": 229.585,
-      "trimStartSec": 2,
+      "trimStartSec": 0.5,
       "zoomFrom": 1.0,
       "zoomTo": 1.06,
       "origin": "50% 50%",
-      "credit": "Yellowstone NPS / Wikimedia（PD）",
-      "flipX": false
+      "credit": "Nicky Pe / Pexels",
+      "flipX": false,
+      "darkGrade": false
     },
     {
       "id": "c_B21_048",
       "src": "gray_wolf_full/px_elk_02.mp4",
       "startSec": 229.585,
       "endSec": 235.385,
-      "trimStartSec": 1,
+      "trimStartSec": 1.0,
       "zoomFrom": 1.0,
       "zoomTo": 1.06,
       "origin": "50% 50%",
       "credit": "Dean Diemert / Pexels",
-      "flipX": false
+      "flipX": false,
+      "darkGrade": false
     },
     {
       "id": "c_B21_049",
       "src": "gray_wolf_full/px_elk_01.mp4",
       "startSec": 235.385,
       "endSec": 241.185,
-      "trimStartSec": 7.38,
+      "trimStartSec": 6.94,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
       "origin": "50% 50%",
       "credit": "Ligden E / Pexels",
-      "flipX": true
+      "flipX": true,
+      "darkGrade": false
     },
     {
       "id": "c_B21_050",
       "src": "gray_wolf_full/nps_prey_11.mp4",
       "startSec": 241.185,
       "endSec": 246.007,
-      "trimStartSec": 23.06,
+      "trimStartSec": 21.64,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
       "origin": "50% 50%",
       "credit": "NPS / Neal Herbert（PD）",
-      "flipX": false
+      "flipX": false,
+      "darkGrade": false
     },
     {
       "id": "c_B22_051",
-      "src": "gray_wolf_full/nps_w_closeup.mp4",
+      "src": "gray_wolf_full/nps_w_play.mp4",
       "startSec": 246.007,
       "endSec": 253.093,
-      "trimStartSec": 7.39,
-      "zoomFrom": 1.14,
-      "zoomTo": 1.2,
+      "trimStartSec": 6.4,
+      "zoomFrom": 1.24,
+      "zoomTo": 1.3,
       "origin": "50% 50%",
       "credit": "NPS / T. Lewis（PD）",
-      "flipX": false
+      "flipX": false,
+      "darkGrade": false
     },
     {
       "id": "c_B23_052",
-      "src": "gray_wolf_full/px_wolf_01.mp4",
+      "src": "gray_wolf_full/px_wolf_06.mp4",
       "startSec": 253.093,
       "endSec": 258.893,
-      "trimStartSec": 4.28,
+      "trimStartSec": 4.62,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
       "origin": "50% 50%",
       "credit": "Nicky Pe / Pexels",
-      "flipX": true
+      "flipX": true,
+      "darkGrade": false
     },
     {
       "id": "c_B23_053",
-      "src": "gray_wolf_full/px_wolf_06.mp4",
+      "src": "gray_wolf_full/px_wolf_02.mp4",
       "startSec": 258.893,
       "endSec": 265.417,
-      "trimStartSec": 4.45,
+      "trimStartSec": 7.89,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
       "origin": "50% 50%",
       "credit": "Nicky Pe / Pexels",
-      "flipX": true
+      "flipX": true,
+      "darkGrade": false
     },
     {
       "id": "c_B24_054",
-      "src": "gray_wolf_full/nps_w_play.mp4",
+      "src": "gray_wolf_full/nps_w_family.mp4",
       "startSec": 265.417,
       "endSec": 271.217,
-      "trimStartSec": 14.39,
-      "zoomFrom": 1.14,
-      "zoomTo": 1.2,
+      "trimStartSec": 7.15,
+      "zoomFrom": 1.24,
+      "zoomTo": 1.3,
       "origin": "50% 50%",
       "credit": "NPS / T. Lewis（PD）",
-      "flipX": false
+      "flipX": false,
+      "darkGrade": false
     },
     {
       "id": "c_B24_055",
-      "src": "gray_wolf_full/nps_w_family.mp4",
+      "src": "gray_wolf_full/nps_w_pups1.mp4",
       "startSec": 271.217,
       "endSec": 277.987,
-      "trimStartSec": 13.79,
-      "zoomFrom": 1.14,
-      "zoomTo": 1.2,
+      "trimStartSec": 8.91,
+      "zoomFrom": 1.22,
+      "zoomTo": 1.28,
       "origin": "50% 50%",
-      "credit": "NPS / T. Lewis（PD）",
-      "flipX": false
+      "credit": "NPS（PD）",
+      "flipX": false,
+      "darkGrade": false
     },
     {
       "id": "c_B25_056",
-      "src": "gray_wolf_full/nps_w_pups1.mp4",
+      "src": "gray_wolf_full/nps_w_pups2.mp4",
       "startSec": 277.987,
       "endSec": 283.787,
-      "trimStartSec": 14.39,
-      "zoomFrom": 1.14,
-      "zoomTo": 1.2,
+      "trimStartSec": 9.47,
+      "zoomFrom": 1.22,
+      "zoomTo": 1.28,
       "origin": "50% 50%",
       "credit": "NPS（PD）",
-      "flipX": false
+      "flipX": false,
+      "darkGrade": false
     },
     {
       "id": "c_B25_057",
-      "src": "gray_wolf_full/nps_w_pups2.mp4",
+      "src": "gray_wolf_full/nps_w_play.mp4",
       "startSec": 283.787,
       "endSec": 289.587,
-      "trimStartSec": 14.39,
-      "zoomFrom": 1.14,
-      "zoomTo": 1.2,
+      "trimStartSec": 4.18,
+      "zoomFrom": 1.24,
+      "zoomTo": 1.3,
       "origin": "50% 50%",
-      "credit": "NPS（PD）",
-      "flipX": false
+      "credit": "NPS / T. Lewis（PD）",
+      "flipX": false,
+      "darkGrade": false
     },
     {
       "id": "c_B25_058",
-      "src": "gray_wolf_full/px_wolf_02.mp4",
+      "src": "gray_wolf_full/nps_w_family.mp4",
       "startSec": 289.587,
       "endSec": 295.047,
-      "trimStartSec": 9.02,
-      "zoomFrom": 1.14,
-      "zoomTo": 1.2,
+      "trimStartSec": 4.28,
+      "zoomFrom": 1.24,
+      "zoomTo": 1.3,
       "origin": "50% 50%",
-      "credit": "Nicky Pe / Pexels",
-      "flipX": true
+      "credit": "NPS / T. Lewis（PD）",
+      "flipX": false,
+      "darkGrade": false
     },
     {
       "id": "c_B26_059",
@@ -717,130 +775,128 @@
       "zoomTo": 1.06,
       "origin": "50% 50%",
       "credit": "Physical Pixel / Pexels",
-      "flipX": false
+      "flipX": false,
+      "darkGrade": false
     },
     {
       "id": "c_B26_060",
       "src": "gray_wolf_full/nps_prey_05.mp4",
       "startSec": 300.847,
       "endSec": 305.089,
-      "trimStartSec": 9.78,
+      "trimStartSec": 9.21,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
       "origin": "50% 50%",
       "credit": "NPS / Neal Herbert（PD）",
-      "flipX": false
+      "flipX": false,
+      "darkGrade": false
     },
     {
       "id": "c_B27_061",
       "src": "gray_wolf_full/nps_elk_autumn.mp4",
       "startSec": 305.089,
       "endSec": 310.889,
-      "trimStartSec": 41.43,
+      "trimStartSec": 38.89,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
       "origin": "50% 50%",
       "credit": "NPS（PD）",
-      "flipX": false
+      "flipX": false,
+      "darkGrade": false
     },
     {
       "id": "c_B27_062",
       "src": "gray_wolf_full/nps_elk_herd.mp4",
       "startSec": 310.889,
       "endSec": 314.807,
-      "trimStartSec": 33.92,
+      "trimStartSec": 31.86,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
       "origin": "50% 50%",
       "credit": "NPS / Ethan Crump（PD）",
-      "flipX": false
+      "flipX": false,
+      "darkGrade": false
     },
     {
       "id": "c_B27_063",
       "src": "gray_wolf_full/px_elk_02.mp4",
       "startSec": 314.807,
       "endSec": 318.725,
-      "trimStartSec": 16.18,
+      "trimStartSec": 15.2,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
       "origin": "50% 50%",
       "credit": "Dean Diemert / Pexels",
-      "flipX": true
+      "flipX": true,
+      "darkGrade": false
     },
     {
       "id": "c_B28_064",
       "src": "gray_wolf_full/nps_beaver_glacier.mp4",
       "startSec": 318.725,
-      "endSec": 324.525,
-      "trimStartSec": 2,
+      "endSec": 331.147,
+      "trimStartSec": 6.5,
       "zoomFrom": 1.0,
       "zoomTo": 1.06,
       "origin": "50% 50%",
       "credit": "NPS / Glacier NP（PD）",
-      "flipX": false
+      "flipX": false,
+      "darkGrade": false
     },
     {
-      "id": "c_B28_065",
-      "src": "gray_wolf_full/nps_beaver_buchanan.mp4",
-      "startSec": 324.525,
-      "endSec": 331.147,
-      "trimStartSec": 4,
-      "zoomFrom": 1.0,
-      "zoomTo": 1.06,
-      "origin": "50% 50%",
-      "credit": "NPS / R. Buchanan（PD）",
-      "flipX": false
-    },
-    {
-      "id": "c_B29_066",
+      "id": "c_B29_065",
       "src": "gray_wolf_full/px_river_01.mp4",
       "startSec": 331.147,
       "endSec": 336.947,
-      "trimStartSec": 2.42,
+      "trimStartSec": 2.3,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
       "origin": "50% 50%",
       "credit": "Physical Pixel / Pexels",
-      "flipX": true
+      "flipX": true,
+      "darkGrade": false
     },
     {
-      "id": "c_B29_067",
+      "id": "c_B29_066",
       "src": "gray_wolf_full/px_elk_03.mp4",
       "startSec": 336.947,
       "endSec": 342.747,
-      "trimStartSec": 2.63,
+      "trimStartSec": 2.33,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
       "origin": "50% 50%",
       "credit": "AP Vibes / Pexels",
-      "flipX": true
+      "flipX": true,
+      "darkGrade": false
     },
     {
-      "id": "c_B29_068",
+      "id": "c_B29_067",
       "src": "gray_wolf_full/px_elk_02.mp4",
       "startSec": 342.747,
       "endSec": 348.869,
-      "trimStartSec": 8.8,
+      "trimStartSec": 7.68,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
       "origin": "50% 50%",
       "credit": "Dean Diemert / Pexels",
-      "flipX": true
+      "flipX": true,
+      "darkGrade": false
+    },
+    {
+      "id": "c_B30_068",
+      "src": "gray_wolf_full/nps_w_howl.mp4",
+      "startSec": 348.869,
+      "endSec": 354.669,
+      "trimStartSec": 7.15,
+      "zoomFrom": 1.24,
+      "zoomTo": 1.3,
+      "origin": "50% 50%",
+      "credit": "NPS / T. Lewis（PD）",
+      "flipX": false,
+      "darkGrade": false
     },
     {
       "id": "c_B30_069",
-      "src": "gray_wolf_full/px_wolf_08.mp4",
-      "startSec": 348.869,
-      "endSec": 354.669,
-      "trimStartSec": 5.52,
-      "zoomFrom": 1.14,
-      "zoomTo": 1.2,
-      "origin": "50% 50%",
-      "credit": "Nicky Pe / Pexels",
-      "flipX": true
-    },
-    {
-      "id": "c_B30_070",
       "src": "gray_wolf_full/wm_wolf_river.mp4",
       "startSec": 354.669,
       "endSec": 358.755,
@@ -849,295 +905,294 @@
       "zoomTo": 1.06,
       "origin": "50% 50%",
       "credit": "Yellowstone NPS / Wikimedia（PD）",
-      "flipX": false
+      "flipX": false,
+      "darkGrade": false
     },
     {
-      "id": "c_B30_071",
-      "src": "gray_wolf_full/px_wolf_09.mp4",
+      "id": "c_B30_070",
+      "src": "gray_wolf_full/px_wolf_11.mp4",
       "startSec": 358.755,
       "endSec": 362.84,
-      "trimStartSec": 4.72,
+      "trimStartSec": 7.35,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
       "origin": "50% 50%",
       "credit": "Nicky Pe / Pexels",
-      "flipX": true
+      "flipX": true,
+      "darkGrade": false
     },
     {
-      "id": "c_B31_072",
+      "id": "c_B31_071",
       "src": "gray_wolf_full/px_wolf_07.mp4",
       "startSec": 362.84,
       "endSec": 369.948,
-      "trimStartSec": 11.1,
+      "trimStartSec": 10.45,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
       "origin": "50% 50%",
       "credit": "Nicky Pe / Pexels",
-      "flipX": true
+      "flipX": true,
+      "darkGrade": false
     },
     {
-      "id": "c_B32_073",
+      "id": "c_B32_072",
       "src": "gray_wolf_full/nps_wolf_04.mp4",
       "startSec": 369.948,
       "endSec": 375.748,
-      "trimStartSec": 14.15,
+      "trimStartSec": 13.37,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
       "origin": "50% 50%",
       "credit": "NPS / Neal Herbert（PD）",
-      "flipX": false
+      "flipX": false,
+      "darkGrade": true
     },
     {
-      "id": "c_B32_074",
+      "id": "c_B32_073",
       "src": "gray_wolf_full/px_wolf_04.mp4",
       "startSec": 375.748,
       "endSec": 381.548,
-      "trimStartSec": 15.01,
+      "trimStartSec": 14.11,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
       "origin": "50% 50%",
       "credit": "Nicky Pe / Pexels",
-      "flipX": true
+      "flipX": true,
+      "darkGrade": true
     },
     {
-      "id": "c_B32_075",
+      "id": "c_B32_074",
       "src": "gray_wolf_full/nps_wolf_05.mp4",
       "startSec": 381.548,
       "endSec": 385.581,
-      "trimStartSec": 11.34,
+      "trimStartSec": 10.7,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
       "origin": "50% 50%",
       "credit": "NPS / Neal Herbert（PD）",
-      "flipX": false
+      "flipX": false,
+      "darkGrade": true
     },
     {
-      "id": "c_B33_076",
+      "id": "c_B33_075",
       "src": "gray_wolf_full/px_wolf_03.mp4",
       "startSec": 385.581,
       "endSec": 391.381,
-      "trimStartSec": 15.01,
+      "trimStartSec": 14.11,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
       "origin": "50% 50%",
       "credit": "Nicky Pe / Pexels",
-      "flipX": true
+      "flipX": true,
+      "darkGrade": true
+    },
+    {
+      "id": "c_B33_076",
+      "src": "gray_wolf_full/px_wolf_12.mp4",
+      "startSec": 391.381,
+      "endSec": 397.181,
+      "trimStartSec": 6.94,
+      "zoomFrom": 1.14,
+      "zoomTo": 1.2,
+      "origin": "50% 50%",
+      "credit": "Nicky Pe / Pexels",
+      "flipX": true,
+      "darkGrade": true
     },
     {
       "id": "c_B33_077",
-      "src": "gray_wolf_full/nps_w_howl.mp4",
-      "startSec": 391.381,
-      "endSec": 397.181,
-      "trimStartSec": 14.39,
-      "zoomFrom": 1.14,
-      "zoomTo": 1.2,
-      "origin": "50% 50%",
-      "credit": "NPS / T. Lewis（PD）",
-      "flipX": false
-    },
-    {
-      "id": "c_B33_078",
-      "src": "gray_wolf_full/px_wolf_11.mp4",
+      "src": "gray_wolf_full/px_wolf_05.mp4",
       "startSec": 397.181,
       "endSec": 402.865,
-      "trimStartSec": 6.83,
+      "trimStartSec": 5.27,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
       "origin": "50% 50%",
       "credit": "Nicky Pe / Pexels",
-      "flipX": true
+      "flipX": true,
+      "darkGrade": true
+    },
+    {
+      "id": "c_B34_078",
+      "src": "gray_wolf_full/nps_wolf_03.mp4",
+      "startSec": 402.865,
+      "endSec": 408.665,
+      "trimStartSec": 3.46,
+      "zoomFrom": 1.14,
+      "zoomTo": 1.2,
+      "origin": "50% 50%",
+      "credit": "NPS / Neal Herbert（PD）",
+      "flipX": false,
+      "darkGrade": true
     },
     {
       "id": "c_B34_079",
-      "src": "gray_wolf_full/px_wolf_12.mp4",
-      "startSec": 402.865,
-      "endSec": 408.665,
-      "trimStartSec": 7.38,
-      "zoomFrom": 1.14,
-      "zoomTo": 1.2,
-      "origin": "50% 50%",
-      "credit": "Nicky Pe / Pexels",
-      "flipX": true
-    },
-    {
-      "id": "c_B34_080",
-      "src": "gray_wolf_full/px_wolf_05.mp4",
+      "src": "gray_wolf_full/nps_wolf_06.mp4",
       "startSec": 408.665,
       "endSec": 415.011,
-      "trimStartSec": 5.18,
+      "trimStartSec": 5.67,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
       "origin": "50% 50%",
-      "credit": "Nicky Pe / Pexels",
-      "flipX": true
+      "credit": "NPS / Neal Herbert（PD）",
+      "flipX": false,
+      "darkGrade": true
     },
     {
-      "id": "c_B35_081",
-      "src": "gray_wolf_full/nps_wolf_03.mp4",
+      "id": "c_B35_080",
+      "src": "gray_wolf_full/wm_wolf_snow_a.mp4",
       "startSec": 415.011,
       "endSec": 417.468,
-      "trimStartSec": 5.73,
+      "trimStartSec": 13.19,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
       "origin": "50% 50%",
-      "credit": "NPS / Neal Herbert（PD）",
-      "flipX": false
+      "credit": "Yellowstone NPS / Wikimedia（PD）",
+      "flipX": true,
+      "darkGrade": false
     },
     {
-      "id": "c_B36_082",
-      "src": "gray_wolf_full/nps_wolf_06.mp4",
+      "id": "c_B36_081",
+      "src": "gray_wolf_full/px_wolf_10.mp4",
       "startSec": 417.468,
       "endSec": 423.268,
-      "trimStartSec": 6.33,
-      "zoomFrom": 1.14,
-      "zoomTo": 1.2,
-      "origin": "50% 50%",
-      "credit": "NPS / Neal Herbert（PD）",
-      "flipX": false
-    },
-    {
-      "id": "c_B36_083",
-      "src": "gray_wolf_full/px_wolf_10.mp4",
-      "startSec": 423.268,
-      "endSec": 429.068,
-      "trimStartSec": 5.52,
+      "trimStartSec": 5.2,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
       "origin": "50% 50%",
       "credit": "Gabriele Brancati / Pexels",
-      "flipX": true
+      "flipX": true,
+      "darkGrade": false
+    },
+    {
+      "id": "c_B36_082",
+      "src": "gray_wolf_full/wm_wolf_snow_b.mp4",
+      "startSec": 423.268,
+      "endSec": 429.068,
+      "trimStartSec": 7.57,
+      "zoomFrom": 1.14,
+      "zoomTo": 1.2,
+      "origin": "50% 50%",
+      "credit": "Yellowstone NPS / Wikimedia（PD）",
+      "flipX": true,
+      "darkGrade": false
+    },
+    {
+      "id": "c_B36_083",
+      "src": "gray_wolf_full/px_wolf_01.mp4",
+      "startSec": 429.068,
+      "endSec": 434.868,
+      "trimStartSec": 2.33,
+      "zoomFrom": 1.14,
+      "zoomTo": 1.2,
+      "origin": "50% 50%",
+      "credit": "Nicky Pe / Pexels",
+      "flipX": true,
+      "darkGrade": false
     },
     {
       "id": "c_B36_084",
-      "src": "gray_wolf_full/wm_wolf_snow_a.mp4",
-      "startSec": 429.068,
-      "endSec": 434.868,
-      "trimStartSec": 10.71,
-      "zoomFrom": 1.14,
-      "zoomTo": 1.2,
-      "origin": "50% 50%",
-      "credit": "Yellowstone NPS / Wikimedia（PD）",
-      "flipX": true
-    },
-    {
-      "id": "c_B36_085",
-      "src": "gray_wolf_full/wm_wolf_snow_b.mp4",
+      "src": "gray_wolf_full/px_wolf_06.mp4",
       "startSec": 434.868,
       "endSec": 437.536,
-      "trimStartSec": 9.89,
+      "trimStartSec": 3.57,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
       "origin": "50% 50%",
-      "credit": "Yellowstone NPS / Wikimedia（PD）",
-      "flipX": true
+      "credit": "Nicky Pe / Pexels",
+      "flipX": true,
+      "darkGrade": false
+    },
+    {
+      "id": "c_B37_085",
+      "src": "gray_wolf_full/px_wolf_02.mp4",
+      "startSec": 437.536,
+      "endSec": 443.336,
+      "trimStartSec": 4.78,
+      "zoomFrom": 1.14,
+      "zoomTo": 1.2,
+      "origin": "50% 50%",
+      "credit": "Nicky Pe / Pexels",
+      "flipX": true,
+      "darkGrade": false
     },
     {
       "id": "c_B37_086",
-      "src": "gray_wolf_full/px_wolf_01.mp4",
-      "startSec": 437.536,
-      "endSec": 443.336,
-      "trimStartSec": 2.63,
-      "zoomFrom": 1.14,
-      "zoomTo": 1.2,
-      "origin": "50% 50%",
-      "credit": "Nicky Pe / Pexels",
-      "flipX": true
-    },
-    {
-      "id": "c_B37_087",
-      "src": "gray_wolf_full/px_wolf_06.mp4",
+      "src": "gray_wolf_full/px_wolf_03.mp4",
       "startSec": 443.336,
       "endSec": 450.319,
-      "trimStartSec": 2.57,
+      "trimStartSec": 7.43,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
       "origin": "50% 50%",
       "credit": "Nicky Pe / Pexels",
-      "flipX": true
+      "flipX": true,
+      "darkGrade": false
+    },
+    {
+      "id": "c_B38_087",
+      "src": "gray_wolf_full/px_wolf_11.mp4",
+      "startSec": 450.319,
+      "endSec": 456.119,
+      "trimStartSec": 3.53,
+      "zoomFrom": 1.14,
+      "zoomTo": 1.2,
+      "origin": "50% 50%",
+      "credit": "Nicky Pe / Pexels",
+      "flipX": true,
+      "darkGrade": false
     },
     {
       "id": "c_B38_088",
-      "src": "gray_wolf_full/px_wolf_02.mp4",
-      "startSec": 450.319,
-      "endSec": 456.119,
-      "trimStartSec": 5.41,
-      "zoomFrom": 1.14,
-      "zoomTo": 1.2,
-      "origin": "50% 50%",
-      "credit": "Nicky Pe / Pexels",
-      "flipX": true
-    },
-    {
-      "id": "c_B38_089",
-      "src": "gray_wolf_full/px_wolf_08.mp4",
+      "src": "gray_wolf_full/px_wolf_04.mp4",
       "startSec": 456.119,
       "endSec": 463.197,
-      "trimStartSec": 2.89,
+      "trimStartSec": 7.4,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
       "origin": "50% 50%",
       "credit": "Nicky Pe / Pexels",
-      "flipX": true
+      "flipX": true,
+      "darkGrade": false
+    },
+    {
+      "id": "c_B39_089",
+      "src": "gray_wolf_full/px_wolf_12.mp4",
+      "startSec": 463.197,
+      "endSec": 468.997,
+      "trimStartSec": 3.83,
+      "zoomFrom": 1.14,
+      "zoomTo": 1.2,
+      "origin": "50% 50%",
+      "credit": "Nicky Pe / Pexels",
+      "flipX": true,
+      "darkGrade": false
     },
     {
       "id": "c_B39_090",
-      "src": "gray_wolf_full/px_wolf_09.mp4",
-      "startSec": 463.197,
-      "endSec": 468.997,
-      "trimStartSec": 2.28,
-      "zoomFrom": 1.14,
-      "zoomTo": 1.2,
-      "origin": "50% 50%",
-      "credit": "Nicky Pe / Pexels",
-      "flipX": true
-    },
-    {
-      "id": "c_B39_091",
-      "src": "gray_wolf_full/px_wolf_04.mp4",
+      "src": "gray_wolf_full/px_wolf_05.mp4",
       "startSec": 468.997,
       "endSec": 471.564,
-      "trimStartSec": 10.04,
+      "trimStartSec": 3.9,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
       "origin": "50% 50%",
       "credit": "Nicky Pe / Pexels",
-      "flipX": true
+      "flipX": true,
+      "darkGrade": false
     },
     {
-      "id": "c_B40_092",
-      "src": "gray_wolf_full/px_wolf_03.mp4",
+      "id": "c_B40_091",
+      "src": "gray_wolf_full/nps_grizzly_spring.mp4",
       "startSec": 471.564,
-      "endSec": 477.364,
-      "trimStartSec": 8.91,
-      "zoomFrom": 1.14,
-      "zoomTo": 1.2,
-      "origin": "50% 50%",
-      "credit": "Nicky Pe / Pexels",
-      "flipX": true
-    },
-    {
-      "id": "c_B40_093",
-      "src": "gray_wolf_full/px_wolf_11.mp4",
-      "startSec": 477.364,
-      "endSec": 483.164,
-      "trimStartSec": 4.03,
-      "zoomFrom": 1.14,
-      "zoomTo": 1.2,
-      "origin": "50% 50%",
-      "credit": "Nicky Pe / Pexels",
-      "flipX": true
-    },
-    {
-      "id": "c_B40_094",
-      "src": "gray_wolf_full/px_wolf_12.mp4",
-      "startSec": 483.164,
       "endSec": 486.016,
-      "trimStartSec": 5.42,
+      "trimStartSec": 14.0,
       "zoomFrom": 1.14,
       "zoomTo": 1.2,
       "origin": "50% 50%",
-      "credit": "Nicky Pe / Pexels",
-      "flipX": true
+      "credit": "NPS / Neal Herbert（PD）",
+      "flipX": false,
+      "darkGrade": false
     }
   ],
   "subs": [
@@ -1393,8 +1448,13 @@
     },
     {
       "startSec": 253.093,
+      "endSec": 259.533,
+      "text": "よく「一番強いオスが勝ち上がり、\nアルファになる」と言われがちだが、"
+    },
+    {
+      "startSec": 259.533,
       "endSec": 264.997,
-      "text": "よく「群れの中で一番強いオスが力ずくで勝ち上がり、アルファと呼ばれるボスになる」と言われがちだが、\n実はこれ、昔の狭い飼育下での観察から広まった誤解だった。"
+      "text": "実はこれ、昔の狭い飼育下での観察から\n広まった誤解だった。"
     },
     {
       "startSec": 265.417,
@@ -1443,13 +1503,18 @@
     },
     {
       "startSec": 331.147,
-      "endSec": 333.444,
+      "endSec": 334.096,
       "text": "ただし科学的には注意も必要だ。"
     },
     {
-      "startSec": 333.444,
+      "startSec": 334.096,
+      "endSec": 341.764,
+      "text": "{{cyan:2024年}}の20年規模の長期実験では、\n人間の狩猟や干ばつも大きく影響しており、"
+    },
+    {
+      "startSec": 341.764,
       "endSec": 348.449,
-      "text": "{{cyan:2024年}}の20年規模の長期実験では、人間の狩猟や干ばつも影響しており、\nオオカミだけで川の地形まで自動回復したわけではないと指摘されている。"
+      "text": "オオカミだけで川の地形まで\n自動回復したわけではないと指摘されている。"
     },
     {
       "startSec": 348.869,
@@ -1489,7 +1554,7 @@
     {
       "startSec": 392.219,
       "endSec": 402.445,
-      "text": "勝敗を決めるのは体格だけでなく、その場にいる頭数の差と、\n前線で戦える経験豊富な年長個体が何頭いるかだという。"
+      "text": "勝敗を決めるのは体の大きさだけでなく、その場にいる頭数の差と、\n前線で戦える経験豊富な年長個体が何頭いるかだという。"
     },
     {
       "startSec": 402.865,
@@ -1712,7 +1777,7 @@
     {
       "id": "ov14",
       "type": "stat_pop",
-      "startSec": 149.37,
+      "startSec": 151.17,
       "durationSec": 3.4,
       "label": "対エルク効率",
       "value": "4頭で頭打ち",
@@ -1838,7 +1903,7 @@
       "type": "action_hud",
       "variant": "badge",
       "startSec": 447.6,
-      "durationSec": 3.4,
+      "durationSec": 3.6,
       "badgeText": "FINAL RANK: S",
       "accent": "amber",
       "anchor": "top-right",
@@ -1934,6 +1999,14 @@
     },
     {
       "startSec": 414.561,
+      "durationSec": 0.45
+    },
+    {
+      "startSec": 369.248,
+      "durationSec": 0.7
+    },
+    {
+      "startSec": 447.15,
       "durationSec": 0.45
     }
   ]

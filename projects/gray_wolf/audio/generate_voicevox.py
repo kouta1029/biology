@@ -26,9 +26,10 @@ TSUKKOMI_PAUSE_SEC = 0.45
 FPS = 30
 GAP_BETWEEN_LINES_SEC = 0.42
 GAP_BETWEEN_CHAPTERS_SEC = 1.05
-TURN_PAUSE_SEC = 0.70
+TSUKKOMI_AFTER_GAP_SEC = 0.58  # オチ・ツッコミ後の「笑い待ち」余白（0.4〜0.6秒）
+TURN_PAUSE_SEC = 0.72          # クイズ正解発表（B32等）のタメ
 TURN_WORDS = ("だが", "ところが", "ただし", "しかし", "では、")
-TURN_BLOCKS = {"B09", "B14", "B26", "B31", "B35"}
+TURN_BLOCKS = {"B09", "B14", "B26", "B31", "B32", "B35"}
 
 # 6部構成: ①導入 ②単体性能 ③前倒し対決(ヒグマ/バイソン) ④スキル(持久・家族) ⑤カスケード/天敵 ⑥判定
 CHAPTERS = [
@@ -179,17 +180,21 @@ def main():
     speaker = resolve_speaker()
     print("speaker id:", speaker)
 
-    records, pcm, params, cur, prev_ch = [], [], None, 0.30, None
+    records, pcm, params, cur, prev_ch, prev_had_ts = [], [], None, 0.30, None, False
     for i, (bid, text) in enumerate(disp, 1):
         ch = chapter_of(bid)
         vtext = vv[bid]
         if prev_ch is not None:
-            cur += GAP_BETWEEN_CHAPTERS_SEC if ch != prev_ch else GAP_BETWEEN_LINES_SEC
+            base_gap = GAP_BETWEEN_CHAPTERS_SEC if ch != prev_ch else GAP_BETWEEN_LINES_SEC
+            if prev_had_ts:
+                base_gap = max(base_gap, TSUKKOMI_AFTER_GAP_SEC)
+            cur += base_gap
             if bid in TURN_BLOCKS or vtext.startswith(TURN_WORDS):
-                cur += TURN_PAUSE_SEC - GAP_BETWEEN_LINES_SEC if ch == prev_ch else 0
+                cur += max(0.0, TURN_PAUSE_SEC - base_gap) if ch == prev_ch else 0
         prev_ch = ch
         out = os.path.join(LINES_DIR, f"{bid}.wav")
         dur, kana, tsukkomi_offsets = synth_block(vtext, out, speaker)
+        prev_had_ts = len(tsukkomi_offsets) > 0
         print(f"[{i:02d}/{len(disp)}] {bid}: {dur:.2f}s" + (f" (tsukkomi@{tsukkomi_offsets})" if tsukkomi_offsets else ""))
         with wave.open(out, "rb") as w:
             params = params or w.getparams()

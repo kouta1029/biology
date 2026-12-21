@@ -25,6 +25,7 @@ interface CutItem {
   origin: string;
   credit: string;
   flipX?: boolean;
+  darkGrade?: boolean;
 }
 
 interface DiagramSlot {
@@ -362,7 +363,9 @@ const VideoShot: React.FC<{ cut: CutItem }> = ({ cut }) => {
           objectFit: "cover",
           transform: `scale(${scale}) scaleX(${cut.flipX ? -1 : 1})`,
           transformOrigin: cut.origin,
-          filter: "contrast(1.06) saturate(0.95) brightness(0.94)",
+          filter: cut.darkGrade
+            ? "contrast(1.18) saturate(0.75) brightness(0.78)"
+            : "contrast(1.06) saturate(0.95) brightness(0.94)",
         }}
       />
     </AbsoluteFill>
@@ -387,6 +390,14 @@ export const GrayWolfFull: React.FC = () => {
   const act1EndF = Math.round(fullData.chapterStarts.act1End * fps);
   const act2EndF = Math.round(fullData.chapterStarts.act2End * fps);
   const totalF = fullData.totalFrames;
+  const finalSOverlay = overlays.find((o) => o.id === "ov24b_final_s");
+  const finalSFlash =
+    finalSOverlay && nowSec >= finalSOverlay.startSec && nowSec <= finalSOverlay.startSec + 0.45
+      ? interpolate(nowSec, [finalSOverlay.startSec, finalSOverlay.startSec + 0.06, finalSOverlay.startSec + 0.45], [0, 0.42, 0], {
+          extrapolateLeft: "clamp",
+          extrapolateRight: "clamp",
+        })
+      : 0;
 
   return (
     <AbsoluteFill style={{ backgroundColor: "#0B111A" }}>
@@ -412,6 +423,17 @@ export const GrayWolfFull: React.FC = () => {
 
       {/* Layer 2: 図解4枠（9.8%・アニメーション付き） */}
       <DiagramLayer diagrams={diagrams} />
+
+      {/* Sランク解禁時のゴールドフラッシュ演出 */}
+      {finalSFlash > 0 ? (
+        <AbsoluteFill
+          style={{
+            backgroundColor: "#FFE600",
+            opacity: finalSFlash,
+            pointerEvents: "none",
+          }}
+        />
+      ) : null}
 
       {/* Layer 3: 1〜4秒 イベント連動ミニマルUI（スマホ向け1.2倍拡大） */}
       <EventOverlayLayer events={overlays} scale={1.2} />
