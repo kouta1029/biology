@@ -24,6 +24,7 @@ interface CutItem {
   zoomTo: number;
   origin: string;
   credit: string;
+  flipX?: boolean;
 }
 
 interface DiagramSlot {
@@ -359,7 +360,7 @@ const VideoShot: React.FC<{ cut: CutItem }> = ({ cut }) => {
           width: "100%",
           height: "100%",
           objectFit: "cover",
-          transform: `scale(${scale})`,
+          transform: `scale(${scale}) scaleX(${cut.flipX ? -1 : 1})`,
           transformOrigin: cut.origin,
           filter: "contrast(1.06) saturate(0.95) brightness(0.94)",
         }}
