@@ -30,11 +30,15 @@ env/
 *.blend1
 *.blend2
 *.wav
+*.mp3
 /renders/
 /frames/
 /output/
 /cache/
+/tmp_render_frames/
 *.mp4
+*.webm
+*.ogv
 *.avi
 *.mov
 *.exr
@@ -63,8 +67,14 @@ Desktop.ini
 $RECYCLE.BIN/
 .DS_Store
 
-# Voice synthesis caches (regenerable)
+# Voice synthesis & raw/QC media caches (regenerable / stored on Drive)
 **/wav_cache_*/
+**/_raw*/
+**/_v2_raw/
+**/raw_footage/
+**/video_qc_frames/
+**/master_qc_frames/
+.claude/
 
 # Brown bear raw footage and cut segments (fetched by fetch_media.py)
 projects/*/assets/raw/
