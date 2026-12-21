@@ -97,3 +97,31 @@ python qa/preflight/backtest/backtest_brown_bear.py --out projects/brown_bear/qa
 ```
 
 `preflight.json` の項目：`cutlist`・`timeline`・`subtitles`・`ledger`・`shot_registry`・`visual_index`・`composition`（パスはリポジトリのルートから）、`variant_flip`（見せ方の番号ごとの反転）、`strong_zoom_variants`、`panel_components`（複数の映像を同時に出す部品）、`graphic_components`、`prezoom`、`segments`、`allow`、`rules`（しきい値の上書き）、`render`（`output_width`、書き出しの元がプロキシなら `source_max_width`）、`topics`・`topic_ignore`（話題の辞書の追加）。ヒグマ回の設定は [`projects/brown_bear/qa/preflight.json`](../../projects/brown_bear/qa/preflight.json)。
+
+## 6. Remotion 差分ビルド＆高速プリチェック検証フロー（標準実行手順）
+
+修正のたびに全編を1080pで再レンダリングしないよう、`studio/` 配下の実映像ビルドでは以下の4段階を標準とする（道具: [`studio/scripts/build_video.mjs`](../../studio/scripts/build_video.mjs)）。
+
+1. **事前チェック（動画化前に数秒でミスを潰す）**
+   ```bash
+   cd studio
+   npm run precheck
+   ```
+   - **JSONバリデーション**：同一クリップの連続重複（`ERROR`）、3回以上登場・90秒未満再登場・図解×UI重複・字幕長すぎ/孤立改行（`WARNING`）を自動検出。**`ERROR: 0` を通過条件とする。**
+   - **TTS仮結合**：`studio/out/tts_check.mp3` を通し試聴し、専門用語の読み崩れ・間をレンダリング前に修正する。
+   - **素材コンタクトシート**：`studio/out/precheck_contact_sheet.png`（全使用クリップの開始・中間・終了3フレーム）を目視し、ロゴ・英語字幕・空カット・カメラ転倒を事前に除去する。
+2. **危険区間・修正区間のピンポイント確認（音声付き）**
+   ```bash
+   npm run render:range -- --range=04:35-05:00
+   ```
+   - 差し替え・UI変更・演出追加をした時間帯だけを `--frames` で素早く書き出し、映像と音の一致を確認する。
+3. **全編ドラフト確認（軽量 540p）**
+   ```bash
+   npm run render:draft
+   ```
+   - チャンク分割＋SHA-256差分キャッシュで高速出力し、全体のテンポ・音量感・字幕の読みやすさを通観する。
+4. **本番マスター書き出し（1080p・差分再利用）**
+   ```bash
+   npm run render:final
+   ```
+   - 未変更チャンクと単独書き出しの4層音声（`GrayWolf-Audio` 等）は `.cache/` から再利用し、FFmpeg `-c copy` で無劣化結合して最終MP4を生成する。並列数・GLは `--concurrency=2 --gl=angle`（または環境変数 `REMOTION_CONCURRENCY` / `REMOTION_GL`）で調整する。
